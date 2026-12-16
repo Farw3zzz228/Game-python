@@ -1,0 +1,123 @@
+{
+  "id": "workshop4",
+  "is_workshop": true,
+  "title": "Мастерская IV: Анализатор логов",
+  "subtitle": "Проект вне сюжета: файлы, словари, сортировка, отчёт",
+  "boss_name": "Автотесты Мастерской IV",
+  "initial_world": {
+    "chapter_id": "workshop4",
+    "chapter_name": "Мастерская IV: Анализатор логов",
+    "workshop_mode": true,
+    "color_restored": true
+  },
+  "quests": [
+    {
+      "id": "ws4_q1",
+      "number": 1,
+      "title": "Проект: Анализатор серверных логов",
+      "stage_type": "Проект Мастерской",
+      "topic": "Чистый Python: with open, dict, sorted",
+      "target_hint": "Чистый Python — 3 набора тестов",
+      "story": "В файле <code>server.log</code> записаны события вида <code>LEVEL:сообщение</code> (например, <code>ERROR:timeout</code>, <code>INFO:ok</code>). Прочитай файл через <code>with open(\"server.log\") as f:</code>, посчитай в словаре количество строк каждого уровня и выведи <code>f\"ERROR={counts.get('ERROR', 0)} WARN={counts.get('WARN', 0)} INFO={counts.get('INFO', 0)}\"</code>!",
+      "goal": "Прочитай <code>server.log</code>, разбей каждую непустую строку по <code>\":\"</code> (<code>level = line.strip().split(\":\")[0]</code>), посчитай уровни в словаре и выведи сводку.",
+      "lesson": {
+        "title": "Реальный анализ логов",
+        "text": "Разбор логов — повседневная задача разработчиков и инженеров безопасности. Один аккуратный скрипт заменяет часы ручного поиска!",
+        "example_caption": "Пример:",
+        "example_code": "level = line.strip().split(\":\")[0]\ncounts[level] = counts.get(level, 0) + 1"
+      },
+      "starter_code": "# Проанализируй файл server.log и выведи сводку ERROR=... WARN=... INFO=...:\n",
+      "hints": [
+        "Идея: counts = {}, with open('server.log') as f: for line in f: if line.strip(): level = line.strip().split(':')[0]; counts[level] = counts.get(level, 0) + 1.",
+        "Конструкция: print(f\"ERROR={counts.get('ERROR', 0)} WARN={counts.get('WARN', 0)} INFO={counts.get('INFO', 0)}\")",
+        "Скелет:\ncounts = {}\nwith open(\"server.log\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            level = line.strip().split(\":\")[0]\n            counts[level] = counts.get(level, 0) + 1\nprint(f\"ERROR={counts.get('ERROR', 0)} WARN={counts.get('WARN', 0)} INFO={counts.get('INFO', 0)}\")"
+      ],
+      "solution_code": "counts = {}\nwith open(\"server.log\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            level = line.strip().split(\":\")[0]\n            counts[level] = counts.get(level, 0) + 1\nprint(f\"ERROR={counts.get('ERROR', 0)} WARN={counts.get('WARN', 0)} INFO={counts.get('INFO', 0)}\")",
+      "solution_explanation": "Анализатор логов подсчитал все уровни и прошёл скрытые наборы логов!",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with open()"
+        },
+        {
+          "type": "ast_requires_dict",
+          "label": "Использован словарь"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "ERROR=2 WARN=1 INFO=3"
+          ],
+          "label": "Тест 1: ERROR=2 WARN=1 INFO=3"
+        }
+      ],
+      "xp_reward": 150,
+      "grimoire_entry": {
+        "id": "workshop4_logs",
+        "title": "Мастерская IV: Анализатор логов",
+        "summary": "Чтение и агрегация лог-файлов по уровням событий.",
+        "example": "level = line.strip().split(\":\")[0]"
+      },
+      "practice_variant": {
+        "story": "Закрепи разбор логов!",
+        "goal": "Посчитай, сколько строк в <code>app.log</code> начинаются с <code>ERROR</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "2"
+            ],
+            "label": "2 ошибки"
+          }
+        ],
+        "virtual_files": {
+          "app.log": "INFO:a\nERROR:b\nERROR:c\n"
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест 2: только ошибки (ERROR=3 WARN=0 INFO=0)",
+          "virtual_files": {
+            "server.log": "ERROR:1\nERROR:2\nERROR:3\n"
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "ERROR=3 WARN=0 INFO=0"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Тест 3: чистый лог (ERROR=0 WARN=1 INFO=2)",
+          "virtual_files": {
+            "server.log": "INFO:ok\nWARN:mem\nINFO:ok\n"
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "ERROR=0 WARN=1 INFO=2"
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_files": {
+        "server.log": "INFO:start\nWARN:slow\nERROR:db\nINFO:req\nERROR:auth\nINFO:done\n"
+      },
+      "cutscene": [
+        {
+          "speaker": "Мастерская Элдории",
+          "text": "Финальная Мастерская IV! Собери анализатор логов на чистом Python."
+        }
+      ]
+    }
+  ]
+}

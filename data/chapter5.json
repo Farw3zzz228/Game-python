@@ -1,0 +1,1364 @@
+{
+  "id": 5,
+  "title": "Глава 5: Болото",
+  "subtitle": "for, range, мосты и серии ударов",
+  "boss_name": "Гидра",
+  "initial_world": {
+    "chapter_id": 5,
+    "chapter_name": "Глава 5: Болото",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          16,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ],
+        [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 15,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_4",
+          "name": "Осколок (IV)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [],
+    "chests": [],
+    "items": [
+      {
+        "id": "grimoire_shard_5",
+        "name": "Осколок Гримуара (V)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "bog_slime",
+        "name": "Болотная Слизь",
+        "type": "slime",
+        "x": 12,
+        "y": 7,
+        "hp": 60,
+        "max_hp": 60,
+        "damage": 5,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "hydra_boss",
+        "name": "Гидра",
+        "type": "hydra",
+        "x": 24,
+        "y": 7,
+        "hp": 90,
+        "max_hp": 90,
+        "damage": 7,
+        "shielded": true,
+        "weakness": "fire",
+        "unshield_phrases": [
+          "Голова 1 повержена",
+          "Голова 2 повержена",
+          "Голова 3 повержена"
+        ],
+        "unshield_message": "Серия заклинаний испепеляет регенерацию Гидры — её щит рушится!",
+        "drops_item_id": "grimoire_shard_5",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch5_q1",
+      "number": 1,
+      "title": "Пять шагов эха (for и range)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Цикл for i in range(n)",
+      "target_hint": "Повтори команду в цикле",
+      "story": "Над болотом стелется туман. Чтобы отогнать его, нужно произнести <code>Свет!</code> ровно <b>5 раз</b>. Писать 5 одинаковых строчек больше не нужно — используй цикл <code>for</code>!",
+      "goal": "Используй <code>for i in range(5):</code>, чтобы вывести <code>Свет!</code> ровно 5 раз.",
+      "lesson": {
+        "title": "Цикл for и функция range()",
+        "text": "Цикл <code>for i in range(5):</code> повторяет вложенный блок кода 5 раз (переменная <code>i</code> принимает значения <code>0, 1, 2, 3, 4</code>).",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for i in range(3):\n    print(\"Шаг\")"
+      },
+      "starter_code": "# Напечатай 'Свет!' 5 раз с помощью цикла for:\n",
+      "hints": [
+        "Идея: используй for i in range(5): и внутри напечатай 'Свет!'.",
+        "Конструкция: for i in range(5):\n    print(\"Свет!\")",
+        "Скелет:\nfor i in range(___):\n    print(\"Свет!\")"
+      ],
+      "solution_code": "for i in range(5):\n    print(\"Свет!\")",
+      "solution_explanation": "Цикл for с range(5) повторяет print('Свет!') ровно 5 раз.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "ast_requires_range",
+          "label": "Использована функция range()"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Свет!",
+            "Свет!",
+            "Свет!",
+            "Свет!",
+            "Свет!"
+          ],
+          "label": "Выведено 'Свет!' ровно 5 раз"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch5_for_range",
+        "title": "Цикл for и range(n)",
+        "summary": "Повторяет блок кода заданное количество раз без копирования строк.",
+        "example": "for i in range(5):\n    print(\"Свет!\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи for!",
+        "goal": "Выведи <code>Топь</code> ровно <b>4 раза</b> через цикл <code>for</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Топь",
+              "Топь",
+              "Топь",
+              "Топь"
+            ],
+            "label": "4 строки Топь"
+          }
+        ]
+      },
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "За лесом начинается Туманное Болото. Мосты сгнили, а враги здесь толстокожие."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Писать по 10 одинаковых команд вручную утомительно. Освой цикл for — он повторяет действия автоматически!"
+        }
+      ]
+    },
+    {
+      "id": "ch5_q2",
+      "number": 2,
+      "title": "Счётчик кочек (range(a, b))",
+      "stage_type": "Написать с нуля",
+      "topic": "range(start, stop)",
+      "target_hint": "Пронумеруй кочки 1..5",
+      "story": "Надёжные кочки пронумерованы от <b>1 до 5</b>. Выведи их номера на отдельных строках с помощью <code>range(1, 6)</code>!",
+      "goal": "Используй <code>for n in range(1, 6):</code> и выведи <code>n</code> (числа <code>1, 2, 3, 4, 5</code>).",
+      "lesson": {
+        "title": "Диапазон range(старт, стоп)",
+        "text": "В <code>range(1, 6)</code> первое число включено, а правая граница (<code>6</code>) — <b>не включается</b>! Поэтому получаются числа <code>1, 2, 3, 4, 5</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for k in range(1, 4):\n    print(k)  # 1, 2, 3"
+      },
+      "starter_code": "# Выведи числа от 1 до 5 включительно через for и range(1, 6):\n",
+      "hints": [
+        "Идея: правая граница range не включается, поэтому для 1..5 нужно range(1, 6).",
+        "Конструкция: for n in range(1, 6): print(n)",
+        "Скелет:\nfor n in range(1, ___):\n    print(n)"
+      ],
+      "solution_code": "for n in range(1, 6):\n    print(n)",
+      "solution_explanation": "range(1, 6) генерирует числа 1, 2, 3, 4, 5.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Есть for"
+        },
+        {
+          "type": "ast_requires_range",
+          "label": "Есть range()"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "label": "Выведены числа 1..5"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch5_range_ab",
+        "title": "range(старт, стоп)",
+        "summary": "Генерирует числа от старта до стоп - 1 (правая граница не входит).",
+        "example": "for n in range(1, 6):\n    print(n)"
+      },
+      "practice_variant": {
+        "story": "Закрепи range(a, b)!",
+        "goal": "Выведи числа от <b>3 до 6</b> включительно циклом <code>for</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "3",
+              "4",
+              "5",
+              "6"
+            ],
+            "label": "Числа 3..6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q3",
+      "number": 3,
+      "title": "Мост из 4 досок",
+      "stage_type": "Написать с нуля",
+      "topic": "Цикл for + hero.build_bridge()",
+      "target_hint": "Трясина (5, 7) — (8, 7)",
+      "story": "Впереди — топкая трясина шириной <b>4 клетки</b> (с <code>(5, 7)</code> по <code>(8, 7)</code>)! Чтобы переправиться, подойди к краю в <code>(4, 7)</code>, а затем в цикле <code>for</code> 4 раза положи доску <code>hero.build_bridge(\"right\")</code> и сделай шаг <code>hero.move_right(1)</code>!",
+      "goal": "1) Шагни к краю трясины: <code>hero.move_right(1)</code>.<br>2) В цикле <code>for i in range(4):</code> вызови <code>hero.build_bridge(\"right\")</code> и <code>hero.move_right(1)</code>.<br>3) Выйди на сухой берег (<code>hero.move_right(1)</code> -> <code>(9, 7)</code>).",
+      "lesson": {
+        "title": "Строительство моста в цикле",
+        "text": "Команда <code>hero.build_bridge(\"right\")</code> кладёт деревянную доску на соседнюю клетку трясины справа, превращая её в проходимый мост!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for i in range(2):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)"
+      },
+      "starter_code": "# Построй мост через 4 клетки трясины и выйди на берег (9, 7):\n",
+      "hints": [
+        "Идея: сначала 1 шаг к краю (4, 7), затем в цикле 4 раза build_bridge('right') и move_right(1), затем ещё 1 шаг на берег.",
+        "Конструкция: for i in range(4): hero.build_bridge('right'); hero.move_right(1)",
+        "Скелет:\nhero.move_right(1)\nfor i in range(4):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)\nhero.move_right(1)"
+      ],
+      "solution_code": "hero.move_right(1)\nfor i in range(4):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)\nhero.move_right(1)",
+      "solution_explanation": "За 4 итерации цикла Арден укладывает 4 доски и пересекает первую трясину до клетки (9, 7)!",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "bridge_built",
+          "count": 4,
+          "label": "Построено 4 секции моста"
+        },
+        {
+          "type": "hero_min_x",
+          "x": 9,
+          "label": "Арден перебрался на берег (x >= 9)"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch5_bridge",
+        "title": "hero.build_bridge() в цикле",
+        "summary": "Позволяет автоматически мостить любые преграды из воды или болота.",
+        "example": "for i in range(4):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)"
+      },
+      "practice_variant": {
+        "story": "Закрепи цикл с выводом шагов!",
+        "goal": "Выведи в цикле <code>for</code> строки <code>Доска 1</code>, <code>Доска 2</code>, <code>Доска 3</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Доска 1",
+              "Доска 2",
+              "Доска 3"
+            ],
+            "label": "Выведены 3 доски"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q4",
+      "number": 4,
+      "title": "Забытый шаг и отступ",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка цикла for (двоеточие, отступ, шаг)",
+      "target_hint": "Почини цикл с шагом 2",
+      "story": "Старый паромщик записал цикл для чётных кочек <code>2, 4, 6, 8</code>, но забыл двоеточие и перепутал отступ!",
+      "goal": "Исправь код, чтобы цикл <code>for i in range(2, 9, 2):</code> вывел числа <code>2, 4, 6, 8</code>.",
+      "lesson": {
+        "title": "Третий аргумент range(старт, стоп, шаг)",
+        "text": "Третий параметр <code>range(2, 9, 2)</code> задаёт <b>шаг</b> увеличения: <code>2, 4, 6, 8</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for x in range(0, 10, 3):\n    print(x)  # 0, 3, 6, 9"
+      },
+      "starter_code": "# Исправь ошибки в цикле for:\nfor i in range(2, 9, 2)\nprint(i)\n",
+      "hints": [
+        "Идея: поставь двоеточие : после range(2, 9, 2) и сделай отступ 4 пробела перед print(i).",
+        "Конструкция: for i in range(2, 9, 2):\n    print(i)",
+        "Скелет:\nfor i in range(2, 9, 2):\n    print(i)"
+      ],
+      "solution_code": "for i in range(2, 9, 2):\n    print(i)",
+      "solution_explanation": "Двоеточие и отступ в 4 пробела чинят цикл, и он выводит чётные числа 2, 4, 6, 8.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Есть for"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "label": "Выведены 2, 4, 6, 8"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch5_range_step",
+        "title": "Шаг в range(a, b, step)",
+        "summary": "Третье число в range задаёт шаг (можно даже отрицательный для обратного отсчёта).",
+        "example": "for i in range(2, 9, 2):\n    print(i)"
+      },
+      "practice_variant": {
+        "story": "Закрепи шаг в range!",
+        "goal": "Выведи нечётные числа <code>1, 3, 5, 7</code> с помощью <code>range(1, 8, 2)</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "1",
+              "3",
+              "5",
+              "7"
+            ],
+            "label": "Выведены 1, 3, 5, 7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q5",
+      "number": 5,
+      "title": "Сумма болотных ягод (накопитель)",
+      "stage_type": "Написать с нуля",
+      "topic": "Переменная-накопитель в цикле for",
+      "target_hint": "Посчитай сумму 1 + 2 + ... + n",
+      "story": "В <code>input()</code> приходит число <code>n</code>. Нужно сложить все целые числа от <b>1 до n</b> включительно с помощью цикла <code>for</code> и переменной-накопителя <code>total = 0</code>.",
+      "goal": "Считай <code>n = int(input())</code>, создай <code>total = 0</code>, в цикле <code>for i in range(1, n + 1):</code> прибавляй <code>total = total + i</code> и выведи <code>total</code>.",
+      "lesson": {
+        "title": "Накопитель суммы в цикле",
+        "text": "До цикла создают переменную <code>total = 0</code>, а на каждом шаге цикла прибавляют очередное число: <code>total += i</code>. Вывод <code>print(total)</code> пишется <b>после</b> цикла (без отступа!).",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "s = 0\nfor x in range(1, 5):\n    s = s + x\nprint(s)  # 10"
+      },
+      "starter_code": "# Посчитай сумму чисел от 1 до n в цикле for:\n",
+      "hints": [
+        "Идея: total = 0 до цикла, total += i внутри цикла, print(total) после цикла.",
+        "Конструкция: for i in range(1, n + 1): total += i",
+        "Скелет:\nn = int(input())\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i\nprint(___)"
+      ],
+      "solution_code": "n = int(input())\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i\nprint(total)",
+      "solution_explanation": "Накопитель total честно суммирует все числа от 1 до n для любого входного n.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "15",
+          "label": "Для n=5 сумма равна 15"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch5_accumulator",
+        "title": "Накопитель суммы в цикле",
+        "summary": "Создай total = 0 до цикла и увеличивай внутри цикла: total += i.",
+        "example": "total = 0\nfor i in range(1, n + 1):\n    total += i"
+      },
+      "practice_variant": {
+        "story": "Закрепи накопитель!",
+        "goal": "Считай <code>n = int(input())</code> и посчитай сумму чётных чисел от 2 до <code>n</code> включительно (<code>range(2, n + 1, 2)</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "12",
+            "label": "Для 6 сумма 2+4+6=12"
+          }
+        ],
+        "inputs": [
+          "6"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест с 10 -> 30",
+            "inputs": [
+              "10"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "30"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "5"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с n=10 -> 55",
+          "inputs": [
+            "10"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "55"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5_q6",
+      "number": 6,
+      "title": "Загадка кочек",
+      "stage_type": "Предсказать вывод",
+      "topic": "Трассировка цикла for",
+      "target_hint": "Предскажи итог цикла",
+      "story": "На камне у тропы выбита программа:<pre class='riddle-code'>res = 1\nfor i in range(1, 5):\n    res = res * i\nprint(res)</pre>Что выведет эта программа (факториал 4)?",
+      "goal": "Посчитай в уме <code>1 * 1 * 2 * 3 * 4</code> и выведи результат через <code>print()</code>.",
+      "lesson": {
+        "title": "Умножение в накопителе",
+        "text": "Если ищем произведение (а не сумму), начальное значение накопителя равно <code>1</code>, а не <code>0</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# 1 * 2 * 3 = 6"
+      },
+      "starter_code": "# Выведи точное число, которое напечатает программа:\n",
+      "hints": [
+        "Идея: i проходит значения 1, 2, 3, 4. Перемножь их.",
+        "Конструкция: print(24)",
+        "Скелет: print(___)"
+      ],
+      "solution_code": "print(24)",
+      "solution_explanation": "1 * 1 * 2 * 3 * 4 = 24.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "24"
+          ],
+          "label": "Точный ответ: 24"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch5_trace",
+        "title": "Трассировка цикла for",
+        "summary": "Чтобы предсказать вывод цикла, проследи изменение переменной на каждой итерации.",
+        "example": "res = 1\nfor i in range(1, 5):\n    res *= i  # 24"
+      },
+      "practice_variant": {
+        "story": "Предскажи второй цикл:<pre class='riddle-code'>s = 10\nfor i in range(3):\n    s = s - 2\nprint(s)</pre>",
+        "goal": "Выведи результат.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "4"
+            ],
+            "label": "Точный ответ: 4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q7",
+      "number": 7,
+      "title": "Серия ударов по Слизи",
+      "stage_type": "Применить в бою",
+      "topic": "Боевой цикл for + hero.attack()",
+      "target_hint": "Болотная Слизь (12, 7)",
+      "story": "В клетке <b>(12, 7)</b> путь преградила огромная <b>Болотная Слизь</b> (60 HP)! Из <code>(9, 7)</code> подойди к ней и победи серией из 4 ударов внутри цикла <code>for</code>!",
+      "goal": "Подойди к слизи (<code>hero.move_right(2)</code> -> <code>(11, 7)</code>) и в цикле <code>for i in range(4):</code> вызови <code>hero.attack()</code>.",
+      "lesson": {
+        "title": "Серии ударов через for",
+        "text": "Вместо копирования <code>hero.attack()</code> четыре раза достаточно двух строк с циклом <code>for</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for i in range(3):\n    hero.attack()"
+      },
+      "starter_code": "# Арден в (9, 7), Слизь (60 HP) в (12, 7), урон = 15:\n",
+      "hints": [
+        "Идея: подойди на 2 клетки вправо, а затем выполни 4 атаки внутри for i in range(4):.",
+        "Конструкция: hero.move_right(2) + for i in range(4): hero.attack()",
+        "Скелет:\nhero.move_right(2)\nfor i in range(___):\n    hero.attack()"
+      ],
+      "solution_code": "hero.move_right(2)\nfor i in range(4):\n    hero.attack()",
+      "solution_explanation": "Цикл for наносит 4 удара по 15 урона (60 HP), полностью побеждая Болотную Слизь!",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "bog_slime",
+          "label": "Болотная Слизь повержена"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch5_combat_for",
+        "title": "Серия атак в цикле for",
+        "summary": "Повторяй hero.attack() в цикле, чтобы не дублировать код.",
+        "example": "for i in range(4):\n    hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи for + f-строки!",
+        "goal": "Выведи в цикле <code>for</code> строки <code>Удар 1</code>, <code>Удар 2</code>, <code>Удар 3</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Удар 1",
+              "Удар 2",
+              "Удар 3"
+            ],
+            "label": "3 удара выведены"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q8",
+      "number": 8,
+      "title": "Фильтр фонарей (for + if)",
+      "stage_type": "Написать с нуля",
+      "topic": "Условие if внутри цикла for",
+      "target_hint": "Зажги только чётные фонари",
+      "story": "Вдоль болотной гати стоят фонари от <b>1 до n</b>. Проведи проверку: выведи только те номера, которые <b>делятся на 3 без остатка</b> (<code>i % 3 == 0</code>).",
+      "goal": "Считай <code>n = int(input())</code>. В цикле <code>for i in range(1, n + 1):</code> проверь <code>if i % 3 == 0:</code> и выведи <code>i</code>.",
+      "lesson": {
+        "title": "Сочетание for и if",
+        "text": "Внутри цикла <code>for</code> можно ставить условие <code>if</code> — тогда у блока внутри <code>if</code> будет двойной отступ (8 пробелов).",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for i in range(1, 7):\n    if i % 2 == 0:\n        print(i)  # 2, 4, 6"
+      },
+      "starter_code": "# Выведи все числа от 1 до n, кратные 3:\n",
+      "hints": [
+        "Идея: проверь остаток от деления на 3 внутри цикла for: if i % 3 == 0:.",
+        "Конструкция: for i in range(1, n + 1): if i % 3 == 0: print(i)",
+        "Скелет:\nn = int(input())\nfor i in range(1, n + 1):\n    if i % 3 == 0:\n        print(i)"
+      ],
+      "solution_code": "n = int(input())\nfor i in range(1, n + 1):\n    if i % 3 == 0:\n        print(i)",
+      "solution_explanation": "Для n=10 цикл с фильтром if выводит 3, 6, 9.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Есть for"
+        },
+        {
+          "type": "ast_requires_if",
+          "label": "Есть if внутри цикла"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "3",
+            "6",
+            "9"
+          ],
+          "label": "Для n=10 выведены 3, 6, 9"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch5_for_if",
+        "title": "Цикл for + условие if",
+        "summary": "Позволяет выбирать из диапазона только нужные элементы.",
+        "example": "for i in range(1, n + 1):\n    if i % 3 == 0:\n        print(i)"
+      },
+      "practice_variant": {
+        "story": "Закрепи for + if!",
+        "goal": "Считай <code>n = int(input())</code> и выведи все числа от 1 до <code>n</code>, которые делятся на 4.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "ast_requires_if",
+            "label": "Есть if"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "4",
+              "8"
+            ],
+            "label": "Для 10: 4 и 8"
+          }
+        ],
+        "inputs": [
+          "10"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест с 13 -> 4, 8, 12",
+            "inputs": [
+              "13"
+            ],
+            "checks": [
+              {
+                "type": "stdout_exact_lines",
+                "lines": [
+                  "4",
+                  "8",
+                  "12"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "10"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с n=12 -> 3, 6, 9, 12",
+          "inputs": [
+            "12"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "3",
+                "6",
+                "9",
+                "12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch5_q9",
+      "number": 9,
+      "title": "Великая переправа (мост в 5 досок)",
+      "stage_type": "Написать с нуля",
+      "topic": "Длинный мост через трясину в цикле for",
+      "target_hint": "Большая трясина (15, 7) — (19, 7)",
+      "story": "Перед логовом Гидры раскинулась широкая трясина на <b>5 клеток</b> (с <code>(15, 7)</code> по <code>(19, 7)</code>)! Дойди от <code>(11, 7)</code> до края <code>(14, 7)</code>, наведи мост в цикле <code>for</code> и ступи на остров Гидры <code>(20, 7)</code>!",
+      "goal": "1) Подойди к краю трясины: <code>hero.move_right(3)</code>.<br>2) В цикле <code>for i in range(5):</code> построй доску <code>hero.build_bridge(\"right\")</code> и шагни вперёд <code>hero.move_right(1)</code>.<br>3) Шагни на берег: <code>hero.move_right(1)</code>.",
+      "lesson": {
+        "title": "Обратный и прямой отсчёт",
+        "text": "Ты можешь также печатать номер каждой уложенной доски прямо в цикле — это удобно для отладки!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hero.move_right(2)\nfor i in range(3):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)"
+      },
+      "starter_code": "# Арден в (11, 7), край трясины в (14, 7), ширина трясины 5 клеток:\n",
+      "hints": [
+        "Идея: 3 шага вправо к (14, 7), цикл на 5 повторений (мост + шаг), затем 1 шаг на берег (20, 7).",
+        "Конструкция: move_right(3), for i in range(5): build_bridge + move_right(1), move_right(1)",
+        "Скелет:\nhero.move_right(3)\nfor i in range(___):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)\nhero.move_right(1)"
+      ],
+      "solution_code": "hero.move_right(3)\nfor i in range(5):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)\nhero.move_right(1)",
+      "solution_explanation": "Арден автоматически вымостил 5-клеточный мост и вышел на остров босса (20, 7)!",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "bridge_built",
+          "count": 5,
+          "label": "Уложено 5 досок моста"
+        },
+        {
+          "type": "hero_min_x",
+          "x": 20,
+          "label": "Арден вышел на остров Гидры (x >= 20)"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch5_long_bridge",
+        "title": "Большие постройки в цикле",
+        "summary": "Цикл for одинаково легко строит мост на 4, 5 или 20 клеток — меняется лишь число в range().",
+        "example": "for i in range(5):\n    hero.build_bridge(\"right\")\n    hero.move_right(1)"
+      },
+      "practice_variant": {
+        "story": "Закрепи обратный отсчёт!",
+        "goal": "С помощью <code>range(5, 0, -1)</code> выведи обратный отсчёт <code>5, 4, 3, 2, 1</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "5",
+              "4",
+              "3",
+              "2",
+              "1"
+            ],
+            "label": "Обратный отсчёт 5..1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch5_q10",
+      "number": 10,
+      "title": "БОСС: Гидра",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 5 (for, range, f-строка, огонь)",
+      "target_hint": "Гидра (24, 7)",
+      "story": "На острове в <b>(24, 7)</b> шипит трёхглавая <b>Гидра</b> (90 HP, слабость — <code>\"fire\"</code>)! Чтобы сжечь её регенерацию и пробить щит, в цикле <code>for i in range(1, 4):</code> выведи <code>f\"Голова {i} повержена\"</code>, а затем в цикле <code>for</code> нанеси <b>3 огненных заклинания</b> <code>hero.cast(\"fire\")</code> (3×30 = 90 HP) и забери <b>Осколок Гримуара (V)</b>!",
+      "goal": "1) Подойди к Гидре (<code>hero.move_right(3)</code> -> <code>(23, 7)</code>).<br>2) В цикле <code>for i in range(1, 4):</code> выведи <code>f\"Голова {i} повержена\"</code>.<br>3) В цикле <code>for</code> 3 раза примени <code>hero.cast(\"fire\")</code>.<br>4) Шагни на <code>(24, 7)</code> и забери Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 5: циклы for в бою",
+        "text": "Один цикл <code>for i in range(1, 4):</code> с <code>f-строкой</code> снимает щит Гидры, а второй цикл наносит серию огненных заклинаний!",
+        "example_caption": "Напоминание:",
+        "example_code": "for i in range(1, 4):\n    print(f\"Голова {i} повержена\")\nfor _ in range(3):\n    hero.cast(\"fire\")"
+      },
+      "starter_code": "# Арден в (20, 7), Гидра (90 HP, слабость 'fire') в (24, 7):\n",
+      "hints": [
+        "Идея: move_right(3), цикл 1..3 с print(f'Голова {i} повержена'), цикл 3 раза hero.cast('fire'), move_right(1), hero.take().",
+        "Конструкция: for i in range(1, 4): print(f\"Голова {i} повержена\") + for _ in range(3): hero.cast(\"fire\")",
+        "Скелет:\nhero.move_right(3)\nfor i in range(1, 4):\n    print(f\"Голова {i} повержена\")\nfor _ in range(3):\n    hero.cast(\"fire\")\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "hero.move_right(3)\nfor i in range(1, 4):\n    print(f\"Голова {i} повержена\")\nfor _ in range(3):\n    hero.cast(\"fire\")\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Цикл с f-строкой снял регенерацию Гидры, три огненных удара в цикле снесли 90 HP, а Болото очистилось от тумана!",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "ast_requires_range",
+          "label": "Использован range()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "cast_used",
+          "spell": "fire",
+          "label": "Применена магия fire"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "hydra_boss",
+          "label": "Гидра повержена"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_5",
+          "label": "Получен Осколок Гримуара (V)"
+        }
+      ],
+      "xp_reward": 170,
+      "grimoire_entry": {
+        "id": "chapter5_mastery",
+        "title": "Осколок V: Сила Циклов for",
+        "summary": "Освоены for, range(n), range(a, b, step), накопители, мосты и серии ударов.",
+        "example": "for i in range(1, 4):\n    print(f\"Голова {i} повержена\")\n    hero.cast(\"fire\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 5!",
+        "goal": "Считай <code>n = int(input())</code> и выведи <code>f\"Искра {i}\"</code> для <code>i</code> от 1 до <code>n</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Искра 1",
+              "Искра 2",
+              "Искра 3"
+            ],
+            "label": "3 строки"
+          }
+        ],
+        "inputs": [
+          "3"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест n=2",
+            "inputs": [
+              "2"
+            ],
+            "checks": [
+              {
+                "type": "stdout_exact_lines",
+                "lines": [
+                  "Искра 1",
+                  "Искра 2"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Гидра",
+          "text": "Ш-ш-ш! Отрубишь одну голову — вырастут две!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Используй цикл for, чтобы разрушить регенерацию всех трёх голов и выжечь Гидру огнём!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Гидра пала! Болото просветлело, а Пятый Осколок твой! Впереди — Глубокие Пещеры и циклы while!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

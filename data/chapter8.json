@@ -1,0 +1,1521 @@
+{
+  "id": 8,
+  "title": "Глава 8: Торговый город",
+  "subtitle": "словари, вложенные структуры, sorted",
+  "boss_name": "Барон-ростовщик",
+  "initial_world": {
+    "chapter_id": 8,
+    "chapter_name": "Глава 8: Торговый город",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          22,
+          22,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          21,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ],
+        [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 20,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_7",
+          "name": "Осколок (VII)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_market_1",
+        "name": "Ворота Базара",
+        "x": 10,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_bank",
+        "name": "Врата Казначейства",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "ledger_book",
+        "name": "Реестр Города",
+        "icon": "scroll",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_8",
+        "name": "Осколок Гримуара (VIII)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "tax_collector",
+        "name": "Страж Сборщика",
+        "type": "guard",
+        "x": 16,
+        "y": 7,
+        "hp": 60,
+        "max_hp": 60,
+        "damage": 6,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "baron_boss",
+        "name": "Барон-ростовщик",
+        "type": "baron",
+        "x": 24,
+        "y": 7,
+        "hp": 100,
+        "max_hp": 100,
+        "damage": 7,
+        "shielded": true,
+        "unshield_phrases": [
+          "Мира",
+          "330"
+        ],
+        "unshield_message": "Ревизия реестра разоблачает аферу Барона-ростовщика — его золотой щит рушится!",
+        "drops_item_id": "grimoire_shard_8",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch8_q1",
+      "number": 1,
+      "title": "Ценник купца (словари dict)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Создание словаря и доступ по ключу",
+      "target_hint": "Создай словарь цен",
+      "story": "В Торговом Городе товары хранятся парами «название: цена» в <b>словаре</b> <code>dict</code>! Создай словарь <code>prices = {\"хлеб\": 5, \"зелье\": 20}</code>, добавь ключ <code>\"щит\"</code> со значением <code>35</code> и выведи цену зелья и щита.",
+      "goal": "Создай <code>prices = {\"хлеб\": 5, \"зелье\": 20}</code>, добавь <code>prices[\"щит\"] = 35</code> и выведи <code>prices[\"зелье\"]</code> и <code>prices[\"щит\"]</code>.",
+      "lesson": {
+        "title": "Словарь (dict)",
+        "text": "Словарь хранит пары <code>ключ: значение</code> в фигурных скобках <code>{...}</code>. Значение получают по ключу: <code>prices[\"хлеб\"]</code>, а новую пару добавляют присваиванием: <code>prices[\"щит\"] = 35</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "stats = {\"hp\": 100, \"atk\": 20}\nstats[\"def\"] = 10\nprint(stats[\"hp\"], stats[\"def\"])"
+      },
+      "starter_code": "# Создай словарь prices, добавь 'щит': 35 и выведи цены зелья и щита:\n",
+      "hints": [
+        "Идея: prices = {'хлеб': 5, 'зелье': 20}, затем prices['щит'] = 35.",
+        "Конструкция: print(prices[\"зелье\"], prices[\"щит\"])",
+        "Скелет:\nprices = {\"хлеб\": 5, \"зелье\": 20}\nprices[\"щит\"] = ___\nprint(prices[\"зелье\"], prices[\"щит\"])"
+      ],
+      "solution_code": "prices = {\"хлеб\": 5, \"зелье\": 20}\nprices[\"щит\"] = 35\nprint(prices[\"зелье\"], prices[\"щит\"])",
+      "solution_explanation": "Словарь хранит цены по названиям товаров и мгновенно возвращает 20 и 35.",
+      "checks": [
+        {
+          "type": "ast_requires_dict",
+          "label": "Использован словарь dict"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "20 35",
+          "label": "Выведено: 20 35"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch8_dict",
+        "title": "Словарь (dict)",
+        "summary": "Хранит пары ключ: значение для мгновенного поиска по имени.",
+        "example": "prices = {\"хлеб\": 5, \"зелье\": 20}\nprices[\"щит\"] = 35"
+      },
+      "practice_variant": {
+        "story": "Закрепи словари!",
+        "goal": "Создай словарь <code>hero_info = {\"name\": \"Арден\", \"lvl\": 8}</code> и выведи значение по ключу <code>\"lvl\"</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_dict",
+            "label": "Есть dict"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "8",
+            "label": "Выведено 8"
+          }
+        ]
+      },
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Из Библиотеки Арден вышел в Торговый Город. Барон-ростовщик запутал все реестры и обложил жителей непомерной данью."
+        },
+        {
+          "speaker": "Мира",
+          "text": "Для реестров, ценников и учёта долгов нет ничего лучше словарей (dict) и сортировки sorted()!"
+        }
+      ]
+    },
+    {
+      "id": "ch8_q2",
+      "number": 2,
+      "title": "Безопасный поиск (.get())",
+      "stage_type": "Исправить ошибку",
+      "topic": "Метод dict.get() против KeyError",
+      "target_hint": "Почини поиск товара в лавке",
+      "story": "Купец ищет товар <code>item</code> из <code>input()</code> в словаре <code>stock</code>, но если товара нет, программа падает с <code>KeyError</code>! Используй <code>stock.get(item, 0)</code>.",
+      "goal": "Исправь код так, чтобы вместо <code>stock[item]</code> использовалось <code>stock.get(item, 0)</code>.",
+      "lesson": {
+        "title": "Метод .get(ключ, значение_по_умолчанию)",
+        "text": "Если ключа нет в словаре, <code>d[key]</code> вызывает <code>KeyError</code>, а <code>d.get(key, 0)</code> безопасно возвращает значение по умолчанию (<code>0</code>).",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "qty = stock.get(\"рубин\", 0)\nprint(qty)  # 0 без ошибки!"
+      },
+      "starter_code": "# Замени stock[item] на безопасный stock.get(item, 0):\nitem = input()\nprint(stock[item])\n",
+      "hints": [
+        "Идея: используй метод .get(item, 0) вместо квадратных скобок.",
+        "Конструкция: print(stock.get(item, 0))",
+        "Скелет:\nitem = input()\nprint(stock.___(item, 0))"
+      ],
+      "solution_code": "item = input()\nprint(stock.get(item, 0))",
+      "solution_explanation": "Метод .get() возвращает 0 для отсутствующего 'рубин' и реальный остаток для 'меч'.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "0"
+          ],
+          "label": "Для отсутствующего товара выведено 0"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch8_get",
+        "title": "Безопасный поиск: dict.get()",
+        "summary": "Возвращает значение по умолчанию вместо ошибки KeyError.",
+        "example": "stock.get(item, 0)"
+      },
+      "practice_variant": {
+        "story": "Закрепи .get()!",
+        "goal": "Дан словарь <code>prices</code>. Считай <code>k = input()</code> и выведи <code>prices.get(k, -1)</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "-1"
+            ],
+            "label": "Выведено -1"
+          }
+        ],
+        "inputs": [
+          "алмаз"
+        ],
+        "variables": {
+          "prices": {
+            "хлеб": 5
+          }
+        }
+      },
+      "inputs": [
+        "рубин"
+      ],
+      "variables": {
+        "stock": {
+          "меч": 4,
+          "факел": 12
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с 'факел' -> 12",
+          "inputs": [
+            "факел"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_q3",
+      "number": 3,
+      "title": "Ревизия склада (.items())",
+      "stage_type": "Написать с нуля",
+      "topic": "Перебор словаря: for k, v in d.items()",
+      "target_hint": "Посчитай общую стоимость",
+      "story": "В словаре <code>warehouse</code> даны товары и их стоимости. Обойди его циклом <code>for name, cost in warehouse.items():</code> и выведи общую сумму всех стоимостей!",
+      "goal": "Посчитай сумму значений в <code>warehouse</code> через цикл по <code>.items()</code> (или <code>.values()</code>) и выведи итог.",
+      "lesson": {
+        "title": "Перебор словаря: .items() и .values()",
+        "text": "<code>for key, val in d.items():</code> даёт сразу ключ и значение каждой пары словаря!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "total = 0\nfor k, v in cart.items():\n    total += v\nprint(total)"
+      },
+      "starter_code": "# Посчитай сумму всех значений словаря warehouse:\n",
+      "hints": [
+        "Идея: total = 0, затем for k, v in warehouse.items(): total += v, print(total).",
+        "Конструкция: for name, cost in warehouse.items(): total += cost",
+        "Скелет:\ntotal = 0\nfor name, cost in warehouse.items():\n    total += ___\nprint(total)"
+      ],
+      "solution_code": "total = 0\nfor name, cost in warehouse.items():\n    total += cost\nprint(total)",
+      "solution_explanation": "Сумма 120 + 85 + 45 = 250.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Использован цикл for"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "250",
+          "label": "Итоговая сумма 250"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch8_items",
+        "title": "Перебор словаря: .items()",
+        "summary": "Позволяет получать одновременно ключ и значение каждой записи.",
+        "example": "for k, v in d.items():\n    total += v"
+      },
+      "practice_variant": {
+        "story": "Закрепи .items()!",
+        "goal": "В словаре <code>scores</code> имена и баллы. Выведи имена тех, у кого балл <code>>= 10</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Бран",
+            "label": "Найден Бран"
+          }
+        ],
+        "variables": {
+          "scores": {
+            "Бран": 12,
+            "Орк": 4
+          }
+        }
+      },
+      "variables": {
+        "warehouse": {
+          "зерно": 120,
+          "ткань": 85,
+          "пряности": 45
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с другим складом",
+          "variables": {
+            "warehouse": {
+              "а": 10,
+              "б": 25
+            }
+          },
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "35"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_q4",
+      "number": 4,
+      "title": "Подсчёт частоты товаров",
+      "stage_type": "Написать с нуля",
+      "topic": "Словарь-счётчик (частотный словарь)",
+      "target_hint": "Посчитай, сколько раз куплен каждый товар",
+      "story": "В списке <code>orders</code> записаны покупки за день. Построй словарь-счётчик <code>counts = {}</code>: для каждого товара увеличивай <code>counts[item] = counts.get(item, 0) + 1</code> и выведи <code>counts[\"зелье\"]</code>!",
+      "goal": "Создай <code>counts = {}</code>, посчитай повторы из <code>orders</code> в цикле <code>for</code> и выведи <code>counts[\"зелье\"]</code>.",
+      "lesson": {
+        "title": "Словарь-счётчик",
+        "text": "Классический приём Python для подсчёта повторений:<br><code>counts[x] = counts.get(x, 0) + 1</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "counts = {}\nfor word in words:\n    counts[word] = counts.get(word, 0) + 1"
+      },
+      "starter_code": "# Построй словарь counts из списка orders и выведи counts['зелье']:\n",
+      "hints": [
+        "Идея: counts = {}, цикл for item in orders: counts[item] = counts.get(item, 0) + 1.",
+        "Конструкция: print(counts[\"зелье\"])",
+        "Скелет:\ncounts = {}\nfor item in orders:\n    counts[item] = counts.get(item, 0) + 1\nprint(counts[\"зелье\"])"
+      ],
+      "solution_code": "counts = {}\nfor item in orders:\n    counts[item] = counts.get(item, 0) + 1\nprint(counts[\"зелье\"])",
+      "solution_explanation": "В списке orders 'зелье' встречается 3 раза.",
+      "checks": [
+        {
+          "type": "ast_requires_dict",
+          "label": "Создан словарь"
+        },
+        {
+          "type": "ast_requires_for",
+          "label": "Есть цикл for"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "3"
+          ],
+          "label": "Выведено 3"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch8_counter",
+        "title": "Словарь-счётчик",
+        "summary": "Считает, сколько раз каждый элемент встретился в списке.",
+        "example": "counts[x] = counts.get(x, 0) + 1"
+      },
+      "practice_variant": {
+        "story": "Закрепи счётчик!",
+        "goal": "Посчитай в словаре, сколько раз в списке <code>letters = ['a', 'b', 'a', 'a']</code> встретилась <code>'a'</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_dict",
+            "label": "Есть dict"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "3"
+            ],
+            "label": "3 раза"
+          }
+        ],
+        "variables": {
+          "letters": [
+            "a",
+            "b",
+            "a",
+            "a"
+          ]
+        }
+      },
+      "variables": {
+        "orders": [
+          "зелье",
+          "хлеб",
+          "зелье",
+          "факел",
+          "зелье",
+          "хлеб"
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с 2 зельями",
+          "variables": {
+            "orders": [
+              "зелье",
+              "зелье",
+              "меч"
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "2"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_q5",
+      "number": 5,
+      "title": "Вложенный реестр гильдий",
+      "stage_type": "Написать с нуля",
+      "topic": "Вложенные словари (dict в dict)",
+      "target_hint": "Ворота Базара (10, 7)",
+      "story": "В переменной <code>guild</code> хранится вложенный словарь: <code>{\"кузнец\": {\"name\": \"Бран\", \"gold\": 150}}</code>. Достань имя кузнеца и его золото (<code>guild[\"кузнец\"][\"name\"]</code>) и выведи <code>f\"{name}: {gold}\"</code>, чтобы открыть Ворота Базара!",
+      "goal": "Извлеки имя и золото из вложенного словаря <code>guild[\"кузнец\"]</code> и выведи <code>f\"{name}: {gold}\"</code>.",
+      "lesson": {
+        "title": "Вложенные структуры данных",
+        "text": "Значением в словаре может быть другой словарь или список. Обращение идёт по цепочке ключей: <code>data[\"ключ1\"][\"ключ2\"]</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hero_data = {\"stats\": {\"hp\": 100}}\nprint(hero_data[\"stats\"][\"hp\"])"
+      },
+      "starter_code": "# Достань name и gold из вложенного словаря guild['кузнец']:\n",
+      "hints": [
+        "Идея: сначала возьми вложенный словарь smith = guild['кузнец'], затем smith['name'] и smith['gold'].",
+        "Конструкция: print(f\"{name}: {gold}\")",
+        "Скелет:\nsmith = guild[\"кузнец\"]\nprint(f\"{smith['name']}: {smith['gold']}\")"
+      ],
+      "solution_code": "smith = guild[\"кузнец\"]\nprint(f\"{smith['name']}: {smith['gold']}\")",
+      "solution_explanation": "Вложенный доступ вывел 'Бран: 150', и Ворота Базара распахнулись!",
+      "checks": [
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Бран: 150",
+          "label": "Выведено: Бран: 150"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch8_nested",
+        "title": "Вложенные словари",
+        "summary": "Позволяют описывать сложные карточки персонажей, гильдий и товаров.",
+        "example": "guild[\"кузнец\"][\"gold\"]"
+      },
+      "practice_variant": {
+        "story": "Закрепи вложенный словарь!",
+        "goal": "Дан <code>shop = {\"potion\": {\"price\": 25}}</code>. Выведи цену зелья (<code>25</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "25"
+            ],
+            "label": "Выведено 25"
+          }
+        ],
+        "variables": {
+          "shop": {
+            "potion": {
+              "price": 25
+            }
+          }
+        }
+      },
+      "variables": {
+        "guild": {
+          "кузнец": {
+            "name": "Бран",
+            "gold": 150
+          },
+          "лекарь": {
+            "name": "Лира",
+            "gold": 90
+          }
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с другими данными",
+          "variables": {
+            "guild": {
+              "кузнец": {
+                "name": "Торин",
+                "gold": 300
+              }
+            }
+          },
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Торин: 300"
+            }
+          ]
+        }
+      ],
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_market_1",
+          "name": "Ворота Базара"
+        }
+      ]
+    },
+    {
+      "id": "ch8_q6",
+      "number": 6,
+      "title": "Сортировка цен (sorted)",
+      "stage_type": "Написать с нуля",
+      "topic": "Функция sorted() и reverse=True",
+      "target_hint": "Отсортируй цены по убыванию",
+      "story": "В списке <code>prices</code> лежат цены редких артефактов. Отсортируй их по <b>убыванию</b> с помощью <code>sorted(prices, reverse=True)</code> и выведи самый дорогой элемент (индекс <code>0</code>)!",
+      "goal": "Создай <code>top = sorted(prices, reverse=True)</code> и выведи <code>top[0]</code>.",
+      "lesson": {
+        "title": "Функция sorted()",
+        "text": "<code>sorted(items)</code> возвращает новый отсортированный список по возрастанию. Чтобы сортировать по убыванию, добавляют <code>reverse=True</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "nums = [4, 1, 9, 2]\nprint(sorted(nums, reverse=True))  # [9, 4, 2, 1]"
+      },
+      "starter_code": "# Отсортируй prices по убыванию через sorted() и выведи самую высокую цену:\n",
+      "hints": [
+        "Идея: top = sorted(prices, reverse=True), затем print(top[0]).",
+        "Конструкция: sorted(prices, reverse=True)",
+        "Скелет:\ntop = sorted(prices, reverse=True)\nprint(top[___])"
+      ],
+      "solution_code": "top = sorted(prices, reverse=True)\nprint(top[0])",
+      "solution_explanation": "sorted() с reverse=True ставит максимальную цену 240 на первое место.",
+      "checks": [
+        {
+          "type": "ast_requires_sorted",
+          "label": "Использована функция sorted()"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "240"
+          ],
+          "label": "Самая высокая цена: 240"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch8_sorted",
+        "title": "Сортировка: sorted()",
+        "summary": "Возвращает новый отсортированный список; reverse=True сортирует по убыванию.",
+        "example": "sorted(prices, reverse=True)"
+      },
+      "practice_variant": {
+        "story": "Закрепи sorted()!",
+        "goal": "Отсортируй список <code>names = ['Ян', 'Анна', 'Бран']</code> по алфавиту и выведи первый элемент (<code>Анна</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_sorted",
+            "label": "Есть sorted()"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Анна"
+            ],
+            "label": "Анна"
+          }
+        ],
+        "variables": {
+          "names": [
+            "Ян",
+            "Анна",
+            "Бран"
+          ]
+        }
+      },
+      "variables": {
+        "prices": [
+          45,
+          240,
+          120,
+          80
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с [10, 500, 30]",
+          "variables": {
+            "prices": [
+              10,
+              500,
+              30
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "500"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_q7",
+      "number": 7,
+      "title": "Сортировка реестра по ключу (key=lambda)",
+      "stage_type": "Написать с нуля",
+      "topic": "sorted(..., key=lambda)",
+      "target_hint": "Найди самого богатого купца",
+      "story": "В списке словарей <code>merchants</code> записаны купцы: <code>[{\"name\": \"Олег\", \"gold\": 80}, ...]</code>. Отсортируй их по убыванию золота через <code>sorted(merchants, key=lambda m: m[\"gold\"], reverse=True)</code> и выведи имя лидера!",
+      "goal": "Отсортируй <code>merchants</code> по полю <code>\"gold\"</code> по убыванию и выведи <code>ranked[0][\"name\"]</code>.",
+      "lesson": {
+        "title": "Сортировка по ключу: key=lambda",
+        "text": "Когда нужно сортировать список словарей по конкретному полю, передают правило извлечения ключа: <code>key=lambda x: x[\"gold\"]</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "best = sorted(heroes, key=lambda h: h[\"xp\"], reverse=True)\nprint(best[0][\"name\"])"
+      },
+      "starter_code": "# Отсортируй список словарей merchants по полю 'gold' по убыванию:\n",
+      "hints": [
+        "Идея: key=lambda m: m['gold'] и reverse=True.",
+        "Конструкция: ranked = sorted(merchants, key=lambda m: m[\"gold\"], reverse=True)",
+        "Скелет:\nranked = sorted(merchants, key=lambda m: m[\"___\"], reverse=True)\nprint(ranked[0][\"name\"])"
+      ],
+      "solution_code": "ranked = sorted(merchants, key=lambda m: m[\"gold\"], reverse=True)\nprint(ranked[0][\"name\"])",
+      "solution_explanation": "Сортировка по полю 'gold' выводит на первое место купца с 210 золотыми ('Дарья').",
+      "checks": [
+        {
+          "type": "ast_requires_sorted",
+          "label": "Использован sorted()"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Дарья"
+          ],
+          "label": "Лидер: Дарья"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch8_sorted_key",
+        "title": "sorted() по ключу lambda",
+        "summary": "Сортирует сложные структуры (списки словарей) по нужному полю.",
+        "example": "sorted(items, key=lambda x: x[\"gold\"], reverse=True)"
+      },
+      "practice_variant": {
+        "story": "Закрепи sorted по ключу!",
+        "goal": "Дан список кортежей <code>pairs = [('А', 5), ('Б', 12), ('В', 3)]</code>. Отсортируй по второму элементу по убыванию и выведи первую букву (<code>Б</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_sorted",
+            "label": "Есть sorted()"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Б"
+            ],
+            "label": "Выведено Б"
+          }
+        ],
+        "variables": {
+          "pairs": [
+            [
+              "А",
+              5
+            ],
+            [
+              "Б",
+              12
+            ],
+            [
+              "В",
+              3
+            ]
+          ]
+        }
+      },
+      "variables": {
+        "merchants": [
+          {
+            "name": "Олег",
+            "gold": 80
+          },
+          {
+            "name": "Дарья",
+            "gold": 210
+          },
+          {
+            "name": "Ким",
+            "gold": 140
+          }
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с другим лидером",
+          "variables": {
+            "merchants": [
+              {
+                "name": "А",
+                "gold": 10
+              },
+              {
+                "name": "Б",
+                "gold": 99
+              }
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Б"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch8_q8",
+      "number": 8,
+      "title": "Загадка счетовода",
+      "stage_type": "Предсказать вывод",
+      "topic": "Трассировка словаря",
+      "target_hint": "Предскажи вывод словаря",
+      "story": "На доске биржи написан код:<pre class='riddle-code'>d = {\"a\": 2, \"b\": 5}\nd[\"a\"] = d[\"a\"] + d[\"b\"]\nd[\"c\"] = d.get(\"x\", 3)\nprint(d[\"a\"] + d[\"c\"])</pre>Какое число выведет программа?",
+      "goal": "Проследи значения ключей <code>a</code> и <code>c</code> и выведи их сумму через <code>print()</code>.",
+      "lesson": {
+        "title": "Изменение значений по ключу",
+        "text": "<code>d[\"a\"]</code> становится <code>2 + 5 = 7</code>, <code>d[\"c\"]</code> получает значение по умолчанию <code>3</code>, а сумма <code>7 + 3 = 10</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# 2 + 5 = 7, 7 + 3 = 10"
+      },
+      "starter_code": "# Выведи точное число:\n",
+      "hints": [
+        "Идея: d['a'] = 7, d['c'] = 3, итого 7 + 3.",
+        "Конструкция: print(10)",
+        "Скелет: print(___)"
+      ],
+      "solution_code": "print(10)",
+      "solution_explanation": "d['a'] = 7, d['c'] = 3, сумма равна 10.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "10"
+          ],
+          "label": "Точный ответ: 10"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch8_trace",
+        "title": "Трассировка словаря",
+        "summary": "Отслеживай обновление каждого ключа шаг за шагом.",
+        "example": "d[\"a\"] = d[\"a\"] + d[\"b\"]"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка:<pre class='riddle-code'>d = {\"x\": 4}\nd[\"x\"] = d[\"x\"] * 3\nprint(d[\"x\"])</pre>",
+        "goal": "Выведи результат.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "12"
+            ],
+            "label": "Точный ответ: 12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch8_q9",
+      "number": 9,
+      "title": "Захват Реестра и Страж Сборщика",
+      "stage_type": "Применить в бою",
+      "topic": "Поиск в словаре + бой на площади",
+      "target_hint": "Реестр (14, 7) и Страж (16, 7)",
+      "story": "На Базаре в <b>(14, 7)</b> лежит <b>Реестр Города</b>, а за ним в <b>(16, 7)</b> стоит <b>Страж Сборщика</b> (60 HP)! Пройди через Ворота Базара к реестру, забери его, посчитай сумму долгов из списка словарей <code>debts</code> (поле <code>\"sum\"</code>) и сокруши стража циклом <code>while</code>!",
+      "goal": "1) Подойди из <code>(3, 7)</code> к <code>(14, 7)</code> (<code>hero.move_right(11)</code>) и забери <code>hero.take()</code>.<br>2) Посчитай сумму <code>d[\"sum\"]</code> по всем записям <code>debts</code> и выведи её (<code>180</code>).<br>3) Шагни к стражу (<code>hero.move_right(1)</code>) и победи его циклом <code>while enemy.hp > 0: hero.attack()</code>.",
+      "lesson": {
+        "title": "Реестр + бой",
+        "text": "После победы над Стражем Сборщика распахнутся Врата Казначейства к самому Барону-ростовщику!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "s = 0\nfor row in debts:\n    s += row[\"sum\"]\nprint(s)"
+      },
+      "starter_code": "# Арден в (3, 7), Реестр в (14, 7), Страж (60 HP) в (16, 7):\n",
+      "hints": [
+        "Идея: move_right(11), take(), посчитай сумму row['sum'] в debts и выведи, move_right(1), while enemy.hp > 0: attack().",
+        "Конструкция: for row in debts: total += row['sum']",
+        "Скелет:\nhero.move_right(11)\nhero.take()\ntotal = 0\nfor row in debts:\n    total += row[\"sum\"]\nprint(total)\nhero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()"
+      ],
+      "solution_code": "hero.move_right(11)\nhero.take()\ntotal = 0\nfor row in debts:\n    total += row[\"sum\"]\nprint(total)\nhero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()",
+      "solution_explanation": "Реестр подобран, сумма долгов (180) вычислена, Страж повержен и Врата Казначейства открыты!",
+      "checks": [
+        {
+          "type": "hero_has_item",
+          "item_id": "ledger_book",
+          "label": "Подобран Реестр Города"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "180",
+          "label": "Вычислена сумма долгов 180"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "tax_collector",
+          "label": "Страж Сборщика повержен"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch8_ledger",
+        "title": "Анализ списка словарей",
+        "summary": "Цикл по списку словарей позволяет быстро суммировать и фильтровать табличные записи.",
+        "example": "sum(row[\"sum\"] for row in debts)"
+      },
+      "practice_variant": {
+        "story": "Закрепи сумму по словарям!",
+        "goal": "Дан список <code>items = [{'p': 10}, {'p': 25}, {'p': 15}]</code>. Выведи сумму всех <code>'p'</code> (<code>50</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_contains",
+            "value": "50",
+            "label": "Сумма 50"
+          }
+        ],
+        "variables": {
+          "items": [
+            {
+              "p": 10
+            },
+            {
+              "p": 25
+            },
+            {
+              "p": 15
+            }
+          ]
+        }
+      },
+      "variables": {
+        "debts": [
+          {
+            "who": "Иван",
+            "sum": 50
+          },
+          {
+            "who": "Анна",
+            "sum": 70
+          },
+          {
+            "who": "Бран",
+            "sum": 60
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_bank",
+          "name": "Врата Казначейства"
+        }
+      ]
+    },
+    {
+      "id": "ch8_q10",
+      "number": 10,
+      "title": "БОСС: Барон-ростовщик",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 8 (словари, вложенные структуры, sorted)",
+      "target_hint": "Барон-ростовщик (24, 7)",
+      "story": "В Казначействе в <b>(24, 7)</b> за золотым щитом сидит <b>Барон-ростовщик</b> (100 HP)! Чтобы разрушить его щит, проведи ревизию списка словарей <code>citizens</code>:<br>1) Найди через <code>sorted(..., key=lambda c: c[\"gold\"], reverse=True)</code> самого богатого жителя и выведи его имя (<code>Мира</code>).<br>2) Вычисли общую сумму золота всех жителей (<code>330</code>) и выведи её.<br>3) Подойди вплотную, сокруши Барона в цикле <code>while enemy.hp > 0:</code>, шагни на <code>(24, 7)</code> и забери <b>Осколок Гримуара (VIII)</b>!",
+      "goal": "1) Отсортируй <code>citizens</code> по <code>\"gold\"</code> по убыванию и выведи имя первого.<br>2) Посчитай и выведи сумму <code>c[\"gold\"]</code>.<br>3) Подойди вплотную через <code>while hero.can_move(\"right\"):</code>, разбей босса через <code>while enemy.hp > 0: hero.attack()</code>, шагни на <code>(24, 7)</code> и возьми Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 8",
+        "text": "Ревизия вложенных словарей и <code>sorted()</code> снимает золотую защиту Барона, а 5 ударов по 20 урона побеждают его!",
+        "example_caption": "Напоминание:",
+        "example_code": "top = sorted(citizens, key=lambda c: c[\"gold\"], reverse=True)\nprint(top[0][\"name\"])\nprint(sum(c[\"gold\"] for c in citizens))"
+      },
+      "starter_code": "# Разоблачи Барона-ростовщика через sorted() и сумму словарей, затем сокруши его:\n",
+      "hints": [
+        "Идея: отсортируй citizens по 'gold' (reverse=True), выведи имя [0]['name'] и сумму золота, затем while can_move('right'), while enemy.hp > 0: attack(), move_right(1), take().",
+        "Конструкция: top = sorted(citizens, key=lambda c: c[\"gold\"], reverse=True)",
+        "Скелет:\ntop = sorted(citizens, key=lambda c: c[\"gold\"], reverse=True)\nprint(top[0][\"name\"])\ntotal = 0\nfor c in citizens:\n    total += c[\"gold\"]\nprint(total)\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "top = sorted(citizens, key=lambda c: c[\"gold\"], reverse=True)\nprint(top[0][\"name\"])\ntotal = 0\nfor c in citizens:\n    total += c[\"gold\"]\nprint(total)\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Ревизия выявила лидера ('Мира') и общую казну (330), золотой щит Барона пал, а Торговый Город освободился!",
+      "checks": [
+        {
+          "type": "ast_requires_sorted",
+          "label": "Использован sorted()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Мира",
+          "label": "Найден лидер: Мира"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "330",
+          "label": "Посчитана казна: 330"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "baron_boss",
+          "label": "Барон-ростовщик повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_8",
+          "label": "Получен Осколок Гримуара (VIII)"
+        }
+      ],
+      "xp_reward": 200,
+      "grimoire_entry": {
+        "id": "chapter8_mastery",
+        "title": "Осколок VIII: Мастер Словарей",
+        "summary": "Освоены dict, .get(), .items(), вложенные структуры и sorted(..., key=lambda).",
+        "example": "top = sorted(citizens, key=lambda c: c[\"gold\"], reverse=True)"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 8!",
+        "goal": "Дан список <code>people = [{'name': 'А', 'age': 20}, {'name': 'Б', 'age': 35}]</code>. Выведи имя старшего через <code>sorted()</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_sorted",
+            "label": "Есть sorted()"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Б"
+            ],
+            "label": "Выведено Б"
+          }
+        ],
+        "variables": {
+          "people": [
+            {
+              "name": "А",
+              "age": 20
+            },
+            {
+              "name": "Б",
+              "age": 35
+            }
+          ]
+        }
+      },
+      "variables": {
+        "citizens": [
+          {
+            "name": "Бран",
+            "gold": 110
+          },
+          {
+            "name": "Мира",
+            "gold": 150
+          },
+          {
+            "name": "Том",
+            "gold": 70
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Барон-ростовщик",
+          "text": "В моих книгах всё чисто! Попробуй найди ошибку в реестре!"
+        },
+        {
+          "speaker": "Мира",
+          "text": "Отсортируй реестр через sorted() и посчитай общую казну — его щит рухнет!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Барон повержен! Торговый Город снова расцвёл! Впереди — Великая Кузница Брана, где мы создадим собственные заклинания-функции!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

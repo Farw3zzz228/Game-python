@@ -1,0 +1,1419 @@
+{
+  "id": 6,
+  "title": "Глава 6: Пещеры",
+  "subtitle": "while, break, continue, лабиринт",
+  "boss_name": "Вечный Голем",
+  "initial_world": {
+    "chapter_id": 6,
+    "chapter_name": "Глава 6: Пещеры",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18,
+          18,
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ],
+        [
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18,
+          18
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 15,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_5",
+          "name": "Осколок (V)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [],
+    "chests": [],
+    "items": [
+      {
+        "id": "cave_crystal",
+        "name": "Пещерный Кристалл",
+        "icon": "potion",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false,
+        "heal": 50
+      },
+      {
+        "id": "grimoire_shard_6",
+        "name": "Осколок Гримуара (VI)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "cave_bat",
+        "name": "Пещерный Нетопырь",
+        "type": "bat",
+        "x": 8,
+        "y": 7,
+        "hp": 45,
+        "max_hp": 45,
+        "damage": 4,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "stone_stalker",
+        "name": "Каменный Ползун",
+        "type": "golem",
+        "x": 19,
+        "y": 7,
+        "hp": 75,
+        "max_hp": 75,
+        "damage": 5,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "eternal_golem",
+        "name": "Вечный Голем",
+        "type": "eternal_golem",
+        "x": 24,
+        "y": 7,
+        "hp": 105,
+        "max_hp": 105,
+        "damage": 6,
+        "shielded": true,
+        "unshield_phrases": [
+          "Ядро остановлено"
+        ],
+        "unshield_message": "Условие выхода останавливает вечный механизм Голема — его броня трескается!",
+        "drops_item_id": "grimoire_shard_6",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch6_q1",
+      "number": 1,
+      "title": "Цикл while — обратный отсчёт",
+      "stage_type": "Повторить по образцу",
+      "topic": "Цикл while",
+      "target_hint": "Отсчитай факел до нуля",
+      "story": "В пещере темно. Зажги сигнальный кристалл с обратным отсчётом от <code>n</code> до <code>1</code> через цикл <code>while</code>!",
+      "goal": "Считай <code>n = int(input())</code>. Пока <code>n > 0</code>, выводи <code>n</code> и уменьшай его: <code>n = n - 1</code>.",
+      "lesson": {
+        "title": "Цикл while (пока)",
+        "text": "Цикл <code>while условие:</code> повторяется снова и снова, <b>пока</b> условие истинно. Важно менять переменную внутри цикла, иначе цикл станет бесконечным!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "fuel = 3\nwhile fuel > 0:\n    print(fuel)\n    fuel = fuel - 1"
+      },
+      "starter_code": "# Выведи отсчёт от n до 1 с помощью цикла while:\n",
+      "hints": [
+        "Идея: пока n > 0 печатай n и вычитай 1.",
+        "Конструкция: while n > 0: print(n); n = n - 1",
+        "Скелет:\nn = int(input())\nwhile n > 0:\n    print(n)\n    n = n - ___"
+      ],
+      "solution_code": "n = int(input())\nwhile n > 0:\n    print(n)\n    n = n - 1",
+      "solution_explanation": "На каждом шаге n уменьшается на 1 и цикл завершается, когда n достигает 0.",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован цикл while"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "4",
+            "3",
+            "2",
+            "1"
+          ],
+          "label": "Отсчёт 4..1"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch6_while",
+        "title": "Цикл while",
+        "summary": "Выполняется, пока условие истинно. Всегда меняй условие внутри цикла!",
+        "example": "while n > 0:\n    print(n)\n    n -= 1"
+      },
+      "practice_variant": {
+        "story": "Закрепи while!",
+        "goal": "Считай <code>k = int(input())</code> и напечатай числа от <code>1</code> до <code>k</code> через <code>while</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "1",
+              "2",
+              "3"
+            ],
+            "label": "Числа 1..3"
+          }
+        ],
+        "inputs": [
+          "3"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест k=2",
+            "inputs": [
+              "2"
+            ],
+            "checks": [
+              {
+                "type": "stdout_exact_lines",
+                "lines": [
+                  "1",
+                  "2"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "4"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест n=3 -> 3, 2, 1",
+          "inputs": [
+            "3"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "3",
+                "2",
+                "1"
+              ]
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Тропа привела Ардена в Глубокие Пещеры. Здесь заранее неизвестно, сколько шагов до стены или сколько ударов выдержит враг."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Когда число повторений неизвестно заранее, на помощь приходит цикл while!"
+        }
+      ]
+    },
+    {
+      "id": "ch6_q2",
+      "number": 2,
+      "title": "Останови бесконечный обвал!",
+      "stage_type": "Исправить ошибку",
+      "topic": "Условие выхода из while",
+      "target_hint": "Почини сломанный while",
+      "story": "Древний гном написал цикл, но забыл увеличивать счётчик <code>step</code> — программа зависала бы навечно (кстати, наш движок остановит зависание через 3 сек, но лучше сразу исправить!).",
+      "goal": "Добавь увеличение <code>step = step + 1</code> внутри цикла, чтобы вывелись числа <code>1, 2, 3</code>.",
+      "lesson": {
+        "title": "Как избежать бесконечного цикла",
+        "text": "Перед запуском <code>while</code> всегда проверяй: приближает ли тело цикла условие к <code>False</code>?",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "x = 1\nwhile x <= 3:\n    print(x)\n    x += 1  # без этой строки цикл вечен!"
+      },
+      "starter_code": "# Исправь бесконечный цикл, добавив изменение step:\nstep = 1\nwhile step <= 3:\n    print(step)\n",
+      "hints": [
+        "Идея: допиши step = step + 1 (или step += 1) внутри цикла с отступом 4 пробела.",
+        "Конструкция: step += 1",
+        "Скелет:\nstep = 1\nwhile step <= 3:\n    print(step)\n    step = step + ___"
+      ],
+      "solution_code": "step = 1\nwhile step <= 3:\n    print(step)\n    step = step + 1",
+      "solution_explanation": "Теперь step растёт от 1 до 4, и цикл чисто завершается.",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Есть while"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "1",
+            "2",
+            "3"
+          ],
+          "label": "Выведены 1, 2, 3"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch6_while_fix",
+        "title": "Избегаем бесконечного цикла",
+        "summary": "Убедись, что переменная из условия while меняется на каждом шаге.",
+        "example": "step = 1\nwhile step <= 3:\n    print(step)\n    step += 1"
+      },
+      "practice_variant": {
+        "story": "Почини второй цикл!",
+        "goal": "Добавь уменьшение <code>x -= 2</code>, чтобы вывелись <code>6, 4, 2</code>.",
+        "starter_code": "x = 6\nwhile x > 0:\n    print(x)\n",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "6",
+              "4",
+              "2"
+            ],
+            "label": "Выведены 6, 4, 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6_q3",
+      "number": 3,
+      "title": "Бой, пока враг жив (while enemy.hp > 0)",
+      "stage_type": "Применить в бою",
+      "topic": "Автобой циклом while",
+      "target_hint": "Пещерный Нетопырь (8, 7)",
+      "story": "Впереди в <b>(8, 7)</b> повис <b>Пещерный Нетопырь</b>! Сначала подойди до упора вправо, пока путь свободен (<code>while hero.can_move(\"right\"): hero.move_right(1)</code>), а затем сражайся до победы: <code>while enemy.hp > 0: hero.attack()</code>!",
+      "goal": "1) Подойди вплотную с помощью <code>while hero.can_move(\"right\"): hero.move_right(1)</code>.<br>2) Победи врага циклом <code>while enemy.hp > 0: hero.attack()</code>.",
+      "lesson": {
+        "title": "while enemy.hp > 0 и hero.can_move()",
+        "text": "• <code>hero.can_move(\"right\")</code> возвращает <code>True</code>, пока клетка справа свободна.<br>• <code>while enemy.hp > 0:</code> автоматически бьёт врага ровно столько раз, сколько нужно!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "while hero.can_move(\"up\"):\n    hero.move_up(1)\nwhile enemy.hp > 0:\n    hero.attack()"
+      },
+      "starter_code": "# Подойди к врагу через while hero.can_move('right') и бей, пока enemy.hp > 0:\n",
+      "hints": [
+        "Идея: первый while ведёт Ардена вправо до врага, второй while вызывает hero.attack(), пока enemy.hp > 0.",
+        "Конструкция: while hero.can_move('right'): hero.move_right(1)\nwhile enemy.hp > 0: hero.attack()",
+        "Скелет:\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > ___:\n    hero.attack()"
+      ],
+      "solution_code": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()",
+      "solution_explanation": "Арден сам дошёл до Нетопыря и бил его ровно до победы (3 удара по 15 = 45 HP)!",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован цикл while"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "cave_bat",
+          "label": "Пещерный Нетопырь повержен"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch6_while_battle",
+        "title": "while enemy.hp > 0",
+        "summary": "Универсальный боевой цикл — сам останавливается сразу после победы над врагом.",
+        "example": "while enemy.hp > 0:\n    hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи подсчёт ударов через while!",
+        "goal": "Дано <code>hp = int(input())</code>. Пока <code>hp > 0</code>, отнимай <code>15</code> и считай число ударов в <code>hits</code>, затем выведи <code>hits</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "Для 40 HP нужно 3 удара"
+          }
+        ],
+        "inputs": [
+          "40"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест 60 HP -> 4",
+            "inputs": [
+              "60"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "4"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6_q4",
+      "number": 4,
+      "title": "Стоп-слово (break)",
+      "stage_type": "Написать с нуля",
+      "topic": "Оператор break",
+      "target_hint": "Останови цикл по сигналу",
+      "story": "Пещерный эхолот передаёт слова через <code>input()</code>. Нужно печатать каждое слово, но как только придёт слово <code>\"СТОП\"</code> — немедленно прервать цикл командой <code>break</code> (само слово <code>\"СТОП\"</code> не печатать!).",
+      "goal": "В цикле <code>while True:</code> считывай <code>word = input()</code>. Если <code>word == \"СТОП\"</code>, выполни <code>break</code>, иначе <code>print(word)</code>.",
+      "lesson": {
+        "title": "Оператор break",
+        "text": "Команда <code>break</code> мгновенно прерывает текущий цикл <code>while</code> или <code>for</code> и передаёт управление коду после цикла.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "while True:\n    x = input()\n    if x == \"конец\":\n        break\n    print(x)"
+      },
+      "starter_code": "# Считывай слова до слова 'СТОП' с помощью break:\n",
+      "hints": [
+        "Идея: напиши while True:, внутри word = input(), if word == 'СТОП': break, иначе print(word).",
+        "Конструкция: if word == 'СТОП': break",
+        "Скелет:\nwhile True:\n    word = input()\n    if word == \"СТОП\":\n        ___\n    print(word)"
+      ],
+      "solution_code": "while True:\n    word = input()\n    if word == \"СТОП\":\n        break\n    print(word)",
+      "solution_explanation": "Как только input() вернул 'СТОП', сработал break и цикл завершился.",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Есть while"
+        },
+        {
+          "type": "ast_requires_break",
+          "label": "Использован break"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "руда",
+            "кристалл"
+          ],
+          "label": "Выведены слова до СТОП"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch6_break",
+        "title": "Оператор break",
+        "summary": "Мгновенно выходит из цикла при выполнении условия.",
+        "example": "while True:\n    w = input()\n    if w == \"СТОП\":\n        break"
+      },
+      "practice_variant": {
+        "story": "Закрепи break!",
+        "goal": "Считывай числа <code>n = int(input())</code> в <code>while True:</code>, складывай в <code>total</code>, а при <code>n == 0</code> выходи через <code>break</code> и выводи <code>total</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_break",
+            "label": "Есть break"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "12",
+            "label": "Сумма 5+7=12"
+          }
+        ],
+        "inputs": [
+          "5",
+          "7",
+          "0"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест 3, 4, 3, 0 -> 10",
+            "inputs": [
+              "3",
+              "4",
+              "3",
+              "0"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "10"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "руда",
+        "кристалл",
+        "СТОП",
+        "лишнее"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест ['факел', 'СТОП']",
+          "inputs": [
+            "факел",
+            "СТОП"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "факел"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_q5",
+      "number": 5,
+      "title": "Обход ловушек (continue)",
+      "stage_type": "Написать с нуля",
+      "topic": "Оператор continue",
+      "target_hint": "Пропусти числа-ловушки",
+      "story": "На полу пещеры плиты от <b>1 до 6</b>, но плиты <b>3</b> и <b>5</b> — ловушки! Пройди по числам <code>1..6</code> в цикле и пропусти 3 и 5 с помощью <code>continue</code>.",
+      "goal": "В цикле <code>while</code> (или <code>for</code>) от 1 до 6: если <code>i == 3 or i == 5</code>, вызови <code>continue</code>, иначе выведи <code>i</code>.",
+      "lesson": {
+        "title": "Оператор continue",
+        "text": "Команда <code>continue</code> пропускает оставшуюся часть текущего шага цикла и сразу переходит к следующей итерации.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for i in range(1, 5):\n    if i == 2:\n        continue\n    print(i)  # 1, 3, 4"
+      },
+      "starter_code": "# Выведи безопасные плиты 1, 2, 4, 6, пропустив 3 и 5 через continue:\n",
+      "hints": [
+        "Идея: при i == 3 or i == 5 выполни continue, чтобы не печатать эти номера.",
+        "Конструкция: if i == 3 or i == 5: continue",
+        "Скелет:\nfor i in range(1, 7):\n    if i == 3 or i == 5:\n        ___\n    print(i)"
+      ],
+      "solution_code": "for i in range(1, 7):\n    if i == 3 or i == 5:\n        continue\n    print(i)",
+      "solution_explanation": "continue пропускает вывод для 3 и 5, печатая только 1, 2, 4, 6.",
+      "checks": [
+        {
+          "type": "ast_requires_continue",
+          "label": "Использован continue"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "1",
+            "2",
+            "4",
+            "6"
+          ],
+          "label": "Выведены безопасные плиты 1, 2, 4, 6"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch6_continue",
+        "title": "Оператор continue",
+        "summary": "Пропускает остаток текущей итерации цикла и переходит к следующей.",
+        "example": "if i == 3:\n    continue"
+      },
+      "practice_variant": {
+        "story": "Закрепи continue!",
+        "goal": "Выведи числа от 1 до 5, пропустив число <code>4</code> через <code>continue</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_continue",
+            "label": "Есть continue"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "1",
+              "2",
+              "3",
+              "5"
+            ],
+            "label": "Без четвёрки"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6_q6",
+      "number": 6,
+      "title": "Загадка подземного колодца",
+      "stage_type": "Предсказать вывод",
+      "topic": "Трассировка while + break",
+      "target_hint": "Предскажи вывод цикла",
+      "story": "У колодца высечен код:<pre class='riddle-code'>x = 1\nwhile x < 20:\n    x = x * 2\n    if x > 10:\n        break\nprint(x)</pre>Какое число окажется в <code>x</code> после выхода?",
+      "goal": "Проследи удвоение <code>x</code> (1 → 2 → 4 → 8 → 16) и выведи итоговое значение через <code>print()</code>.",
+      "lesson": {
+        "title": "Порядок строк перед break",
+        "text": "Сначала <code>8</code> удваивается до <code>16</code>, затем срабатывает <code>16 > 10</code> и <code>break</code> выходит из цикла уже с <code>x = 16</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# 1 -> 3 -> 9 -> break -> 9"
+      },
+      "starter_code": "# Выведи точное число:\n",
+      "hints": [
+        "Идея: после 8 идёт 8 * 2 = 16, которое больше 10 — цикл прерывается на 16.",
+        "Конструкция: print(16)",
+        "Скелет: print(___)"
+      ],
+      "solution_code": "print(16)",
+      "solution_explanation": "x меняется: 1 -> 2 -> 4 -> 8 -> 16 -> break -> print(16).",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "16"
+          ],
+          "label": "Точный ответ: 16"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch6_trace",
+        "title": "Трассировка while + break",
+        "summary": "Проверяй, в какой именно момент цикла меняется переменная — до или после break.",
+        "example": "x = 1\nwhile x < 20:\n    x *= 2\n    if x > 10:\n        break"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка:<pre class='riddle-code'>n = 10\nwhile n > 0:\n    n = n - 3\nprint(n)</pre>",
+        "goal": "Выведи итоговое значение <code>n</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "-2"
+            ],
+            "label": "Точный ответ: -2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6_q7",
+      "number": 7,
+      "title": "Обход завала по стене (лабиринт)",
+      "stage_type": "Написать с нуля",
+      "topic": "Навигация в лабиринте через while hero.can_move()",
+      "target_hint": "Пещерный Кристалл (14, 7)",
+      "story": "Прямо впереди в <b>(11, 7)</b> каменный завал, но сверху над ним есть обходной коридор (через <code>y=5</code>)! Используй <code>while hero.can_move(...)</code>, чтобы обойти завал сверху, спуститься к <b>Пещерному Кристаллу (14, 7)</b> и забрать его!",
+      "goal": "Из <code>(7, 7)</code>:<br>1) Иди вправо до стены: <code>while hero.can_move(\"right\"): hero.move_right(1)</code>.<br>2) Поднимись на 2 клетки вверх (<code>hero.move_up(2)</code>), пройди 4 клетки вправо (<code>hero.move_right(4)</code>), спустись вниз до <code>(14, 7)</code> (<code>hero.move_down(2)</code>) и забери кристалл <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Навигация с hero.can_move()",
+        "text": "Сочетая <code>while hero.can_move(dir):</code> и точные повороты, рыцарь уверенно проходит подземные коридоры без столкновений.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nhero.move_up(2)"
+      },
+      "starter_code": "# Арден в (7, 7), завал в (11, 7), обход сверху по y=5, Кристалл в (14, 7):\n",
+      "hints": [
+        "Идея: иди вправо через while hero.can_move('right'), затем move_up(2), move_right(4), move_down(2) и hero.take().",
+        "Конструкция: while hero.can_move('right'): hero.move_right(1) ...",
+        "Скелет:\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nhero.move_up(2)\nhero.move_right(4)\nhero.move_down(2)\nhero.___()"
+      ],
+      "solution_code": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nhero.move_up(2)\nhero.move_right(4)\nhero.move_down(2)\nhero.take()",
+      "solution_explanation": "Арден обошёл завал по верхнему коридору и подобрал целебный Пещерный Кристалл в (14, 7)!",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован цикл while"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "cave_crystal",
+          "label": "Подобран Пещерный Кристалл"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch6_maze",
+        "title": "Навигация в лабиринте (can_move)",
+        "summary": "hero.can_move(направление) позволяет идти ровно до препятствия.",
+        "example": "while hero.can_move(\"right\"):\n    hero.move_right(1)"
+      },
+      "practice_variant": {
+        "story": "Закрепи while с условием!",
+        "goal": "Считай <code>n = int(input())</code>. Дели <code>n = n // 2</code>, пока <code>n > 1</code>, и посчитай количество делений.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "Для 8 нужно 3 деления"
+          }
+        ],
+        "inputs": [
+          "8"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест 16 -> 4",
+            "inputs": [
+              "16"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "4"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch6_q8",
+      "number": 8,
+      "title": "Подбор правильного кода",
+      "stage_type": "Написать с нуля",
+      "topic": "Проверка ввода в цикле while",
+      "target_hint": "Найди пароль пещеры",
+      "story": "Дверь пещеры перебирает пароли из <code>input()</code>, пока не встретит <code>\"кристалл\"</code>. Посчитай, сколько <b>неверных</b> попыток было до верного пароля, и выведи <code>f\"Ошибок: {errors}\"</code>!",
+      "goal": "Создай <code>errors = 0</code>. В цикле <code>while True:</code> читай <code>p = input()</code>. Если <code>p == \"кристалл\"</code> — выходи через <code>break</code>, иначе увеличивай <code>errors += 1</code>. После цикла выведи <code>f\"Ошибок: {errors}\"</code>.",
+      "lesson": {
+        "title": "Счётчик попыток до break",
+        "text": "Такой шаблон используется в реальных программах для ожидания корректного ввода пользователя!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "tries = 0\nwhile True:\n    if input() == \"ok\":\n        break\n    tries += 1\nprint(tries)"
+      },
+      "starter_code": "# Посчитай неверные пароли до слова 'кристалл':\n",
+      "hints": [
+        "Идея: errors = 0 до цикла; если p == 'кристалл' -> break; иначе errors += 1.",
+        "Конструкция: print(f\"Ошибок: {errors}\")",
+        "Скелет:\nerrors = 0\nwhile True:\n    p = input()\n    if p == \"кристалл\":\n        break\n    errors += 1\nprint(f\"Ошибок: {___}\")"
+      ],
+      "solution_code": "errors = 0\nwhile True:\n    p = input()\n    if p == \"кристалл\":\n        break\n    errors += 1\nprint(f\"Ошибок: {errors}\")",
+      "solution_explanation": "Цикл пропускает неверные пароли, считая их, и останавливается на слове 'кристалл'.",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Есть while"
+        },
+        {
+          "type": "ast_requires_break",
+          "label": "Есть break"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Ошибок: 2",
+          "label": "Выведено: Ошибок: 2"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch6_input_loop",
+        "title": "Цикл ожидания верного ввода",
+        "summary": "Повторяет ввод до нужного значения, считая попытки.",
+        "example": "while True:\n    if input() == \"кристалл\":\n        break"
+      },
+      "practice_variant": {
+        "story": "Закрепи цикл ожидания!",
+        "goal": "Считывай слова до <code>\"выход\"</code> и выведи, сколько слов было введено до него.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "3 слова до выхода"
+          }
+        ],
+        "inputs": [
+          "а",
+          "б",
+          "в",
+          "выход"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест ['выход'] -> 0",
+            "inputs": [
+              "выход"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "0"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "камень",
+        "огонь",
+        "кристалл"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 0 ошибок",
+          "inputs": [
+            "кристалл"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Ошибок: 0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch6_q9",
+      "number": 9,
+      "title": "Каменный Ползун",
+      "stage_type": "Применить в бою",
+      "topic": "Автодвижение + бой до победы while",
+      "target_hint": "Каменный Ползун (19, 7)",
+      "story": "Дальше по туннелю в <b>(19, 7)</b> скрежещет <b>Каменный Ползун</b> (75 HP)! Из <code>(14, 7)</code> дойди до него через <code>while hero.can_move(\"right\"):</code> и разбей циклом <code>while enemy.hp > 0:</code>!",
+      "goal": "Используй цикл <code>while hero.can_move(\"right\"): hero.move_right(1)</code>, затем <code>while enemy.hp > 0: hero.attack()</code>.",
+      "lesson": {
+        "title": "Автопилот на while",
+        "text": "Заметь: этот же короткий скрипт победил бы врага и на 45 HP, и на 75 HP, и на 150 HP — без ручного подсчёта ударов!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()"
+      },
+      "starter_code": "# Дойди до Ползуна (19, 7) и сражайся, пока enemy.hp > 0:\n",
+      "hints": [
+        "Идея: два последовательных цикла while — движение и атака.",
+        "Конструкция: while hero.can_move('right'): ... и while enemy.hp > 0: ...",
+        "Скелет:\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.___()"
+      ],
+      "solution_code": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()",
+      "solution_explanation": "Арден автоматически доходит до (18, 7) и за 5 ударов побеждает Каменного Ползуна!",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован while"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "stone_stalker",
+          "label": "Каменный Ползун повержен"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch6_autopilot",
+        "title": "Боевой автопилот на while",
+        "summary": "Два цикла while автоматически сближают рыцаря с врагом и доводят бой до победы.",
+        "example": "while hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи while!",
+        "goal": "Дано <code>hp = int(input())</code>. Бей по 20 урона в <code>while</code>, пока <code>hp > 0</code>, печатая остаток HP после каждого удара.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "30",
+              "10",
+              "-10"
+            ],
+            "label": "Верный лог урона"
+          }
+        ],
+        "inputs": [
+          "50"
+        ]
+      }
+    },
+    {
+      "id": "ch6_q10",
+      "number": 10,
+      "title": "БОСС: Вечный Голем",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 6 (while, break, continue, бой)",
+      "target_hint": "Вечный Голем (24, 7)",
+      "story": "В сердце пещеры в <b>(24, 7)</b> гудит <b>Вечный Голем</b> (105 HP, неуязвимый щит вечного цикла)! Чтобы остановить его ядро: запусти <code>charge = 0</code> и <code>while True:</code>, увеличивай <code>charge += 1</code>, пропусти нестабильный заряд <code>3</code> через <code>continue</code>, а когда <code>charge == 5</code> — выведи <code>Ядро остановлено</code> и выйди через <code>break</code>! Затем подойди вплотную, разбей Голема циклом <code>while enemy.hp > 0:</code>, шагни на <code>(24, 7)</code> и забери <b>Осколок Гримуара (VI)</b>!",
+      "goal": "1) Цикл <code>while True:</code> с <code>continue</code> (при 3) и <code>break</code> (при 5 с выводом <code>Ядро остановлено</code>).<br>2) Подойди вплотную через <code>while hero.can_move(\"right\"):</code>.<br>3) Разбей Голема через <code>while enemy.hp > 0: hero.attack()</code>.<br>4) Сделай шаг вправо и забери Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 6: while + break + continue",
+        "text": "Здесь работают все инструменты Главы 6 вместе: <code>while True</code>, пропуск шага <code>continue</code>, выход <code>break</code> и боевой цикл <code>while enemy.hp > 0</code>!",
+        "example_caption": "Напоминание:",
+        "example_code": "c = 0\nwhile True:\n    c += 1\n    if c == 3:\n        continue\n    if c == 5:\n        print(\"Ядро остановлено\")\n        break"
+      },
+      "starter_code": "# Останови вечное ядро Голема (continue + break), подойди и сокруши его в цикле while:\n",
+      "hints": [
+        "Идея: сначала цикл while True с continue на 3 и break на 5 (+ print('Ядро остановлено')), затем while can_move('right'), затем while enemy.hp > 0: attack(), затем move_right(1) и take().",
+        "Конструкция: if charge == 3: continue; if charge == 5: print(\"Ядро остановлено\"); break",
+        "Скелет:\ncharge = 0\nwhile True:\n    charge += 1\n    if charge == 3:\n        continue\n    if charge == 5:\n        print(\"Ядро остановлено\")\n        break\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "charge = 0\nwhile True:\n    charge += 1\n    if charge == 3:\n        continue\n    if charge == 5:\n        print(\"Ядро остановлено\")\n        break\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Ядро Голема остановлено с помощью break и continue, 7 ударов в цикле while разбили босса (105 HP), а Пещеры засияли самоцветами!",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован while"
+        },
+        {
+          "type": "ast_requires_break",
+          "label": "Использован break"
+        },
+        {
+          "type": "ast_requires_continue",
+          "label": "Использован continue"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Ядро остановлено",
+          "label": "Щит Голема снят"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "eternal_golem",
+          "label": "Вечный Голем повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_6",
+          "label": "Получен Осколок Гримуара (VI)"
+        }
+      ],
+      "xp_reward": 180,
+      "grimoire_entry": {
+        "id": "chapter6_mastery",
+        "title": "Осколок VI: Власть над while",
+        "summary": "Освоены while, break, continue, навигация can_move() и автобой до победы.",
+        "example": "while enemy.hp > 0:\n    hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 6!",
+        "goal": "Используй <code>while</code>, <code>continue</code> и <code>break</code>, чтобы вывести <code>1, 2, 4</code> (пропусти 3 и остановись на 5).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_while",
+            "label": "Есть while"
+          },
+          {
+            "type": "ast_requires_break",
+            "label": "Есть break"
+          },
+          {
+            "type": "ast_requires_continue",
+            "label": "Есть continue"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "1",
+              "2",
+              "4"
+            ],
+            "label": "Выведены 1, 2, 4"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Вечный Голем",
+          "text": "Я — вечный цикл. У меня нет выхода..."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Покажи ему силу break и continue — останови его ядро и забери Шестой Осколок!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Вечный Голем остановлен! Кристаллы пещер заиграли цветом. Открыта Мастерская II («Угадай число»), а впереди — Великая Библиотека архивариуса Миры!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

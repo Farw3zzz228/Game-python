@@ -1,0 +1,1345 @@
+{
+  "id": 9,
+  "title": "Глава 9: Кузница",
+  "subtitle": "функции, return, модули, random",
+  "boss_name": "Железный Дракон",
+  "initial_world": {
+    "chapter_id": 9,
+    "chapter_name": "Глава 9: Кузница",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          6,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          6,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          23,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ],
+        [
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24,
+          24
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 25,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Огненный Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_8",
+          "name": "Осколок (VIII)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_forge_1",
+        "name": "Горнило Брана",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_forge_2",
+        "name": "Врата Дракона",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "dragon_rune",
+        "name": "Руна Пламени",
+        "icon": "scroll",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_9",
+        "name": "Осколок Гримуара (IX)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "iron_sentinel",
+        "name": "Железный Страж",
+        "type": "golem",
+        "x": 16,
+        "y": 7,
+        "hp": 75,
+        "max_hp": 75,
+        "damage": 6,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "iron_dragon",
+        "name": "Железный Дракон",
+        "type": "dragon",
+        "x": 24,
+        "y": 7,
+        "hp": 125,
+        "max_hp": 125,
+        "damage": 8,
+        "shielded": true,
+        "unshield_phrases": [
+          "КУЗНЯ-100"
+        ],
+        "unshield_message": "Идеально выкованное заклинание расплавляет броню Железного Дракона!",
+        "drops_item_id": "grimoire_shard_9",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch9_q1",
+      "number": 1,
+      "title": "Первое заклинание-функция (def)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Объявление функции def",
+      "target_hint": "Создай и вызови функцию",
+      "story": "Кузнец <b>Бран</b> встречает тебя у огненного горна: «Пора ковать собственные заклинания! В Python они называются <b>функциями</b> и создаются словом <code>def</code>. Напиши функцию <code>forge_cry()</code>, которая печатает <code>Молот и сталь!</code>, и вызови её дважды!»",
+      "goal": "Объяви <code>def forge_cry():</code> с <code>print(\"Молот и сталь!\")</code> и вызови <code>forge_cry()</code> 2 раза.",
+      "lesson": {
+        "title": "Функции (def)",
+        "text": "Функция объединяет набор команд под одним именем. Сначала её <b>объявляют</b> (<code>def имя():</code>), а потом <b>вызывают</b> (<code>имя()</code>) сколько угодно раз.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def greet():\n    print(\"Привет, кузнец!\")\ngreet()\ngreet()"
+      },
+      "starter_code": "# Объяви функцию forge_cry() и вызови её 2 раза:\n",
+      "hints": [
+        "Идея: def forge_cry(): + print('Молот и сталь!'), затем две строки forge_cry().",
+        "Конструкция: def forge_cry():\n    print(\"Молот и сталь!\")",
+        "Скелет:\ndef forge_cry():\n    print(\"Молот и сталь!\")\nforge_cry()\n___()"
+      ],
+      "solution_code": "def forge_cry():\n    print(\"Молот и сталь!\")\nforge_cry()\nforge_cry()",
+      "solution_explanation": "Функция forge_cry() объявлена один раз и вызвана дважды.",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена функция def"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Молот и сталь!",
+            "Молот и сталь!"
+          ],
+          "label": "Выведено дважды"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch9_def",
+        "title": "Функции (def)",
+        "summary": "Упаковывают повторяемый код под одним именем для многократного вызова.",
+        "example": "def forge_cry():\n    print(\"Молот и сталь!\")\nforge_cry()"
+      },
+      "practice_variant": {
+        "story": "Закрепи def!",
+        "goal": "Создай функцию <code>spark()</code>, печатающую <code>Искра!</code>, и вызови её 3 раза.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_def",
+            "label": "Есть def"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Искра!",
+              "Искра!",
+              "Искра!"
+            ],
+            "label": "3 раза"
+          }
+        ]
+      },
+      "cutscene": [
+        {
+          "speaker": "Кузнец Бран",
+          "text": "Добро пожаловать в Великую Кузницу, Арден! Здесь я научу тебя ковать собственные функции, возвращать значения через return и подключать модули!"
+        },
+        {
+          "speaker": "Кузнец Бран",
+          "text": "В глубине кузни пробудился Железный Дракон — одолеть его можно только мастерски выкованными функциями."
+        }
+      ]
+    },
+    {
+      "id": "ch9_q2",
+      "number": 2,
+      "title": "Параметры заклинания",
+      "stage_type": "Написать с нуля",
+      "topic": "Функции с параметрами",
+      "target_hint": "Передай имя и силу в функцию",
+      "story": "Создай функцию <code>cast_rune(element, power)</code>, которая печатает <code>f\"Руна {element}: сила {power}\"</code>. Считай <code>el = input()</code> и <code>pw = int(input())</code> и вызови <code>cast_rune(el, pw)</code>!",
+      "goal": "Объяви <code>def cast_rune(element, power):</code> и вызови её со значениями из <code>input()</code>.",
+      "lesson": {
+        "title": "Параметры функции",
+        "text": "В скобках после имени функции указывают <b>параметры</b> — входные переменные. При вызове на их место подставляются переданные значения.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def strike(weapon, dmg):\n    print(f\"{weapon}: {dmg}\")\nstrike(\"Меч\", 25)"
+      },
+      "starter_code": "# Объяви функцию cast_rune(element, power) и вызови её:\n",
+      "hints": [
+        "Идея: def cast_rune(element, power): print(f'Руна {element}: сила {power}').",
+        "Конструкция: cast_rune(el, pw)",
+        "Скелет:\ndef cast_rune(element, power):\n    print(f\"Руна {element}: сила {power}\")\nel = input()\npw = int(input())\ncast_rune(el, ___)"
+      ],
+      "solution_code": "def cast_rune(element, power):\n    print(f\"Руна {element}: сила {power}\")\nel = input()\npw = int(input())\ncast_rune(el, pw)",
+      "solution_explanation": "Функция cast_rune универсально работает с любыми параметрами из input().",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Есть def"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Руна Огонь: сила 50",
+          "label": "Выведено: Руна Огонь: сила 50"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch9_params",
+        "title": "Параметры функций",
+        "summary": "Позволяют передавать в функцию разные данные при каждом вызове.",
+        "example": "def cast_rune(el, pw):\n    print(f\"Руна {el}: сила {pw}\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи параметры!",
+        "goal": "Напиши функцию <code>greet(name)</code>, печатающую <code>f\"Здравствуй, {name}!\"</code>, и вызови для <code>input()</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_def",
+            "label": "Есть def"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Здравствуй, Бран!",
+            "label": "Верно"
+          }
+        ],
+        "inputs": [
+          "Бран"
+        ]
+      },
+      "inputs": [
+        "Огонь",
+        "50"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест ('Лёд', 30)",
+          "inputs": [
+            "Лёд",
+            "30"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Руна Лёд: сила 30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch9_q3",
+      "number": 3,
+      "title": "Возврат результата (return)",
+      "stage_type": "Написать с нуля",
+      "topic": "Оператор return",
+      "target_hint": "Верни критический урон",
+      "story": "Бран объясняет: «Хорошая функция не только печатает, а <b>возвращает</b> результат через <code>return</code>, чтобы его можно было использовать дальше!» Напиши <code>def calc_damage(base, bonus):</code>, возвращающую <code>(base + bonus) * 2</code>.",
+      "goal": "Объяви <code>calc_damage(base, bonus)</code> с <code>return (base + bonus) * 2</code>, считай <code>a = int(input())</code>, <code>b = int(input())</code> и выведи <code>calc_damage(a, b)</code>.",
+      "lesson": {
+        "title": "Оператор return",
+        "text": "Команда <code>return значение</code> завершает работу функции и отдаёт результат туда, откуда её вызвали: <code>dmg = calc_damage(10, 5)</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def double(x):\n    return x * 2\nres = double(7)\nprint(res)  # 14"
+      },
+      "starter_code": "# Напиши функцию calc_damage(base, bonus) с return:\n",
+      "hints": [
+        "Идея: внутри функции напиши return (base + bonus) * 2.",
+        "Конструкция: result = calc_damage(a, b); print(result)",
+        "Скелет:\ndef calc_damage(base, bonus):\n    return (base + bonus) * ___\na = int(input())\nb = int(input())\nprint(calc_damage(a, b))"
+      ],
+      "solution_code": "def calc_damage(base, bonus):\n    return (base + bonus) * 2\na = int(input())\nb = int(input())\nprint(calc_damage(a, b))",
+      "solution_explanation": "Функция возвращает (15 + 5) * 2 = 40 для первого теста и честно работает на скрытом тесте.",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Есть def"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Использован return"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "40"
+          ],
+          "label": "Результат 40"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch9_return",
+        "title": "Возврат значения: return",
+        "summary": "Отдаёт вычисленное значение из функции обратно в программу.",
+        "example": "def calc_damage(base, bonus):\n    return (base + bonus) * 2"
+      },
+      "practice_variant": {
+        "story": "Закрепи return!",
+        "goal": "Напиши функцию <code>square(x)</code>, возвращающую <code>x * x</code>, и выведи <code>square(int(input()))</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_return",
+            "label": "Есть return"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "49"
+            ],
+            "label": "7*7=49"
+          }
+        ],
+        "inputs": [
+          "7"
+        ]
+      },
+      "inputs": [
+        "15",
+        "5"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест (20, 10) -> 60",
+          "inputs": [
+            "20",
+            "10"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "60"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch9_q4",
+      "number": 4,
+      "title": "Параметр по умолчанию",
+      "stage_type": "Написать с нуля",
+      "topic": "Значения параметров по умолчанию",
+      "target_hint": "Горнило Брана (9, 7)",
+      "story": "Создай функцию <code>heal_amount(base, mult=2)</code>, возвращающую <code>base * mult</code>. Вызови её сначала с одним аргументом <code>heal_amount(10)</code> (сработает <code>mult=2</code> -> <code>20</code>), а потом с двумя <code>heal_amount(10, 3)</code> (-> <code>30</code>) — и откроется Горнило Брана!",
+      "goal": "Объяви <code>def heal_amount(base, mult=2): return base * mult</code> и выведи <code>heal_amount(10)</code> и <code>heal_amount(10, 3)</code>.",
+      "lesson": {
+        "title": "Значения по умолчанию",
+        "text": "Если задать параметру значение по умолчанию (<code>mult=2</code>), то при вызове его можно не указывать — подставится <code>2</code>, а если указать — подставится новое значение.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def power(x, p=2):\n    return x ** p\nprint(power(3), power(3, 3))  # 9 27"
+      },
+      "starter_code": "# Объяви heal_amount(base, mult=2) и проверь оба вызова:\n",
+      "hints": [
+        "Идея: def heal_amount(base, mult=2): return base * mult.",
+        "Конструкция: print(heal_amount(10), heal_amount(10, 3))",
+        "Скелет:\ndef heal_amount(base, mult=2):\n    return base * mult\nprint(heal_amount(10), heal_amount(10, ___))"
+      ],
+      "solution_code": "def heal_amount(base, mult=2):\n    return base * mult\nprint(heal_amount(10), heal_amount(10, 3))",
+      "solution_explanation": "Оба вызова вернули 20 и 30, а Горнило Брана открылось!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Есть def"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Есть return"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "20 30",
+          "label": "Выведено: 20 30"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch9_defaults",
+        "title": "Параметры по умолчанию",
+        "summary": "Позволяют делать аргументы функции необязательными.",
+        "example": "def heal_amount(base, mult=2):\n    return base * mult"
+      },
+      "practice_variant": {
+        "story": "Закрепи параметр по умолчанию!",
+        "goal": "Напиши <code>def tag(text, mark='!'): return text + mark</code> и выведи <code>tag('Бой')</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_def",
+            "label": "Есть def"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Бой!",
+            "label": "Выведено Бой!"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_forge_1",
+          "name": "Горнило Брана"
+        }
+      ]
+    },
+    {
+      "id": "ch9_q5",
+      "number": 5,
+      "title": "Область видимости (UnboundLocalError)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Локальные переменные и return",
+      "target_hint": "Почини область видимости",
+      "story": "Ученик кузнеца попытался изменить внешнюю переменную <code>heat</code> прямо внутри функции и получил <code>UnboundLocalError</code>! Исправь функцию так, чтобы она принимала <code>heat</code> параметром и возвращала новое значение через <code>return</code>.",
+      "goal": "Передай <code>heat</code> параметром в <code>add_heat(heat, delta)</code>, верни <code>heat + delta</code> и сохрани результат: <code>heat = add_heat(heat, 25)</code>.",
+      "lesson": {
+        "title": "Область видимости (Scope)",
+        "text": "Переменные, созданные внутри функции, <b>локальные</b> — они не видны снаружи. Лучший стиль в Python: передавать данные в функцию через параметры и забирать ответ через <code>return</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def boost(val, add):\n    return val + add\nx = 10\nx = boost(x, 5)"
+      },
+      "starter_code": "# Исправь UnboundLocalError: передай heat параметром и верни через return:\nheat = 50\ndef add_heat():\n    heat = heat + 25\nadd_heat()\nprint(heat)\n",
+      "hints": [
+        "Идея: def add_heat(h, delta): return h + delta, затем heat = add_heat(heat, 25).",
+        "Конструкция: heat = add_heat(heat, 25)",
+        "Скелет:\nheat = 50\ndef add_heat(h, delta):\n    return h + delta\nheat = add_heat(heat, 25)\nprint(heat)"
+      ],
+      "solution_code": "heat = 50\ndef add_heat(h, delta):\n    return h + delta\nheat = add_heat(heat, 25)\nprint(heat)",
+      "solution_explanation": "Чистая функция с параметром и return избавляет от UnboundLocalError и выводит 75.",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Есть def"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Есть return"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "75"
+          ],
+          "label": "Выведено 75"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch9_scope",
+        "title": "Область видимости (Scope)",
+        "summary": "Передавай данные в функцию параметрами и возвращай результат через return.",
+        "example": "def add_heat(h, delta):\n    return h + delta"
+      },
+      "practice_variant": {
+        "story": "Закрепи чистую функцию!",
+        "goal": "Напиши <code>def inc(x): return x + 1</code>, примени к <code>n = 9</code> и выведи <code>10</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_return",
+            "label": "Есть return"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "10"
+            ],
+            "label": "Выведено 10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch9_q6",
+      "number": 6,
+      "title": "Модуль math — магия точности",
+      "stage_type": "Написать с нуля",
+      "topic": "Импорт модуля import math",
+      "target_hint": "Вычисли корень и округление",
+      "story": "В Python есть встроенные <b>модули</b> — готовые библиотеки заклинаний! Подключи <code>import math</code>, считай целое число <code>area = int(input())</code> и выведи его квадратный корень <code>int(math.sqrt(area))</code>!",
+      "goal": "Подключи <code>import math</code>, считай <code>area = int(input())</code> и выведи <code>int(math.sqrt(area))</code>.",
+      "lesson": {
+        "title": "Импорт модулей (import)",
+        "text": "Команда <code>import math</code> подключает математический модуль: <code>math.sqrt(x)</code> (квадратный корень), <code>math.ceil(x)</code> (округление вверх), <code>math.pi</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "import math\nprint(math.sqrt(25))  # 5.0"
+      },
+      "starter_code": "# Подключи import math и выведи int(math.sqrt(area)):\n",
+      "hints": [
+        "Идея: напиши import math в первой строке, затем area = int(input()) и print(int(math.sqrt(area))).",
+        "Конструкция: import math\nprint(int(math.sqrt(area)))",
+        "Скелет:\nimport ___\narea = int(input())\nprint(int(math.sqrt(area)))"
+      ],
+      "solution_code": "import math\narea = int(input())\nprint(int(math.sqrt(area)))",
+      "solution_explanation": "math.sqrt(81) равно 9.0, int(...) даёт 9.",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "math",
+          "label": "Подключён модуль math"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "9"
+          ],
+          "label": "Корень из 81 равен 9"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch9_math",
+        "title": "Модуль math",
+        "summary": "Даёт математические функции: math.sqrt(), math.ceil(), math.floor(), math.pi.",
+        "example": "import math\nprint(math.sqrt(81))"
+      },
+      "practice_variant": {
+        "story": "Закрепи math!",
+        "goal": "Подключи <code>import math</code> и округли вверх число <code>4.2</code> через <code>math.ceil(4.2)</code> (<code>5</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "math",
+            "label": "Есть import math"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "5"
+            ],
+            "label": "Выведено 5"
+          }
+        ]
+      },
+      "inputs": [
+        "81"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 144 -> 12",
+          "inputs": [
+            "144"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "12"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch9_q7",
+      "number": 7,
+      "title": "Кости удачи (модуль random)",
+      "stage_type": "Написать с нуля",
+      "topic": "Модуль random: randint() и choice()",
+      "target_hint": "Брось рунную кость",
+      "story": "Кузнец испытывает удачу! Подключи <code>import random</code>, задай зерно <code>random.seed(42)</code> (чтобы результат был воспроизводим), выбери случайную руну из списка <code>runes</code> через <code>random.choice(runes)</code> и брось кость <code>random.randint(1, 6)</code>!",
+      "goal": "Подключи <code>import random</code>, вызови <code>random.seed(42)</code> и выведи <code>random.choice(runes)</code> и <code>random.randint(1, 6)</code>.",
+      "lesson": {
+        "title": "Модуль random",
+        "text": "• <code>random.randint(a, b)</code> — случайное целое от <code>a</code> до <code>b</code> включительно.<br>• <code>random.choice(seq)</code> — случайный элемент списка.<br>• <code>random.seed(n)</code> фиксирует последовательность для тестов.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "import random\nrandom.seed(1)\nprint(random.randint(1, 10))"
+      },
+      "starter_code": "# Подключи random, вызови random.seed(42), выбери руну и брось кость 1..6:\n",
+      "hints": [
+        "Идея: import random, random.seed(42), print(random.choice(runes), random.randint(1, 6)).",
+        "Конструкция: random.choice(runes) и random.randint(1, 6)",
+        "Скелет:\nimport random\nrandom.seed(42)\nprint(random.choice(runes), random.randint(1, 6))"
+      ],
+      "solution_code": "import random\nrandom.seed(42)\nprint(random.choice(runes), random.randint(1, 6))",
+      "solution_explanation": "При seed(42) random.choice(runes) выбирает 'огонь', а random.randint(1, 6) выдаёт 1.",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "random",
+          "label": "Подключён модуль random"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "огонь 1",
+          "label": "Воспроизводимый бросок: огонь 1"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch9_random",
+        "title": "Модуль random",
+        "summary": "Генерирует случайные числа randint(a, b) и случайный выбор choice(list).",
+        "example": "import random\nroll = random.randint(1, 6)"
+      },
+      "practice_variant": {
+        "story": "Закрепи random!",
+        "goal": "Подключи <code>import random</code>, вызови <code>random.seed(7)</code> и выведи <code>random.randint(1, 10)</code> (<code>6</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "random",
+            "label": "Есть import random"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "6",
+            "label": "Выведено 6"
+          }
+        ]
+      },
+      "variables": {
+        "runes": [
+          "свет",
+          "лёд",
+          "огонь"
+        ]
+      }
+    },
+    {
+      "id": "ch9_q8",
+      "number": 8,
+      "title": "Загадка кузнечных функций",
+      "stage_type": "Предсказать вывод",
+      "topic": "Трассировка вызовов функций",
+      "target_hint": "Предскажи итог цепочки функций",
+      "story": "На наковальне выгравирован код:<pre class='riddle-code'>def f(x):\n    return x + 3\ndef g(y):\n    return f(y) * 2\nprint(g(4))</pre>Что напечатает эта программа?",
+      "goal": "Проследи: <code>g(4)</code> вызывает <code>f(4)</code> (= 7) и умножает на 2. Выведи итоговое число.",
+      "lesson": {
+        "title": "Функция вызывает другую функцию",
+        "text": "Выполнение идёт изнутри наружу: сначала вычисляется <code>f(4) = 7</code>, затем <code>7 * 2 = 14</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# f(4) -> 7, g(4) -> 14"
+      },
+      "starter_code": "# Выведи точное число:\n",
+      "hints": [
+        "Идея: f(4) = 4 + 3 = 7, затем 7 * 2 = 14.",
+        "Конструкция: print(14)",
+        "Скелет: print(___)"
+      ],
+      "solution_code": "print(14)",
+      "solution_explanation": "g(4) = f(4) * 2 = 7 * 2 = 14.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "14"
+          ],
+          "label": "Точный ответ: 14"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch9_trace",
+        "title": "Вложенные вызовы функций",
+        "summary": "Одна функция может вызывать другую и использовать её return.",
+        "example": "def g(y):\n    return f(y) * 2"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка:<pre class='riddle-code'>def p(n):\n    return n * 3\nprint(p(2) + p(3))</pre>",
+        "goal": "Выведи итог.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "15"
+            ],
+            "label": "Точный ответ: 15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch9_q9",
+      "number": 9,
+      "title": "Боевая функция против Железного Стража",
+      "stage_type": "Применить в бою",
+      "topic": "Своё боевое заклинание-функция",
+      "target_hint": "Руна (14, 7) и Железный Страж (16, 7)",
+      "story": "За Горнилом Брана в <b>(14, 7)</b> лежит <b>Руна Пламени</b>, а в <b>(16, 7)</b> стоит <b>Железный Страж</b> (75 HP)! Напиши свою функцию <code>def defeat_enemy():</code>, внутри которой Арден подходит к врагу и бьёт его до победы в цикле <code>while</code>!",
+      "goal": "1) Объяви <code>def defeat_enemy():</code> с <code>while hero.can_move(\"right\"): hero.move_right(1)</code> и <code>while enemy.hp > 0: hero.attack()</code>.<br>2) Дойди до Руны в <code>(14, 7)</code> (<code>hero.move_right(11)</code>), возьми её <code>hero.take()</code> и вызови <code>defeat_enemy()</code>!",
+      "lesson": {
+        "title": "Команды рыцаря внутри функций",
+        "text": "Теперь ты можешь собирать целые боевые приёмы в одну функцию и вызывать их одной строкой!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def rush_and_hit():\n    while hero.can_move(\"right\"):\n        hero.move_right(1)\n    while enemy.hp > 0:\n        hero.attack()"
+      },
+      "starter_code": "# Арден в (3, 7), Руна в (14, 7), Железный Страж (75 HP) в (16, 7):\n",
+      "hints": [
+        "Идея: объяви def defeat_enemy():, пройди 11 шагов к руне, вызови take(), а затем defeat_enemy().",
+        "Конструкция: def defeat_enemy(): ... hero.move_right(11); hero.take(); defeat_enemy()",
+        "Скелет:\ndef defeat_enemy():\n    while hero.can_move(\"right\"):\n        hero.move_right(1)\n    while enemy.hp > 0:\n        hero.attack()\nhero.move_right(11)\nhero.take()\ndefeat_enemy()"
+      ],
+      "solution_code": "def defeat_enemy():\n    while hero.can_move(\"right\"):\n        hero.move_right(1)\n    while enemy.hp > 0:\n        hero.attack()\nhero.move_right(11)\nhero.take()\ndefeat_enemy()",
+      "solution_explanation": "Руна Пламени взята, функция defeat_enemy() сокрушила Железного Стража и открыла Врата Дракона!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена боевая функция def"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "dragon_rune",
+          "label": "Подобрана Руна Пламени"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "iron_sentinel",
+          "label": "Железный Страж повержен"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch9_combat_func",
+        "title": "Боевые функции",
+        "summary": "Упаковывают движение и бой в многоразовые заклинания.",
+        "example": "def defeat_enemy():\n    while enemy.hp > 0:\n        hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи боевую функцию!",
+        "goal": "Напиши функцию <code>def combo(n):</code>, которая в цикле печатает <code>Удар</code> ровно <code>n</code> раз, и вызови <code>combo(3)</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_def",
+            "label": "Есть def"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Удар",
+              "Удар",
+              "Удар"
+            ],
+            "label": "3 удара"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_forge_2",
+          "name": "Врата Дракона"
+        }
+      ]
+    },
+    {
+      "id": "ch9_q10",
+      "number": 10,
+      "title": "БОСС: Железный Дракон",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 9 (def, return, math, бой)",
+      "target_hint": "Железный Дракон (24, 7)",
+      "story": "За Вратами в <b>(24, 7)</b> ревёт <b>Железный Дракон</b> (125 HP, броня Закалки)! Чтобы расплавить его броню:<br>1) Подключи <code>import math</code>.<br>2) Объяви функцию <code>def forge_spell(power):</code>, которая возвращает <code>f\"КУЗНЯ-{int(math.sqrt(power)) * 10}\"</code> (для <code>100</code> вернёт <code>КУЗНЯ-100</code>).<br>3) Выведи <code>forge_spell(100)</code>, подойди к Дракону, победи его через функцию <code>slay_dragon()</code> (5 ударов по 25 = 125 HP), шагни на <code>(24, 7)</code> и забери <b>Осколок Гримуара (IX)</b>!",
+      "goal": "1) <code>import math</code> + функция <code>forge_spell(power)</code> с <code>return</code>.<br>2) Выведи <code>forge_spell(100)</code>.<br>3) Подойди вплотную, победи Железного Дракона, шагни на <code>(24, 7)</code> и забери Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 9",
+        "text": "Собственная функция + модуль <code>math</code> расплавляют броню Дракона, а боевой цикл завершает битву!",
+        "example_caption": "Напоминание:",
+        "example_code": "import math\ndef forge_spell(p):\n    return f\"КУЗНЯ-{int(math.sqrt(p)) * 10}\""
+      },
+      "starter_code": "# Выкуй заклинание с import math и def/return и сокруши Железного Дракона:\n",
+      "hints": [
+        "Идея: import math, def forge_spell(p): return f'КУЗНЯ-{int(math.sqrt(p)) * 10}', print(forge_spell(100)), while can_move('right'), while enemy.hp > 0: attack(), move_right(1), take().",
+        "Конструкция: print(forge_spell(100)) снимает броню Дракона.",
+        "Скелет:\nimport math\ndef forge_spell(power):\n    return f\"КУЗНЯ-{int(math.sqrt(power)) * 10}\"\nprint(forge_spell(100))\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "import math\ndef forge_spell(power):\n    return f\"КУЗНЯ-{int(math.sqrt(power)) * 10}\"\nprint(forge_spell(100))\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Заклинание КУЗНЯ-100 расплавило броню Железного Дракона, 5 ударов по 25 снесли 125 HP, и Кузница вновь засияла!",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "math",
+          "label": "Подключён модуль math"
+        },
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена функция def"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Использован return"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "КУЗНЯ-100",
+          "label": "Броня Дракона расплавлена"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "iron_dragon",
+          "label": "Железный Дракон повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_9",
+          "label": "Получен Осколок Гримуара (IX)"
+        }
+      ],
+      "xp_reward": 210,
+      "grimoire_entry": {
+        "id": "chapter9_mastery",
+        "title": "Осколок IX: Мастер Функций",
+        "summary": "Освоены def, параметры, return, область видимости, модули math и random.",
+        "example": "def forge_spell(p):\n    return f\"КУЗНЯ-{int(math.sqrt(p)) * 10}\""
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 9!",
+        "goal": "Подключи <code>import math</code>, напиши <code>def root10(x): return int(math.sqrt(x)) * 10</code> и выведи <code>root10(25)</code> (<code>50</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "math",
+            "label": "Есть import math"
+          },
+          {
+            "type": "ast_requires_return",
+            "label": "Есть return"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "50"
+            ],
+            "label": "Выведено 50"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Железный Дракон",
+          "text": "Р-Р-Р! Моя броня выкована из вечного железа!"
+        },
+        {
+          "speaker": "Бран",
+          "text": "Выкуй собственную функцию с math.sqrt() и расплавь его броню!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Бран",
+          "text": "Железный Дракон повержен! Девятый Осколок твой! Открылась Мастерская III («Менеджер паролей»), а впереди — Руины и искусство отладки try/except!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

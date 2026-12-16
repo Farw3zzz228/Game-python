@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Код и Клинок
+Name[en]=Code & Blade
+GenericName=Python RPG
+Comment=Пошаговая фэнтези-RPG для изучения Python
+Comment[en]=Turn-based fantasy RPG for learning Python
+Exec=kod-i-klinok
+Icon=kod-i-klinok
+Terminal=false
+Categories=Game;Education;Development;
+Keywords=python;rpg;programming;learning;game;код;клинок;
+StartupNotify=true
+StartupWMClass=kod-i-klinok

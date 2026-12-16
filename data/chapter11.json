@@ -1,0 +1,1424 @@
+{
+  "id": 11,
+  "title": "Глава 11: Архив",
+  "subtitle": "файлы, with, csv, json",
+  "boss_name": "Пожиратель Летописей",
+  "initial_world": {
+    "chapter_id": 11,
+    "chapter_name": "Глава 11: Архив",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          27,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ],
+        [
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28,
+          28
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 25,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Огненный Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_10",
+          "name": "Осколок (X)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_arch_1",
+        "name": "Хранилище Свитков",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_arch_2",
+        "name": "Зал Летописей",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "archive_seal",
+        "name": "Печать Летописца",
+        "icon": "scroll",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_11",
+        "name": "Осколок Гримуара (XI)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "ink_shade",
+        "name": "Чернильная Тень",
+        "type": "shadow",
+        "x": 16,
+        "y": 7,
+        "hp": 75,
+        "max_hp": 75,
+        "damage": 6,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "chronicle_devourer",
+        "name": "Пожиратель Летописей",
+        "type": "devourer",
+        "x": 24,
+        "y": 7,
+        "hp": 150,
+        "max_hp": 150,
+        "damage": 8,
+        "shielded": true,
+        "unshield_phrases": [
+          "ИМЕНА ВОССТАНОВЛЕНЫ: 3"
+        ],
+        "unshield_message": "Восстановленные имена из архивов выжигают Пожирателя Летописей!",
+        "drops_item_id": "grimoire_shard_11",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch11_q1",
+      "number": 1,
+      "title": "Чтение древнего файла (with open)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Открытие и чтение файла через with",
+      "target_hint": "Прочти файл names.txt",
+      "story": "В Великом Архиве Мира показывает тебе уцелевший файл <code>names.txt</code>. Открой его с помощью <code>with open(\"names.txt\", \"r\") as f:</code>, прочитай содержимое методом <code>f.read()</code> и выведи на экран!",
+      "goal": "Открой <code>names.txt</code> через <code>with open(...) as f:</code> и выведи <code>f.read().strip()</code>.",
+      "lesson": {
+        "title": "Контекстный менеджер with open()",
+        "text": "Запись <code>with open(\"file.txt\", \"r\") as f:</code> открывает файл для чтения и <b>автоматически закрывает</b> его после выхода из блока — даже если возникла ошибка!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "with open(\"note.txt\", \"r\") as f:\n    text = f.read()\nprint(text)"
+      },
+      "starter_code": "# Прочти файл names.txt с помощью with open():\n",
+      "hints": [
+        "Идея: with open('names.txt', 'r') as f: text = f.read(), print(text.strip()).",
+        "Конструкция: with open(\"names.txt\", \"r\") as f:",
+        "Скелет:\nwith open(\"names.txt\", \"r\") as f:\n    text = f.read()\nprint(text.strip())"
+      ],
+      "solution_code": "with open(\"names.txt\", \"r\") as f:\n    text = f.read()\nprint(text.strip())",
+      "solution_explanation": "Файл names.txt прочитан через безопасный блок with и вывел все имена.",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with open()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Элара",
+          "label": "Прочитано имя Элара"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch11_with_read",
+        "title": "Чтение файлов: with open()",
+        "summary": "Безопасно открывает и автоматически закрывает файл.",
+        "example": "with open(\"names.txt\", \"r\") as f:\n    text = f.read()"
+      },
+      "practice_variant": {
+        "story": "Закрепи чтение файла!",
+        "goal": "Прочти файл <code>msg.txt</code> через <code>with open</code> и выведи его текст.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Голос",
+            "label": "Прочитано"
+          }
+        ],
+        "virtual_files": {
+          "msg.txt": "Голос Элдории"
+        }
+      },
+      "virtual_files": {
+        "names.txt": "Арден\nМира\nЭлара\n"
+      },
+      "cutscene": [
+        {
+          "speaker": "Архивариус Мира",
+          "text": "Мы достигли Великого Архива! Здесь хранятся текстовые, CSV и JSON-летописи со стёртыми именами жителей."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Пора освоить работу с файлами, чтобы вернуть миру память!"
+        }
+      ]
+    },
+    {
+      "id": "ch11_q2",
+      "number": 2,
+      "title": "Подсчёт строк в свитке",
+      "stage_type": "Написать с нуля",
+      "topic": "Построчное чтение файла (for line in f)",
+      "target_hint": "Посчитай уцелевшие имена",
+      "story": "В файле <code>citizens.txt</code> на каждой строке записано по одному имени (иногда попадаются пустые строки). Прочитай файл построчно через <code>for line in f:</code> и посчитай количество <b>непустых</b> строк!",
+      "goal": "Открой <code>citizens.txt</code> в <code>with</code>, пройди по строкам, отбрось пустые через <code>if line.strip():</code> и выведи количество (<code>4</code>).",
+      "lesson": {
+        "title": "Построчное чтение",
+        "text": "Файловый объект <code>f</code> можно перебирать напрямую в цикле <code>for line in f:</code> — метод <code>line.strip()</code> убирает перенос строки <code>\\n</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "count = 0\nwith open(\"a.txt\") as f:\n    for line in f:\n        if line.strip():\n            count += 1"
+      },
+      "starter_code": "# Посчитай непустые строки в файле citizens.txt:\n",
+      "hints": [
+        "Идея: for line in f: if line.strip(): count += 1.",
+        "Конструкция: with open('citizens.txt') as f: ...",
+        "Скелет:\ncount = 0\nwith open(\"citizens.txt\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            count += 1\nprint(count)"
+      ],
+      "solution_code": "count = 0\nwith open(\"citizens.txt\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            count += 1\nprint(count)",
+      "solution_explanation": "Построчный перебор аккуратно отсеял пустую строку и насчитал 4 имени.",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "ast_requires_for",
+          "label": "Использован for"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "4"
+          ],
+          "label": "Найдено 4 имени"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch11_readlines",
+        "title": "Построчное чтение файла",
+        "summary": "Цикл for line in f: читает файл строка за строкой, не перегружая память.",
+        "example": "for line in f:\n    if line.strip():\n        count += 1"
+      },
+      "practice_variant": {
+        "story": "Закрепи подсчёт строк!",
+        "goal": "Посчитай непустые строки в <code>log.txt</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "2"
+            ],
+            "label": "2 строки"
+          }
+        ],
+        "virtual_files": {
+          "log.txt": "строка 1\n\nстрока 2\n"
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с 2 именами",
+          "virtual_files": {
+            "citizens.txt": "А\n\nБ\n"
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "2"
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_files": {
+        "citizens.txt": "Бран\nМира\n\nОрвен\nЭлара\n"
+      }
+    },
+    {
+      "id": "ch11_q3",
+      "number": 3,
+      "title": "Запись новой летописи (режим 'w')",
+      "stage_type": "Написать с нуля",
+      "topic": "Запись в файл (open(..., 'w'))",
+      "target_hint": "Сохрани восстановленные имена",
+      "story": "Создай файл <code>restored.txt</code> в режиме записи <code>\"w\"</code> и запиши туда две строки: <code>Арден\\n</code> и <code>Элара\\n</code>!",
+      "goal": "Открой <code>restored.txt</code> через <code>with open(\"restored.txt\", \"w\") as f:</code> и запиши оба имени методом <code>f.write(...)</code>.",
+      "lesson": {
+        "title": "Запись в файл (режим 'w')",
+        "text": "Режим <code>\"w\"</code> создаёт новый файл (или перезаписывает существующий). Метод <code>f.write(\"текст\\n\")</code> записывает строку в файл.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "with open(\"out.txt\", \"w\") as f:\n    f.write(\"Строка 1\\n\")"
+      },
+      "starter_code": "# Запиши 'Арден' и 'Элара' в файл restored.txt:\n",
+      "hints": [
+        "Идея: with open('restored.txt', 'w') as f: f.write('Арден\\n'); f.write('Элара\\n').",
+        "Конструкция: f.write(\"Арден\\nЭлара\\n\")",
+        "Скелет:\nwith open(\"restored.txt\", \"w\") as f:\n    f.write(\"Арден\\n\")\n    f.write(\"Элара\\n\")\nprint(\"Записано\")"
+      ],
+      "solution_code": "with open(\"restored.txt\", \"w\") as f:\n    f.write(\"Арден\\n\")\n    f.write(\"Элара\\n\")\nprint(\"Записано\")",
+      "solution_explanation": "Файл restored.txt создан и содержит восстановленные имена.",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "file_contains",
+          "filename": "restored.txt",
+          "value": "Арден",
+          "label": "В restored.txt записан Арден"
+        },
+        {
+          "type": "file_contains",
+          "filename": "restored.txt",
+          "value": "Элара",
+          "label": "В restored.txt записана Элара"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch11_write",
+        "title": "Запись файла: open(..., 'w')",
+        "summary": "Режим 'w' создаёт файл для записи; f.write() записывает строки.",
+        "example": "with open(\"restored.txt\", \"w\") as f:\n    f.write(\"Арден\\n\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи запись файла!",
+        "goal": "Запиши слово <code>Свет</code> в файл <code>beacon.txt</code> через <code>with open</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "file_contains",
+            "filename": "beacon.txt",
+            "value": "Свет",
+            "label": "Записано в beacon.txt"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch11_q4",
+      "number": 4,
+      "title": "Таблицы CSV (модуль csv)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Чтение CSV через csv.DictReader",
+      "target_hint": "Хранилище Свитков (9, 7)",
+      "story": "В архиве хранится таблица <code>heroes.csv</code> с колонками <code>name,xp</code>. Подключи <code>import csv</code>, прочитай её через <code>csv.DictReader(f)</code>, посчитай сумму всех <code>int(row[\"xp\"])</code> и выведи итог — Хранилище Свитков откроется!",
+      "goal": "Подключи <code>import csv</code>, открой <code>heroes.csv</code> через <code>with</code>, обойди <code>csv.DictReader(f)</code> и выведи сумму <code>int(row[\"xp\"])</code>.",
+      "lesson": {
+        "title": "Модуль csv и csv.DictReader",
+        "text": "CSV — это таблица, разделённая запятыми. <code>csv.DictReader(f)</code> автоматически читает первую строку как заголовки и отдаёт каждую строку таблицы в виде <b>словаря</b>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "import csv\nwith open(\"shop.csv\") as f:\n    for row in csv.DictReader(f):\n        print(row[\"item\"], row[\"price\"])"
+      },
+      "starter_code": "# Прочитай heroes.csv через csv.DictReader и посчитай сумму xp:\n",
+      "hints": [
+        "Идея: import csv, total = 0, with open('heroes.csv') as f: for row in csv.DictReader(f): total += int(row['xp']).",
+        "Конструкция: csv.DictReader(f) + int(row[\"xp\"])",
+        "Скелет:\nimport csv\ntotal = 0\nwith open(\"heroes.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"xp\"])\nprint(total)"
+      ],
+      "solution_code": "import csv\ntotal = 0\nwith open(\"heroes.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"xp\"])\nprint(total)",
+      "solution_explanation": "csv.DictReader разобрал таблицу и просуммировал 120 + 80 + 100 = 300, открыв Хранилище Свитков!",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "csv",
+          "label": "Подключён модуль csv"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "300"
+          ],
+          "label": "Сумма XP: 300"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch11_csv_read",
+        "title": "Чтение таблиц: csv.DictReader",
+        "summary": "Превращает каждую строку CSV-файла в удобный словарь по заголовкам столбцов.",
+        "example": "import csv\nwith open(\"heroes.csv\") as f:\n    for row in csv.DictReader(f):\n        total += int(row[\"xp\"])"
+      },
+      "practice_variant": {
+        "story": "Закрепи CSV!",
+        "goal": "В файле <code>items.csv</code> столбцы <code>name,cost</code>. Выведи сумму <code>int(row['cost'])</code> (<code>45</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "csv",
+            "label": "Есть import csv"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "45"
+            ],
+            "label": "45"
+          }
+        ],
+        "virtual_files": {
+          "items.csv": "name,cost\nмеч,30\nщит,15\n"
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с другой таблицей",
+          "virtual_files": {
+            "heroes.csv": "name,xp\nА,50\nБ,25\n"
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "75"
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_files": {
+        "heroes.csv": "name,xp\nАрден,120\nБран,80\nМира,100\n"
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_arch_1",
+          "name": "Хранилище Свитков"
+        }
+      ]
+    },
+    {
+      "id": "ch11_q5",
+      "number": 5,
+      "title": "Фильтрация CSV-реестра",
+      "stage_type": "Написать с нуля",
+      "topic": "Фильтрация строк CSV с условием if",
+      "target_hint": "Найди пропавших жителей",
+      "story": "В файле <code>registry.csv</code> колонки <code>name,status</code>. Найди и выведи имена всех жителей, у которых <code>row[\"status\"] == \"стёрт\"</code>!",
+      "goal": "Подключи <code>import csv</code>, прочитай <code>registry.csv</code> через <code>csv.DictReader(f)</code> и выведи <code>row[\"name\"]</code> для всех со статусом <code>\"стёрт\"</code>.",
+      "lesson": {
+        "title": "Фильтрация таблиц",
+        "text": "Соединяя <code>csv.DictReader</code> и <code>if</code>, можно за 5 строк обрабатывать таблицы из тысяч записей!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for row in csv.DictReader(f):\n    if row[\"role\"] == \"маг\":\n        print(row[\"name\"])"
+      },
+      "starter_code": "# Выведи имена со status == 'стёрт' из registry.csv:\n",
+      "hints": [
+        "Идея: if row['status'] == 'стёрт': print(row['name']).",
+        "Конструкция: csv.DictReader(f) + if",
+        "Скелет:\nimport csv\nwith open(\"registry.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        if row[\"status\"] == \"стёрт\":\n            print(row[\"name\"])"
+      ],
+      "solution_code": "import csv\nwith open(\"registry.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        if row[\"status\"] == \"стёрт\":\n            print(row[\"name\"])",
+      "solution_explanation": "Найдены оба стёртых имени: Элара и Торин.",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "csv",
+          "label": "Есть import csv"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Элара",
+            "Торин"
+          ],
+          "label": "Найдены Элара и Торин"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch11_csv_filter",
+        "title": "Фильтрация CSV",
+        "summary": "Позволяет выбирать нужные строки из табличных файлов.",
+        "example": "if row[\"status\"] == \"стёрт\":\n    print(row[\"name\"])"
+      },
+      "practice_variant": {
+        "story": "Закрепи фильтр CSV!",
+        "goal": "Из <code>city.csv</code> (<code>name,role</code>) выведи всех с <code>role == 'кузнец'</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "csv",
+            "label": "Есть csv"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Бран"
+            ],
+            "label": "Бран"
+          }
+        ],
+        "virtual_files": {
+          "city.csv": "name,role\nБран,кузнец\nМира,маг\n"
+        }
+      },
+      "virtual_files": {
+        "registry.csv": "name,status\nБран,жив\nЭлара,стёрт\nМира,жив\nТорин,стёрт\n"
+      }
+    },
+    {
+      "id": "ch11_q6",
+      "number": 6,
+      "title": "Чтение JSON-хроники (json.load)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Модуль json: json.load()",
+      "target_hint": "Прочти chronicle.json",
+      "story": "Древняя летопись сохранена в формате <b>JSON</b> (<code>chronicle.json</code>) — самом популярном формате обмена данными! Подключи <code>import json</code>, загрузи файл через <code>data = json.load(f)</code> и выведи <code>f\"{data['kingdom']}: {len(data['shards'])}\"</code>!",
+      "goal": "Подключи <code>import json</code>, открой <code>chronicle.json</code>, вызови <code>data = json.load(f)</code> и выведи <code>f\"{data['kingdom']}: {len(data['shards'])}\"</code>.",
+      "lesson": {
+        "title": "Модуль json (json.load)",
+        "text": "<code>json.load(f)</code> превращает JSON-файл прямо в готовый словарь или список Python!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "import json\nwith open(\"save.json\") as f:\n    d = json.load(f)\nprint(d[\"level\"])"
+      },
+      "starter_code": "# Прочти chronicle.json через json.load(f):\n",
+      "hints": [
+        "Идея: import json, with open('chronicle.json') as f: data = json.load(f), print(f\"{data['kingdom']}: {len(data['shards'])}\").",
+        "Конструкция: data = json.load(f)",
+        "Скелет:\nimport json\nwith open(\"chronicle.json\", \"r\") as f:\n    data = json.load(f)\nprint(f\"{data['kingdom']}: {len(data['shards'])}\")"
+      ],
+      "solution_code": "import json\nwith open(\"chronicle.json\", \"r\") as f:\n    data = json.load(f)\nprint(f\"{data['kingdom']}: {len(data['shards'])}\")",
+      "solution_explanation": "json.load(f) превратил JSON в словарь Python и вывел 'Элдория: 12'.",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "json",
+          "label": "Подключён модуль json"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Элдория: 12"
+          ],
+          "label": "Выведено: Элдория: 12"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch11_json_load",
+        "title": "Чтение JSON: json.load()",
+        "summary": "Мгновенно загружает JSON-файл в словарь или список Python.",
+        "example": "import json\nwith open(\"chronicle.json\") as f:\n    data = json.load(f)"
+      },
+      "practice_variant": {
+        "story": "Закрепи json.load!",
+        "goal": "Прочти <code>hero.json</code> и выведи <code>data['name']</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "json",
+            "label": "Есть json"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Арден"
+            ],
+            "label": "Арден"
+          }
+        ],
+        "virtual_files": {
+          "hero.json": "{\"name\": \"Арден\", \"hp\": 100}"
+        }
+      },
+      "virtual_files": {
+        "chronicle.json": "{\"kingdom\": \"Элдория\", \"shards\": [1,2,3,4,5,6,7,8,9,10,11,12]}"
+      }
+    },
+    {
+      "id": "ch11_q7",
+      "number": 7,
+      "title": "Сохранение JSON (json.dump)",
+      "stage_type": "Написать с нуля",
+      "topic": "Запись JSON через json.dump()",
+      "target_hint": "Сохрани отчёт в report.json",
+      "story": "Собери словарь <code>report = {\"hero\": \"Арден\", \"restored\": True}</code> и сохрани его в файл <code>report.json</code> с помощью <code>json.dump(report, f, ensure_ascii=False)</code>!",
+      "goal": "Подключи <code>import json</code>, открой <code>report.json</code> на запись (<code>\"w\"</code>) и сохрани словарь через <code>json.dump(report, f, ensure_ascii=False)</code>.",
+      "lesson": {
+        "title": "Запись JSON: json.dump()",
+        "text": "<code>json.dump(объект, файл, ensure_ascii=False)</code> записывает словарь или список Python в аккуратный JSON-файл с сохранением кириллицы.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "import json\nwith open(\"out.json\", \"w\") as f:\n    json.dump({\"ok\": True}, f, ensure_ascii=False)"
+      },
+      "starter_code": "# Сохрани словарь report в файл report.json через json.dump():\n",
+      "hints": [
+        "Идея: report = {'hero': 'Арден', 'restored': True}, затем with open('report.json', 'w') as f: json.dump(report, f, ensure_ascii=False).",
+        "Конструкция: json.dump(report, f, ensure_ascii=False)",
+        "Скелет:\nimport json\nreport = {\"hero\": \"Арден\", \"restored\": True}\nwith open(\"report.json\", \"w\") as f:\n    json.dump(report, f, ensure_ascii=False)\nprint(\"OK\")"
+      ],
+      "solution_code": "import json\nreport = {\"hero\": \"Арден\", \"restored\": True}\nwith open(\"report.json\", \"w\") as f:\n    json.dump(report, f, ensure_ascii=False)\nprint(\"OK\")",
+      "solution_explanation": "Словарь успешно сериализован в report.json!",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "json",
+          "label": "Подключён json"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "file_contains",
+          "filename": "report.json",
+          "value": "Арден",
+          "label": "В report.json записан Арден"
+        },
+        {
+          "type": "file_contains",
+          "filename": "report.json",
+          "value": "true",
+          "label": "В report.json записано true"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch11_json_dump",
+        "title": "Запись JSON: json.dump()",
+        "summary": "Сохраняет словари и списки Python в файл JSON.",
+        "example": "json.dump(data, f, ensure_ascii=False)"
+      },
+      "practice_variant": {
+        "story": "Закрепи json.dump!",
+        "goal": "Сохрани <code>{\"lvl\": 11}</code> в файл <code>lvl.json</code> через <code>json.dump</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "json",
+            "label": "Есть json"
+          },
+          {
+            "type": "file_contains",
+            "filename": "lvl.json",
+            "value": "11",
+            "label": "Записано 11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch11_q8",
+      "number": 8,
+      "title": "Исправь ошибку чтения файла (FileNotFoundError)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Обработка FileNotFoundError через try/except",
+      "target_hint": "Безопасное открытие архива",
+      "story": "Имя файла приходит из <code>input()</code>. Если такого файла нет, программа падает с <code>FileNotFoundError</code>! Оберни чтение в <code>try / except FileNotFoundError:</code> и выведи <code>Файл утрачен</code>.",
+      "goal": "Исправь код, добавив <code>try / except FileNotFoundError:</code> вокруг <code>with open(fname) as f:</code>.",
+      "lesson": {
+        "title": "Защита от FileNotFoundError",
+        "text": "При работе с файлами всегда полезно обрабатывать <code>FileNotFoundError</code> — тогда программа спокойно сообщит об отсутствии файла вместо аварийного завершения.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "try:\n    with open(name) as f:\n        print(f.read())\nexcept FileNotFoundError:\n    print(\"Нет файла\")"
+      },
+      "starter_code": "# Оберни открытие файла в try / except FileNotFoundError:\nfname = input()\nwith open(fname, \"r\") as f:\n    print(f.read().strip())\n",
+      "hints": [
+        "Идея: оберни блок with open(...) в try:, а в except FileNotFoundError: напиши print('Файл утрачен').",
+        "Конструкция: except FileNotFoundError:",
+        "Скелет:\nfname = input()\ntry:\n    with open(fname, \"r\") as f:\n        print(f.read().strip())\nexcept FileNotFoundError:\n    print(\"Файл утрачен\")"
+      ],
+      "solution_code": "fname = input()\ntry:\n    with open(fname, \"r\") as f:\n        print(f.read().strip())\nexcept FileNotFoundError:\n    print(\"Файл утрачен\")",
+      "solution_explanation": "Отсутствующий файл перехвачен через FileNotFoundError, а существующий читается штатно.",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Есть try/except"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Есть with"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Файл утрачен"
+          ],
+          "label": "Перехвачен FileNotFoundError"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch11_filenotfound",
+        "title": "except FileNotFoundError",
+        "summary": "Безопасно обрабатывает попытку открыть несуществующий файл.",
+        "example": "except FileNotFoundError:\n    print(\"Файл утрачен\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи FileNotFoundError!",
+        "goal": "Открой файл из <code>input()</code> в <code>try/except FileNotFoundError</code> и при ошибке выведи <code>Нет</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Нет"
+            ],
+            "label": "Нет"
+          }
+        ],
+        "inputs": [
+          "ghost.txt"
+        ]
+      },
+      "inputs": [
+        "missing.txt"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест существующего scroll.txt",
+          "inputs": [
+            "scroll.txt"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Свет жив"
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_files": {
+        "scroll.txt": "Свет жив"
+      }
+    },
+    {
+      "id": "ch11_q9",
+      "number": 9,
+      "title": "Печать Летописца и Чернильная Тень",
+      "stage_type": "Применить в бою",
+      "topic": "Чтение файла + бой в Хранилище",
+      "target_hint": "Печать (14, 7) и Тень (16, 7)",
+      "story": "В Хранилище Свитков в <b>(14, 7)</b> лежит <b>Печать Летописца</b>, а в <b>(16, 7)</b> клубится <b>Чернильная Тень</b> (75 HP)! Прочитай секретный клич из файла <code>motto.txt</code>, произнеси его, забери Печать и сокруши Тень!",
+      "goal": "1) Прочитай <code>motto.txt</code> через <code>with open</code> и выведи текст.<br>2) Пройди из <code>(3, 7)</code> к <code>(14, 7)</code> (<code>hero.move_right(11)</code>), возьми Печать <code>hero.take()</code>, подойди к Тени и победи её циклом <code>while enemy.hp > 0:</code>.",
+      "lesson": {
+        "title": "Файлы + бой",
+        "text": "После победы над Чернильной Тенью откроется Зал Летописей с Пожирателем!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "with open(\"motto.txt\") as f:\n    print(f.read().strip())"
+      },
+      "starter_code": "# Прочти motto.txt, забери Печать (14, 7) и победи Чернильную Тень (16, 7):\n",
+      "hints": [
+        "Идея: with open('motto.txt') as f: print(f.read().strip()), move_right(11), take(), move_right(1), while enemy.hp > 0: attack().",
+        "Конструкция: with open('motto.txt') + move_right(11) + take() + while enemy.hp > 0",
+        "Скелет:\nwith open(\"motto.txt\", \"r\") as f:\n    print(f.read().strip())\nhero.move_right(11)\nhero.take()\nhero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()"
+      ],
+      "solution_code": "with open(\"motto.txt\", \"r\") as f:\n    print(f.read().strip())\nhero.move_right(11)\nhero.take()\nhero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()",
+      "solution_explanation": "Клич из motto.txt произнесён, Печать Летописца взята, Чернильная Тень повержена, и Зал Летописей открыт!",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with open()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Память вечна",
+          "label": "Прочитан файл motto.txt"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "archive_seal",
+          "label": "Подобрана Печать Летописца"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "ink_shade",
+          "label": "Чернильная Тень повержена"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch11_archive_battle",
+        "title": "Файлы в игровом цикле",
+        "summary": "Заклинания и данные можно считывать напрямую из файлов мира.",
+        "example": "with open(\"motto.txt\") as f:\n    print(f.read().strip())"
+      },
+      "practice_variant": {
+        "story": "Закрепи чтение!",
+        "goal": "Прочитай <code>key.txt</code> через <code>with</code> и выведи в верхнем регистре.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "АРХИВ"
+            ],
+            "label": "АРХИВ"
+          }
+        ],
+        "virtual_files": {
+          "key.txt": "архив"
+        }
+      },
+      "virtual_files": {
+        "motto.txt": "Память вечна"
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_arch_2",
+          "name": "Зал Летописей"
+        }
+      ]
+    },
+    {
+      "id": "ch11_q10",
+      "number": 10,
+      "title": "БОСС: Пожиратель Летописей",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 11 (with, csv, json, запись файла, бой)",
+      "target_hint": "Пожиратель Летописей (24, 7)",
+      "story": "В Зале Летописей в <b>(24, 7)</b> извивается <b>Пожиратель Летописей</b> (150 HP, щит Забвения)! Чтобы снять его щит:<br>1) Прочитай <code>erased.csv</code> (столбцы <code>name,lost</code>) через <code>csv.DictReader</code> и собери список всех имён, где <code>row[\"lost\"] == \"1\"</code>.<br>2) Сохрани этот список в файл <code>saved_names.json</code> через <code>json.dump(names, f, ensure_ascii=False)</code>.<br>3) Выведи <code>f\"ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}\"</code> (<code>3</code>), подойди к боссу, сокруши его циклом <code>while enemy.hp > 0:</code> (6 ударов по 25 = 150 HP) и забери <b>Осколок Гримуара (XI)</b>!",
+      "goal": "1) <code>import csv, json</code> — прочитай <code>erased.csv</code>, отфильтруй <code>lost == \"1\"</code>.<br>2) Запиши список имён в <code>saved_names.json</code>.<br>3) Выведи <code>f\"ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}\"</code>, подойди к Пожирателю, победи его, шагни на <code>(24, 7)</code> и возьми Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 11: CSV -> JSON + бой",
+        "text": "Конвертация данных из CSV в JSON — классическая задача реальной разработки! В Элдории она разрушает щит Пожирателя Летописей.",
+        "example_caption": "Напоминание:",
+        "example_code": "import csv, json\nwith open(\"erased.csv\") as f:\n    names = [r[\"name\"] for r in csv.DictReader(f) if r[\"lost\"] == \"1\"]\nwith open(\"saved_names.json\", \"w\") as f:\n    json.dump(names, f, ensure_ascii=False)"
+      },
+      "starter_code": "# Восстанови стёртые имена из erased.csv в saved_names.json и сокруши Пожирателя:\n",
+      "hints": [
+        "Идея: import csv и json, собери names из erased.csv где lost == '1', запиши в saved_names.json, выведи f'ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}', затем while can_move('right'), while enemy.hp > 0: attack(), move_right(1), take().",
+        "Конструкция: print(f\"ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}\")",
+        "Скелет:\nimport csv\nimport json\nnames = []\nwith open(\"erased.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        if row[\"lost\"] == \"1\":\n            names.append(row[\"name\"])\nwith open(\"saved_names.json\", \"w\") as f:\n    json.dump(names, f, ensure_ascii=False)\nprint(f\"ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "import csv\nimport json\nnames = []\nwith open(\"erased.csv\", \"r\") as f:\n    for row in csv.DictReader(f):\n        if row[\"lost\"] == \"1\":\n            names.append(row[\"name\"])\nwith open(\"saved_names.json\", \"w\") as f:\n    json.dump(names, f, ensure_ascii=False)\nprint(f\"ИМЕНА ВОССТАНОВЛЕНЫ: {len(names)}\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Имена Элара, Лира и Каэль восстановлены из CSV в JSON, Пожиратель повержен, и открылась страшная правда о Безмолвном Короле...",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "csv",
+          "label": "Подключён csv"
+        },
+        {
+          "type": "ast_requires_import",
+          "module": "json",
+          "label": "Подключён json"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with"
+        },
+        {
+          "type": "file_contains",
+          "filename": "saved_names.json",
+          "value": "Элара",
+          "label": "В saved_names.json восстановлена Элара"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "ИМЕНА ВОССТАНОВЛЕНЫ: 3",
+          "label": "Щит Пожирателя снят"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "chronicle_devourer",
+          "label": "Пожиратель Летописей повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_11",
+          "label": "Получен Осколок Гримуара (XI)"
+        }
+      ],
+      "xp_reward": 230,
+      "grimoire_entry": {
+        "id": "chapter11_mastery",
+        "title": "Осколок XI: Хранитель Архива",
+        "summary": "Освоены файлы, контекстный менеджер with, csv.DictReader, json.load и json.dump.",
+        "example": "with open(\"saved_names.json\", \"w\") as f:\n    json.dump(names, f, ensure_ascii=False)"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 11!",
+        "goal": "Прочитай <code>a.csv</code> (<code>name</code>) и запиши список имён в <code>b.json</code> через <code>json.dump</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "csv",
+            "label": "Есть csv"
+          },
+          {
+            "type": "ast_requires_import",
+            "module": "json",
+            "label": "Есть json"
+          },
+          {
+            "type": "file_contains",
+            "filename": "b.json",
+            "value": "Элара",
+            "label": "Элара в b.json"
+          }
+        ],
+        "virtual_files": {
+          "a.csv": "name\nЭлара\n"
+        }
+      },
+      "virtual_files": {
+        "erased.csv": "name,lost\nБран,0\nЭлара,1\nЛира,1\nМира,0\nКаэль,1\n"
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Пожиратель Летописей",
+          "text": "Имена исчезнут навсегда! Ни один свиток не уцелеет!"
+        },
+        {
+          "speaker": "Мира",
+          "text": "Перенеси стёртые имена из erased.csv в saved_names.json — и Архив очистится!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "ПОВОРОТ: среди восстановленных записей Арден находит правду. Безмолвный Король — это Орвен, бывший королевский писец и наставник Ардена!"
+        },
+        {
+          "speaker": "Мира",
+          "text": "Пытаясь вернуть погибшую дочь Элару, Орвен написал заклинание с бесконечным циклом, и оно стирает мир, чтобы накормить само себя. А ты когда-то помогал его писать и сам стёр себе память..."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Впереди последняя глава — Цитадель! Орвена нужно не убить, а исправить его заклинание и вернуть стёртые имена!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

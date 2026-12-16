@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Код и Клинок — Python RPG</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- CodeMirror 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/addon/edit/closebrackets.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/addon/edit/matchbrackets.min.js"></script>
+
+  <!-- Phaser 3 -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Светлая минималистичная шапка в стиле макета -->
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-sword" src="assets/icons/sword-header.png" alt="Код и Клинок" width="32" height="32" />
+        <div class="brand-text">
+          <h1>Код и Клинок</h1>
+          <span id="chapter-subtitle" class="subtitle">Глава 1: Часовня Безмолвия</span>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="pyodide-status" id="pyodide-status" title="Статус исполнителя Python">
+          <span class="status-dot loading" id="pyodide-dot"></span>
+          <span id="pyodide-text">Python...</span>
+        </div>
+
+        <select id="chapter-selector" class="clean-select" title="Выбор главы"></select>
+        <select id="quest-selector" class="clean-select quest-sel" title="Выбор задания"></select>
+
+        <div class="audio-box" title="Громкость звуков и музыки">
+          <button id="btn-mute" class="clean-icon-btn" type="button" aria-label="Звук">🔊</button>
+          <input id="volume-slider" type="range" min="0" max="100" value="45" />
+        </div>
+
+        <button id="btn-export-save" class="clean-btn" type="button" title="Экспорт сохранения JSON">💾</button>
+        <button id="btn-import-save" class="clean-btn" type="button" title="Импорт сохранения JSON">📂</button>
+        <input id="input-import-file" type="file" accept=".json" hidden />
+        <button id="btn-reset-progress" class="clean-btn danger-btn" type="button" title="Сбросить текущую главу">↺</button>
+      </div>
+
+      <!-- Справа: шалфейное сердце + HP как на макете -->
+      <div class="topbar-right">
+        <div class="hp-header-display" title="Здоровье рыцаря Ардена">
+          <svg class="heart-svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+            <path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span id="hud-hp-text" class="hp-header-num">100</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основное разделённое пространство -->
+    <main class="split-workspace">
+      <!-- ЛЕВАЯ ПАНЕЛЬ: Задание + Редактор + Кнопка Запустить + Консоль -->
+      <section class="left-panel">
+        <!-- Светлая карточка задания с закладкой -->
+        <div class="quest-card">
+          <div class="quest-card-top">
+            <div class="quest-heading-row">
+              <svg class="bookmark-svg" viewBox="0 0 20 24" width="18" height="21" aria-hidden="true">
+                <path fill="currentColor" d="M3 0h14a2 2 0 0 1 2 2v21l-9-5-9 5V2a2 2 0 0 1 2-2z"/>
+                <circle cx="10" cy="8.5" r="2.2" fill="#ebebee"/>
+              </svg>
+              <span class="quest-label-fixed">Задание</span>
+              <span id="quest-badge" class="badge">1 / 12</span>
+              <span id="quest-stage-tag" class="stage-tag">Повторить по образцу</span>
+              <span id="practice-tag" class="practice-tag hidden">Закрепление</span>
+            </div>
+            <h2 id="quest-title">Первый голос</h2>
+          </div>
+
+          <p id="quest-story" class="quest-story"></p>
+
+          <div class="quest-goal-box">
+            <strong>Цель:</strong> <span id="quest-goal"></span>
+          </div>
+
+          <!-- Мини-урок (аккуратно сворачиваемый) -->
+          <details id="lesson-details" class="lesson-box">
+            <summary>
+              <span id="lesson-title">📜 Мини-урок</span>
+            </summary>
+            <div class="lesson-body">
+              <p id="lesson-text"></p>
+              <div class="lesson-example-caption" id="lesson-example-caption">Пример на другую задачу:</div>
+              <pre class="lesson-code"><code id="lesson-example-code"></code></pre>
+            </div>
+          </details>
+
+          <div id="hints-area" class="hints-area hidden"></div>
+        </div>
+
+        <!-- Тёмный редактор кода в стиле macOS -->
+        <div class="editor-shell">
+          <div class="editor-titlebar">
+            <div class="mac-dots" aria-hidden="true">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span class="editor-filename">spell.py</span>
+            <div class="editor-title-tools">
+              <button id="btn-copy-code" class="editor-icon-btn" type="button" title="Скопировать код">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="9" y="9" width="13" height="13" rx="2"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+              </button>
+              <button id="btn-reset-code" class="editor-icon-btn" type="button" title="Сбросить код к стартовому">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                  <path d="M3 3v5h5"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="code-editor-container" class="code-editor-container">
+            <textarea id="code-editor-fallback" spellcheck="false"></textarea>
+          </div>
+        </div>
+
+        <!-- Центральная шалфейно-зелёная кнопка «Запустить» + вспомогательные -->
+        <div class="run-controls-row">
+          <button id="btn-hint" class="soft-tool-btn" type="button" title="Открыть следующую подсказку">
+            💡 <span id="hint-counter">0/3</span>
+          </button>
+
+          <button id="btn-run" class="run-primary-btn" type="button" title="Запустить Python-код (Ctrl+Enter)">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M6 4l15 8-15 8V4z"/>
+            </svg>
+            <span>Запустить</span>
+          </button>
+
+          <button id="btn-solution" class="soft-tool-btn solution-tool-btn hidden" type="button" title="Открыть разбор решения">
+            🔓 Решение
+          </button>
+
+          <button id="btn-grimoire" class="soft-tool-btn" type="button" title="Открыть Гримуар (справочник Python)">
+            📖 <span id="grimoire-count">0</span>
+          </button>
+        </div>
+
+        <!-- Тёмная скруглённая консоль >_ -->
+        <div class="console-shell">
+          <div class="console-header">
+            <span class="console-prompt">&gt;_</span>
+            <span id="attempt-indicator" class="attempt-indicator"></span>
+          </div>
+          <div id="console-output" class="console-output">
+            <div class="console-line muted">Напиши код на Python и нажми «Запустить» (Ctrl+Enter).</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ПРАВАЯ ПАНЕЛЬ: Скруглённое окно игрового мира -->
+      <section class="right-panel">
+        <div id="game-stage-wrapper" class="game-stage-wrapper silence-filter">
+          <div id="phaser-container"></div>
+
+          <!-- Аккуратная полупрозрачная верхняя плашка HUD поверх карты -->
+          <div class="floating-hud-top">
+            <div class="hud-chip" title="Уровень и опыт">
+              <span>⭐ Ур. <strong id="hud-level">1</strong></span>
+              <div class="mini-bar"><div id="hud-xp-bar" class="mini-bar-fill" style="width:0%"></div></div>
+              <span id="hud-xp-text" class="hud-muted">0 XP</span>
+            </div>
+            <div class="hud-chip" title="Сила атаки клинка">
+              <span>⚔️</span> <strong id="hud-attack">10</strong>
+            </div>
+            <div class="hud-chip" title="Координаты Ардена на карте">
+              <span>🧭</span> <span id="hud-coords">(3, 7)</span>
+            </div>
+            <div class="hud-chip" title="Задания без подсказок">
+              <span>🏅</span> <span id="hud-nohint-count">0</span>
+            </div>
+            <button id="btn-toggle-grid" class="hud-grid-btn" type="button" title="Показать/скрыть сетку координат">
+              # Сетка
+            </button>
+          </div>
+
+          <!-- Нижняя полупрозрачная плашка цели и инвентаря -->
+          <div class="floating-hud-bottom">
+            <div class="hud-target">
+              <strong>Цель:</strong> <span id="hud-target-text">—</span>
+            </div>
+            <div class="hud-inventory">
+              <strong>Инвентарь:</strong>
+              <div id="hud-inventory-list" class="inventory-list">
+                <span class="inv-empty">пусто</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Верстак Мастерской (для проектов на чистом Python без карты) -->
+          <div id="workshop-panel" class="workshop-panel hidden">
+            <div class="workshop-card">
+              <h3>🛠️ Верстак Мастерской Элдории</h3>
+              <p>В Мастерской нет готовых команд рыцаря — твоя программа проверяется на основном запуске и на скрытых тестах с разными входными данными.</p>
+              <div id="workshop-tests-list" class="workshop-tests-list"></div>
+            </div>
+          </div>
+
+          <!-- Кат-сцена -->
+          <div id="cutscene-overlay" class="cutscene-overlay hidden">
+            <div class="cutscene-box">
+              <div id="cutscene-speaker" class="cutscene-speaker">Искра</div>
+              <p id="cutscene-text" class="cutscene-text"></p>
+              <div class="cutscene-footer">
+                <span class="cutscene-hint"><kbd>Пробел</kbd> / <kbd>Enter</kbd> — далее, <kbd>Esc</kbd> — пропустить</span>
+                <div class="cutscene-btns">
+                  <button id="btn-cutscene-skip" class="clean-btn" type="button">Пропустить</button>
+                  <button id="btn-cutscene-next" class="run-primary-btn small-run-btn" type="button">Далее →</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="playback-banner" class="playback-banner hidden">Арден исполняет заклинание...</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Скрытый элемент полоски HP для совместимости со state/ui -->
+  <div id="hud-hp-bar" class="hidden"></div>
+
+  <!-- Модальное окно Гримуара -->
+  <div id="grimoire-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>📖 Великий Гримуар Ардена</h2>
+        <button id="btn-close-grimoire" class="clean-icon-btn" type="button">✕</button>
+      </div>
+      <p class="modal-desc">Личный справочник изученных конструкций Python и команд рыцаря.</p>
+      <div id="grimoire-entries" class="grimoire-entries"></div>
+    </div>
+  </div>
+
+  <!-- Модальное окно завершения главы -->
+  <div id="chapter-complete-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-card victory-modal">
+      <div class="modal-header">
+        <h2 id="victory-title">🏆 Глава пройдена!</h2>
+        <button id="btn-close-victory" class="clean-icon-btn" type="button">✕</button>
+      </div>
+      <div id="victory-summary" class="victory-summary"></div>
+      <div class="modal-footer">
+        <button id="btn-victory-continue" class="clean-btn" type="button">Остаться здесь</button>
+        <button id="btn-next-chapter" class="run-primary-btn small-run-btn" type="button">Следующая глава →</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

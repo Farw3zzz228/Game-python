@@ -1,0 +1,1882 @@
+{
+  "id": 3,
+  "title": "Глава 3: Ворота замка",
+  "subtitle": "input, преобразование типов, f-строки",
+  "boss_name": "Сфинкс",
+  "initial_world": {
+    "chapter_id": 3,
+    "chapter_name": "Глава 3: Ворота замка",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          4,
+          12,
+          12,
+          13,
+          12,
+          4,
+          12,
+          12,
+          12,
+          4,
+          12,
+          12,
+          13,
+          12,
+          12,
+          4,
+          12,
+          12,
+          12,
+          4,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          14,
+          14,
+          14,
+          6,
+          14,
+          14,
+          14,
+          14,
+          14,
+          6,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          6,
+          14,
+          14,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          4,
+          12,
+          12,
+          13,
+          12,
+          4,
+          12,
+          12,
+          12,
+          4,
+          12,
+          12,
+          13,
+          12,
+          12,
+          4,
+          12,
+          12,
+          12,
+          4,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ],
+        [
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13,
+          13
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 7,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 15,
+          "y": 2
+        },
+        {
+          "x": 19,
+          "y": 2
+        },
+        {
+          "x": 23,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 15,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_1",
+          "name": "Осколок Гримуара (I)",
+          "icon": "shard"
+        },
+        {
+          "id": "grimoire_shard_2",
+          "name": "Осколок Гримуара (II)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_outer_gate",
+        "name": "Первые Ворота Замка",
+        "x": 8,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_citadel_gate",
+        "name": "Врата Цитадели",
+        "x": 17,
+        "y": 7,
+        "opened": false,
+        "requires_item": "rune_key"
+      }
+    ],
+    "chests": [
+      {
+        "id": "rune_chest",
+        "name": "Сундук Рунного Мастера",
+        "x": 12,
+        "y": 4,
+        "opened": false,
+        "loot": {
+          "id": "rune_key",
+          "name": "Рунный Ключ",
+          "icon": "key",
+          "attack_bonus": 0
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "grimoire_shard_3",
+        "name": "Осколок Гримуара (III)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "bastion_guard",
+        "name": "Стражник Бастиона",
+        "type": "guard",
+        "x": 15,
+        "y": 7,
+        "hp": 45,
+        "max_hp": 45,
+        "damage": 6,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "stone_gargoyle",
+        "name": "Каменная Горгулья",
+        "type": "gargoyle",
+        "x": 21,
+        "y": 7,
+        "hp": 60,
+        "max_hp": 60,
+        "damage": 7,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "sphinx_boss",
+        "name": "Сфинкс",
+        "type": "sphinx",
+        "x": 24,
+        "y": 7,
+        "hp": 75,
+        "max_hp": 75,
+        "damage": 8,
+        "shielded": true,
+        "unshield_phrases": [
+          "Арден отвечает: 7"
+        ],
+        "unshield_message": "Сфинкс склоняет голову: «Загадка разгадана верно — Печать Загадок снята!»",
+        "drops_item_id": "grimoire_shard_3",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch3_q1",
+      "number": 1,
+      "title": "Отзыв часового",
+      "stage_type": "Повторить по образцу",
+      "topic": "Функция input() — ввод данных",
+      "target_hint": "Прочти и повтори пароль стражника",
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "За Деревней поднялись башни Королевского Замка. Его ворота запечатаны вопросами древней стражи."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Чтобы ответить стражникам, одной заранее написанной строки мало — пароль меняется! Научись слушать мир командой input()."
+        }
+      ],
+      "story": "Часовой у стены называет секретный пароль (он приходит в программу через <code>input()</code>). Прочти пароль в переменную <code>password</code> и повтори его вслух с помощью <code>print()</code>.",
+      "goal": "Считай слово с помощью <code>password = input()</code> и выведи его через <code>print(password)</code>. Программа будет проверена на разных паролях!",
+      "lesson": {
+        "title": "Функция input() — получение данных",
+        "text": "Команда <code>input()</code> считывает очередную реплику персонажа из задания и возвращает её в виде <b>строки</b> (<code>str</code>). Обычно результат сразу сохраняют в переменную: <code>word = input()</code>.",
+        "example_caption": "Пример на другую задачу (повторить услышанный клич):",
+        "example_code": "battle_cry = input()\nprint(battle_cry)"
+      },
+      "inputs": [
+        "Рассвет"
+      ],
+      "input_prompts": [
+        "Часовой шепчет пароль"
+      ],
+      "starter_code": "# Прочти пароль через input() и повтори его:\n",
+      "hints": [
+        "Идея: вызови input() и сохрани результат в переменную password, затем выведи password через print().",
+        "Конструкция: password = input(), print(password)",
+        "Скелет:\npassword = ___()\nprint(___)"
+      ],
+      "solution_code": "password = input()\nprint(password)",
+      "solution_explanation": "input() получает реплику стражника в переменную password, а print(password) выводит её в консоль — независимо от того, какой пароль передан.",
+      "hidden_tests": [
+        {
+          "label": "Проверка с другим паролем («Элдория»)",
+          "inputs": [
+            "Элдория"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Элдория"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Второй часовой называет новый отзыв. Повтори его без подсказок!",
+        "goal": "Считай слово через <code>input()</code> и выведи его.",
+        "inputs": [
+          "Клинок"
+        ],
+        "input_prompts": [
+          "Второй часовой"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_input",
+            "label": "Использован input()"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Клинок",
+            "label": "Выведено слово «Клинок»"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка со словом «Щит»",
+            "inputs": [
+              "Щит"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Щит"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_input",
+          "label": "Использована функция input()"
+        },
+        {
+          "type": "ast_uses_variable",
+          "count": 1,
+          "label": "Ответ сохранён в переменную"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Рассвет",
+          "label": "Повторён пароль «Рассвет»"
+        }
+      ],
+      "xp_reward": 35,
+      "grimoire_entry": {
+        "id": "ch3_input",
+        "title": "input() — Ввод данных",
+        "summary": "Считывает очередную входную строку (реплику персонажа) и возвращает её как str.",
+        "example": "password = input()\nprint(password)"
+      }
+    },
+    {
+      "id": "ch3_q2",
+      "number": 2,
+      "title": "f-строки вестника",
+      "stage_type": "Повторить по образцу",
+      "topic": "Форматирование строк: f-строки",
+      "target_hint": "Поприветствуй стражника по имени",
+      "story": "Начальник караула называет своё имя через <code>input()</code>. По уставу замка рыцарь должен ответить строго по форме: <code>Честь и слава, &lt;имя&gt;!</code>.",
+      "goal": "Считай имя в переменную <code>guard = input()</code> и выведи приветствие с помощью <b>f-строки</b>: <code>print(f\"Честь и слава, {guard}!\")</code>.",
+      "lesson": {
+        "title": "f-строки: подстановка переменных в текст",
+        "text": "Если поставить букву <code>f</code> прямо перед открывающей кавычкой (<code>f\"...\"</code>), внутри строки можно писать имена переменных и выражения в фигурных скобках <code>{...}</code> — Python сам подставит их значения!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "city = input()\nprint(f\"Добро пожаловать в город {city}!\")"
+      },
+      "inputs": [
+        "Роланд"
+      ],
+      "input_prompts": [
+        "Начальник караула представился"
+      ],
+      "starter_code": "# Считай имя стражника и ответь f-строкой:\n",
+      "hints": [
+        "Идея: поставь букву f перед кавычками и заключи переменную guard в фигурные скобки {guard}.",
+        "Конструкция: guard = input(), print(f\"Честь и слава, {guard}!\")",
+        "Скелет:\nguard = input()\nprint(f\"Честь и слава, {___}!\")"
+      ],
+      "solution_code": "guard = input()\nprint(f\"Честь и слава, {guard}!\")",
+      "solution_explanation": "f-строка подставляет значение переменной guard внутрь шаблона \"Честь и слава, ...!\".",
+      "hidden_tests": [
+        {
+          "label": "Проверка с именем «Мира»",
+          "inputs": [
+            "Мира"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Честь и слава, Мира!"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Представься в ответ через f-строку!",
+        "goal": "Считай ранг из <code>input()</code> и выведи <code>Мой ранг: &lt;ранг&gt;</code> через f-строку.",
+        "inputs": [
+          "Паладин"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Мой ранг: Паладин",
+            "label": "Верный формат строки"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с рангом «Рыцарь»",
+            "inputs": [
+              "Рыцарь"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Мой ранг: Рыцарь"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_input",
+          "label": "Использована функция input()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Честь и слава, Роланд!",
+          "label": "Выведено: Честь и слава, Роланд!"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch3_fstrings",
+        "title": "f-строки (f\"...{var}...\")",
+        "summary": "Позволяют удобно встраивать переменные и выражения прямо внутрь строки в фигурных скобках.",
+        "example": "name = \"Арден\"\nprint(f\"Вперёд, {name}!\")"
+      }
+    },
+    {
+      "id": "ch3_q3",
+      "number": 3,
+      "title": "Ловушка строкового сложения",
+      "stage_type": "Исправить ошибку",
+      "topic": "Преобразование типов: int(input())",
+      "target_hint": "Преврати ввод в целое число int()",
+      "story": "Казначей ворот пытается прибавить <code>10</code> золотых к числу, введённому через <code>input()</code>. Но <code>input()</code> всегда возвращает <b>строку</b>, поэтому код падает с <code>TypeError</code>!",
+      "goal": "Исправь код с помощью <code>int()</code>, чтобы входная строка превращалась в целое число, и выведи сумму <code>gold + 10</code>.",
+      "lesson": {
+        "title": "Преобразование строки в целое число: int()",
+        "text": "<code>input()</code> <b>всегда</b> возвращает строку (<code>str</code>), даже если введены цифры <code>\"15\"</code>. Чтобы выполнять арифметику, оберни ввод в <code>int(...)</code>: <code>n = int(input())</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "count = int(input())\nprint(count + 5)"
+      },
+      "inputs": [
+        "15"
+      ],
+      "input_prompts": [
+        "Казначей называет сумму"
+      ],
+      "starter_code": "# Исправь ошибку типов с помощью int():\ngold = input()\nprint(gold + 10)\n",
+      "hints": [
+        "Идея: преврати строку от input() в целое число с помощью функции int().",
+        "Конструкция: gold = int(input())",
+        "Скелет:\ngold = ___(input())\nprint(gold + 10)"
+      ],
+      "solution_code": "gold = int(input())\nprint(gold + 10)",
+      "solution_explanation": "int(input()) преобразует строку '15' в целое число 15, после чего 15 + 10 даёт 25.",
+      "hidden_tests": [
+        {
+          "label": "Проверка со вводом «40» -> 50",
+          "inputs": [
+            "40"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "50"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Почини ещё один расчёт казначея!",
+        "goal": "Считай целое число через <code>int(input())</code> и выведи его удвоенное значение (<code>n * 2</code>).",
+        "inputs": [
+          "14"
+        ],
+        "starter_code": "n = input()\nprint(n * 2)",
+        "checks": [
+          {
+            "type": "ast_uses_type_conversion",
+            "func": "int",
+            "label": "Использовано int()"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "28",
+            "label": "Выведено 28"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка со вводом «9» -> 18",
+            "inputs": [
+              "9"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "18"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_input",
+          "label": "Использована функция input()"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано преобразование int()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "25",
+          "label": "Выведена сумма 25"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch3_int_cast",
+        "title": "int() — Строку в целое число",
+        "summary": "Превращает строку с цифрами (например, от input()) в целое число int для расчётов.",
+        "example": "gold = int(input())\nprint(gold + 10)"
+      }
+    },
+    {
+      "id": "ch3_q4",
+      "number": 4,
+      "title": "Шифр двух рун",
+      "stage_type": "Предсказать вывод",
+      "topic": "Склейка строк (+) против сложения чисел (int)",
+      "target_hint": "Предскажи вывод кода",
+      "story": "На Рунном Пьедестале высечен код-ловушка:<pre class='riddle-code'>a = \"3\"\nb = \"4\"\nprint(a + b, int(a) + int(b))</pre>Искра спрашивает: «Что выведет эта строка? Вспомни разницу между сложением строк и сложением чисел!»",
+      "goal": "Выведи с помощью <code>print()</code> ровно то, что напечатает надпись на пьедестале.",
+      "lesson": {
+        "title": "Склейка строк (+) vs сложение чисел",
+        "text": "Для строк оператор <code>+</code> склеивает текст: <code>\"3\" + \"4\"</code> даёт <code>\"34\"</code>. А после преобразования <code>int(\"3\") + int(\"4\")</code> складываются уже числа: <code>3 + 4 = 7</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "x = \"2\"\ny = \"5\"\nprint(x + y, int(x) + int(y))  # 25 7"
+      },
+      "starter_code": "# Выведи точный результат выполнения надписи на пьедестале:\n",
+      "hints": [
+        "Идея: первая часть — склейка строк \"3\" и \"4\", вторая часть — сумма чисел 3 и 4.",
+        "Конструкция: print(\"34\", 7) или print(\"34 7\")",
+        "Скелет: print(\"___\", ___)"
+      ],
+      "solution_code": "print(\"34\", 7)",
+      "solution_explanation": "\"3\" + \"4\" склеивается в строку \"34\", а int(\"3\") + int(\"4\") вычисляет число 7.",
+      "practice_variant": {
+        "story": "Вторая руна на пьедестале:<pre class='riddle-code'>a = \"5\"\nb = \"1\"\nprint(a + b, int(a) + int(b))</pre>",
+        "goal": "Выведи точный результат второй руны.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "51 6"
+            ],
+            "label": "Выведено точное значение 51 6"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "34 7"
+          ],
+          "label": "Выведен точный результат: 34 7"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch3_str_vs_int_add",
+        "title": "Склейка str + str и int + int",
+        "summary": "Знак + склеивает строки (\"3\" + \"4\" -> \"34\"), но складывает числа (3 + 4 -> 7).",
+        "example": "print(\"3\" + \"4\", int(\"3\") + int(\"4\"))  # 34 7"
+      }
+    },
+    {
+      "id": "ch3_q5",
+      "number": 5,
+      "title": "Вес королевского обоза (float)",
+      "stage_type": "Написать с нуля",
+      "topic": "Преобразование float(input()) и f-строка",
+      "target_hint": "Первые Ворота Замка (8, 7)",
+      "story": "У <b>Первых Ворот Замка (8, 7)</b> стоит весовщик: «В обозе <b>4</b> одинаковых мешка зерна. Вес одного мешка я назову через <code>input()</code>. Подойди к воротам, посчитай общий вес и доложи по форме: <code>Общий вес: &lt;итого&gt; кг</code>!»",
+      "goal": "Подойди к воротам в <code>(7, 7)</code> (<code>hero.move_right(4)</code>), прочти дробный вес <code>bag = float(input())</code>, вычисли <code>total = bag * 4</code> и выведи <code>f\"Общий вес: {total} кг\"</code>.",
+      "lesson": {
+        "title": "Дробный ввод: float(input())",
+        "text": "Если на вход подаётся дробное число (например, <code>2.5</code>), функция <code>int()</code> выдаст ошибку <code>ValueError</code>. Используй <code>float(input())</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "price = float(input())\ncost = price * 3\nprint(f\"К оплате: {cost} монет\")"
+      },
+      "inputs": [
+        "2.5"
+      ],
+      "input_prompts": [
+        "Весовщик называет вес одного мешка"
+      ],
+      "starter_code": "# Дойди до (7, 7), прочти float(input()) и выведи общий вес 4 мешков:\n",
+      "hints": [
+        "Идея: 1) hero.move_right(4), 2) bag = float(input()), 3) total = bag * 4, 4) print(f\"Общий вес: {total} кг\").",
+        "Конструкция: bag = float(input()), total = bag * 4, print(f\"Общий вес: {total} кг\")",
+        "Скелет:\nhero.move_right(4)\nbag = ___(input())\ntotal = bag * 4\nprint(f\"Общий вес: {___} кг\")"
+      ],
+      "solution_code": "hero.move_right(4)\nbag = float(input())\ntotal = bag * 4\nprint(f\"Общий вес: {total} кг\")",
+      "solution_explanation": "float(input()) считывает 2.5, умножение на 4 даёт 10.0, а f-строка формирует точный доклад, открывая Первые Ворота!",
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_outer_gate",
+          "name": "Первые Ворота Замка"
+        }
+      ],
+      "hidden_tests": [
+        {
+          "label": "Проверка с весом «1.25» -> 5.0 кг",
+          "inputs": [
+            "1.25"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Общий вес: 5.0 кг"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Второй воз с рудой! Посчитай вес <code>3</code> ящиков самостоятельно.",
+        "goal": "Считай <code>float(input())</code>, умножь на <code>3</code> и выведи <code>Вес груза: &lt;итого&gt; кг</code>.",
+        "inputs": [
+          "4.5"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_type_conversion",
+            "func": "float",
+            "label": "Использовано float()"
+          },
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Вес груза: 13.5 кг",
+            "label": "Верный расчёт 13.5 кг"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с весом «2.0» -> 6.0 кг",
+            "inputs": [
+              "2.0"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Вес груза: 6.0 кг"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "hero_at",
+          "x": 7,
+          "y": 7,
+          "label": "Арден подошёл к Первым Воротам (7, 7)"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "float",
+          "label": "Использовано преобразование float()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Общий вес: 10.0 кг",
+          "label": "Доклад: Общий вес: 10.0 кг"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch3_float_input",
+        "title": "float(input()) — Дробный ввод",
+        "summary": "Преобразует введённую строку с точкой в число с плавающей точкой float.",
+        "example": "bag = float(input())\nprint(f\"Общий вес: {bag * 4} кг\")"
+      }
+    },
+    {
+      "id": "ch3_q6",
+      "number": 6,
+      "title": "Двойной допрос",
+      "stage_type": "Написать с нуля",
+      "topic": "Несколько вызовов input() подряд",
+      "target_hint": "Внутренний бастион",
+      "story": "За Первыми Воротами писарь бастиона ведёт журнал гостей. Он задаёт два вопроса подряд: сначала спрашивает <b>титул</b>, а затем — <b>имя</b>.",
+      "goal": "Считай две строки двумя вызовами <code>input()</code> (<code>title</code> и <code>name</code>) и выведи одной f-строкой: <code>Входит &lt;титул&gt; &lt;имя&gt;</code>.",
+      "lesson": {
+        "title": "Последовательный ввод нескольких значений",
+        "text": "Каждый новый вызов <code>input()</code> считывает следующую строку по очереди. Порядок вызовов должен совпадать с порядком вопросов!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "color = input()\nweapon = input()\nprint(f\"Снаряжение: {color} {weapon}\")"
+      },
+      "inputs": [
+        "рыцарь",
+        "Арден"
+      ],
+      "input_prompts": [
+        "Писарь спрашивает титул",
+        "Писарь спрашивает имя"
+      ],
+      "starter_code": "# Считай титул и имя двумя вызовами input() и выведи f-строку:\n",
+      "hints": [
+        "Идея: первый input() запиши в переменную title, второй input() — в name, затем объедини их в f-строке.",
+        "Конструкция: title = input(), name = input(), print(f\"Входит {title} {name}\")",
+        "Скелет:\ntitle = input()\nname = input()\nprint(f\"Входит {___} {___}\")"
+      ],
+      "solution_code": "title = input()\nname = input()\nprint(f\"Входит {title} {name}\")",
+      "solution_explanation": "Два последовательных вызова input() считывают титул и имя, а f-строка объединяет их в одну запись.",
+      "hidden_tests": [
+        {
+          "label": "Проверка с «архивариус» и «Мира»",
+          "inputs": [
+            "архивариус",
+            "Мира"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Входит архивариус Мира"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Запиши в журнал родной город и оружие!",
+        "goal": "Считай <code>city</code> и <code>weapon</code> через <code>input()</code> и выведи <code>Из &lt;город&gt; с &lt;оружие&gt;</code>.",
+        "inputs": [
+          "Элдории",
+          "клинком"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_input",
+            "count": 2,
+            "label": "Использовано 2 вызова input()"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Из Элдории с клинком",
+            "label": "Верная запись"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с «Деревни» и «щитом»",
+            "inputs": [
+              "Деревни",
+              "щитом"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Из Деревни с щитом"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_input",
+          "count": 2,
+          "label": "Использовано 2 вызова input()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Входит рыцарь Арден",
+          "label": "Запись: Входит рыцарь Арден"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch3_multi_input",
+        "title": "Несколько вызовов input()",
+        "summary": "Каждый вызов input() забирает следующую строку из потока ввода.",
+        "example": "title = input()\nname = input()\nprint(f\"Входит {title} {name}\")"
+      }
+    },
+    {
+      "id": "ch3_q7",
+      "number": 7,
+      "title": "Сломанная f-строка",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка f-строк и фигурных скобок",
+      "target_hint": "Почини f-строку пропуска",
+      "story": "Магический пропуск бастиона выводит сам текст <code>{level + 1}</code> вместо числа, да ещё и не хватает закрывающей фигурной скобки! Искра улыбается: «Писарь забыл букву <code>f</code> перед кавычкой!»",
+      "goal": "Почини f-строку так, чтобы для введённого уровня <code>level</code> выводилось <code>Уровень доступа: &lt;level + 1&gt;</code>.",
+      "lesson": {
+        "title": "Частые ошибки в f-строках",
+        "text": "1) Если забыть префикс <code>f</code> перед кавычкой, Python напечатает фигурные скобки буквально как текст.<br>2) Каждая открытая <code>{</code> внутри f-строки обязана закрываться <code>}</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "step = int(input())\nprint(f\"Следующий шаг: {step + 1}\")"
+      },
+      "inputs": [
+        "4"
+      ],
+      "input_prompts": [
+        "Текущий уровень пропуска"
+      ],
+      "starter_code": "# Почини f-строку (добавь f перед кавычками и закрой фигурную скобку):\nlevel = int(input())\nprint(\"Уровень доступа: {level + 1\")\n",
+      "hints": [
+        "Идея: поставь букву f прямо перед открывающей кавычкой \" и закрой } после level + 1.",
+        "Конструкция: print(f\"Уровень доступа: {level + 1}\")",
+        "Скелет:\nlevel = int(input())\nprint(___\"Уровень доступа: {level + 1___\")"
+      ],
+      "solution_code": "level = int(input())\nprint(f\"Уровень доступа: {level + 1}\")",
+      "solution_explanation": "Мы добавили префикс f перед строкой и закрывающую скобку }, чтобы выражение level + 1 вычислилось внутри строки.",
+      "hidden_tests": [
+        {
+          "label": "Проверка с уровнем «9» -> 10",
+          "inputs": [
+            "9"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Уровень доступа: 10"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Почини второй магический пропуск!",
+        "goal": "Исправь f-строку, чтобы выводилось <code>Башня №&lt;num * 2&gt;</code>.",
+        "inputs": [
+          "3"
+        ],
+        "starter_code": "num = int(input())\nprint(\"Башня №{num * 2\")",
+        "checks": [
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Башня №6",
+            "label": "Выведено Башня №6"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с «7» -> Башня №14",
+            "inputs": [
+              "7"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Башня №14"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована корректная f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Уровень доступа: 5",
+          "label": "Выведено: Уровень доступа: 5"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch3_fstring_debug",
+        "title": "Выражения внутри f-строки",
+        "summary": "Внутри { } можно писать не только имена переменных, но и вычисления: {level + 1}.",
+        "example": "level = int(input())\nprint(f\"Уровень доступа: {level + 1}\")"
+      }
+    },
+    {
+      "id": "ch3_q8",
+      "number": 8,
+      "title": "Сундук рунного мастера",
+      "stage_type": "Написать с нуля",
+      "topic": "Открытие сундука + преобразование str() / f-строка",
+      "target_hint": "Сундук Рунного Мастера (12, 4)",
+      "story": "В северной нише бастиона в клетке <b>(12, 4)</b> стоит <b>Сундук Рунного Мастера</b> — внутри хранится <b>Рунный Ключ</b> от Врат Цитадели! Замок сундука запрашивает число через <code>input()</code> и требует утроить его в ответе.",
+      "goal": "Из <code>(7, 7)</code> подойди к сундуку в <code>(12, 5)</code> (5 вправо и 2 вверх), открой его <code>hero.open()</code>, считай <code>code = int(input())</code> и выведи <code>f\"Код принят: {code * 3}\"</code>.",
+      "lesson": {
+        "title": "Соединяем исследование мира и input()",
+        "text": "В одном скрипте рыцарь может пройти по карте, открыть сундук и затем ответить на вопрос замка через <code>input()</code> и <code>f-строку</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hero.move_right(3)\nhero.open()\nn = int(input())\nprint(f\"Ключ: {n + 100}\")"
+      },
+      "inputs": [
+        "7"
+      ],
+      "input_prompts": [
+        "Рунный замок называет число"
+      ],
+      "starter_code": "# Арден в (7, 7), сундук в (12, 4). Подойди в (12, 5), открой и утрой число из input():\n",
+      "hints": [
+        "Идея: 1) hero.move_right(5) и hero.move_up(2), 2) hero.open(), 3) code = int(input()), 4) print(f\"Код принят: {code * 3}\").",
+        "Конструкция: move_right(5), move_up(2), open(), code = int(input()), print(f\"Код принят: {code * 3}\")",
+        "Скелет:\nhero.move_right(5)\nhero.move_up(2)\nhero.open()\ncode = int(input())\nprint(f\"Код принят: {___}\")"
+      ],
+      "solution_code": "hero.move_right(5)\nhero.move_up(2)\nhero.open()\ncode = int(input())\nprint(f\"Код принят: {code * 3}\")",
+      "solution_explanation": "Арден подходит к сундуку в (12, 5), открывает его, получает Рунный Ключ и выводит утроенный код.",
+      "hidden_tests": [
+        {
+          "label": "Проверка с кодом «11» -> 33",
+          "inputs": [
+            "11"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Код принят: 33"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи умножение ввода и f-строку!",
+        "goal": "Считай <code>int(input())</code> и выведи <code>Заряд: &lt;n * 5&gt;</code>.",
+        "inputs": [
+          "6"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_type_conversion",
+            "func": "int",
+            "label": "Использовано int()"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Заряд: 30",
+            "label": "Выведено Заряд: 30"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с «9» -> Заряд: 45",
+            "inputs": [
+              "9"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Заряд: 45"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "chest_opened",
+          "chest_id": "rune_chest",
+          "label": "Открыт Сундук Рунного Мастера"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "rune_key",
+          "label": "Получен Рунный Ключ"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Код принят: 21",
+          "label": "Ответ: Код принят: 21"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch3_chest_input",
+        "title": "Интерактивные замки с input()",
+        "summary": "Чтение числа через int(input()) позволяет решать головоломки сундуков с любыми входными данными.",
+        "example": "code = int(input())\nprint(f\"Код принят: {code * 3}\")"
+      }
+    },
+    {
+      "id": "ch3_q9",
+      "number": 9,
+      "title": "Стражник Бастиона",
+      "stage_type": "Применить в бою",
+      "topic": "Бой с входными данными",
+      "target_hint": "Стражник Бастиона (15, 7)",
+      "story": "На пути к Вратам Цитадели в клетке <b>(15, 7)</b> застыл заколдованный <b>Стражник Бастиона</b> (45 HP). Искра считывает его энергетический щит через <code>input()</code>: «Огласи щит стражника в f-строке и сокруши его тремя ударами!»",
+      "goal": "Считай <code>shield = int(input())</code>, выведи <code>f\"Щит стражника: {shield}\"</code>, подойди из <code>(12, 5)</code> в <code>(14, 7)</code> (2 вниз и 2 вправо) и нанеси 3 удара <code>hero.attack()</code>.",
+      "lesson": {
+        "title": "Разведка параметров врага через input()",
+        "text": "В бою с неизвестным противником <code>input()</code> может передавать параметры боя, которые ты преобразуешь в <code>int</code> и выводишь в отчёте перед атакой.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hp = int(input())\nprint(f\"Враг с {hp} HP\")\nhero.move_right(2)\nhero.attack()"
+      },
+      "inputs": [
+        "0"
+      ],
+      "input_prompts": [
+        "Сканер Искры показывает заряд щита"
+      ],
+      "starter_code": "# Арден в (12, 5), Стражник (45 HP) в (15, 7), урон = 15:\n",
+      "hints": [
+        "Идея: 1) shield = int(input()), 2) print(f\"Щит стражника: {shield}\"), 3) move_down(2) и move_right(2), 4) 3 удара hero.attack().",
+        "Конструкция: shield = int(input()), print(f\"Щит стражника: {shield}\"), move_down(2), move_right(2), 3 раза attack()",
+        "Скелет:\nshield = int(input())\nprint(f\"Щит стражника: {___}\")\nhero.move_down(2)\nhero.move_right(2)\nhero.attack()\nhero.attack()\nhero.___()"
+      ],
+      "solution_code": "shield = int(input())\nprint(f\"Щит стражника: {shield}\")\nhero.move_down(2)\nhero.move_right(2)\nhero.attack()\nhero.attack()\nhero.attack()",
+      "solution_explanation": "Мы считали и вывели заряд щита через f-строку, подошли в (14, 7) и тремя ударами по 15 урона победили Стражника Бастиона!",
+      "hidden_tests": [
+        {
+          "label": "Проверка с другим значением щита («12»)",
+          "inputs": [
+            "12"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Щит стражника: 12"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи разведку через input() и f-строку!",
+        "goal": "Считай <code>armor = int(input())</code> и выведи <code>Броня: &lt;armor&gt; ед.</code>.",
+        "inputs": [
+          "25"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Броня: 25 ед.",
+            "label": "Верный отчёт"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка со значением «40»",
+            "inputs": [
+              "40"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Броня: 40 ед."
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано int()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Щит стражника: 0",
+          "label": "Выведено: Щит стражника: 0"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "bastion_guard",
+          "label": "Стражник Бастиона повержен"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch3_guard_tactics",
+        "title": "Боевой отчёт с f-строками",
+        "summary": "Позволяет выводить параметры боя, полученные из input() и преобразованные в int.",
+        "example": "shield = int(input())\nprint(f\"Щит стражника: {shield}\")"
+      }
+    },
+    {
+      "id": "ch3_q10",
+      "number": 10,
+      "title": "Врата Цитадели",
+      "stage_type": "Написать с нуля",
+      "topic": "Комбинация str и int из input() в одной f-строке",
+      "target_hint": "Врата Цитадели (17, 7)",
+      "story": "Перед тобой <b>Врата Цитадели (17, 7)</b>. Рунный Ключ у тебя, но врата требуют комбинированный шифр: сначала приходит слово-ключ (<code>str</code>), затем число (<code>int</code>), которое нужно умножить на <code>2</code> и соединить через дефис!",
+      "goal": "Из <code>(14, 7)</code> шагни к вратам в <code>(16, 7)</code> (<code>hero.move_right(2)</code>), открой их <code>hero.open()</code>, считай <code>word = input()</code> и <code>num = int(input())</code> и выведи <code>f\"{word}-{num * 2}\"</code>.",
+      "lesson": {
+        "title": "Смешанный ввод: строка и число",
+        "text": "Когда в <code>input()</code> сначала идёт слово, а потом число, первую строку оставляют как <code>str</code>, а вторую оборачивают в <code>int(input())</code>. В <code>f-строке</code> их легко соединить в любом формате!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "tag = input()\nval = int(input())\nprint(f\"{tag}:{val + 10}\")"
+      },
+      "inputs": [
+        "ЩИТ",
+        "6"
+      ],
+      "input_prompts": [
+        "Руна называет слово",
+        "Руна называет число"
+      ],
+      "starter_code": "# Арден в (14, 7), Врата в (17, 7). Подойди, открой и выведи f\"{word}-{num * 2}\":\n",
+      "hints": [
+        "Идея: 1) hero.move_right(2) и hero.open(), 2) word = input(), 3) num = int(input()), 4) print(f\"{word}-{num * 2}\").",
+        "Конструкция: move_right(2), open(), word = input(), num = int(input()), print(f\"{word}-{num * 2}\")",
+        "Скелет:\nhero.move_right(2)\nhero.open()\nword = input()\nnum = int(input())\nprint(f\"{___}-{___}\")"
+      ],
+      "solution_code": "hero.move_right(2)\nhero.open()\nword = input()\nnum = int(input())\nprint(f\"{word}-{num * 2}\")",
+      "solution_explanation": "Врата Цитадели открываются Рунным Ключом, а f-строка формирует шифр ЩИТ-12 (и проходит скрытый тест с другим словом и числом).",
+      "hidden_tests": [
+        {
+          "label": "Проверка с «МЕЧ» и «9» -> МЕЧ-18",
+          "inputs": [
+            "МЕЧ",
+            "9"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "МЕЧ-18"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи смешанный ввод строки и числа!",
+        "goal": "Считай слово <code>code</code> и число <code>n</code>, затем выведи <code>f\"{code}#{n + 5}\"</code>.",
+        "inputs": [
+          "РУНА",
+          "10"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "РУНА#15",
+            "label": "Выведено РУНА#15"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка с «СВЕТ» и «20» -> СВЕТ#25",
+            "inputs": [
+              "СВЕТ",
+              "20"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "СВЕТ#25"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "door_opened",
+          "door_id": "door_citadel_gate",
+          "label": "Открыты Врата Цитадели"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано int()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "ЩИТ-12",
+          "label": "Шифр: ЩИТ-12"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch3_mixed_input",
+        "title": "Комбинация str и int из input()",
+        "summary": "Первый input() можно оставить строкой, а второй преобразовать в int() и объединить в f-строке.",
+        "example": "word = input()\nnum = int(input())\nprint(f\"{word}-{num * 2}\")"
+      }
+    },
+    {
+      "id": "ch3_q11",
+      "number": 11,
+      "title": "Каменная Горгулья",
+      "stage_type": "Применить в бою",
+      "topic": "Расчёт ударов из input() + серия атак",
+      "target_hint": "Каменная Горгулья (21, 7)",
+      "story": "На Тронном дворе в клетке <b>(21, 7)</b> ожила <b>Каменная Горгулья</b> (60 HP)! Искра подсказывает через <code>input()</code> число ударов (<code>4</code>), нужное для победы. Огласи команду в f-строке и сокруши статую!",
+      "goal": "Считай <code>strikes = int(input())</code>, выведи <code>f\"Наношу {strikes} ударов!\"</code>, подойди из <code>(16, 7)</code> в <code>(20, 7)</code> (<code>hero.move_right(4)</code>) и нанеси 4 удара <code>hero.attack()</code>.",
+      "lesson": {
+        "title": "Подготовка перед финальной битвой",
+        "text": "Перед атакой проверь расстояние по сетке: из <code>(16, 7)</code> до горгульи в <code>(21, 7)</code> ровно 4 шага вправо приведут Ардена на соседнюю клетку <code>(20, 7)</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "n = int(input())\nprint(f\"Атак: {n}\")\nhero.move_right(3)\nhero.attack()"
+      },
+      "inputs": [
+        "4"
+      ],
+      "input_prompts": [
+        "Подсказка Искры о количестве ударов"
+      ],
+      "starter_code": "# Арден в (16, 7), Горгулья (60 HP) в (21, 7):\n",
+      "hints": [
+        "Идея: 1) strikes = int(input()), 2) print(f\"Наношу {strikes} ударов!\"), 3) hero.move_right(4), 4) 4 раза hero.attack().",
+        "Конструкция: strikes = int(input()), print(f\"Наношу {strikes} ударов!\"), move_right(4), 4 раза attack()",
+        "Скелет:\nstrikes = int(input())\nprint(f\"Наношу {___} ударов!\")\nhero.move_right(4)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.___()"
+      ],
+      "solution_code": "strikes = int(input())\nprint(f\"Наношу {strikes} ударов!\")\nhero.move_right(4)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()",
+      "solution_explanation": "Мы вывели количество ударов через f-строку, подошли к Горгулье в (20, 7) и 4 ударами разбили её в пыль!",
+      "hidden_tests": [
+        {
+          "label": "Проверка с другим числом («6»)",
+          "inputs": [
+            "6"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Наношу 6 ударов!"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи f-строку с числом из input()!",
+        "goal": "Считай <code>k = int(input())</code> и выведи <code>Готово к бою: &lt;k&gt;</code>.",
+        "inputs": [
+          "5"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Готово к бою: 5",
+            "label": "Выведено Готово к бою: 5"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка со значением «8»",
+            "inputs": [
+              "8"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Готово к бою: 8"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано int()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Наношу 4 ударов!",
+          "label": "Клич: Наношу 4 ударов!"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "stone_gargoyle",
+          "label": "Каменная Горгулья повержена"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch3_gargoyle",
+        "title": "Командный клич перед атакой",
+        "summary": "Чтение числа ударов из input() с выводом через f-строку и точной серией атак.",
+        "example": "strikes = int(input())\nprint(f\"Наношу {strikes} ударов!\")"
+      }
+    },
+    {
+      "id": "ch3_q12",
+      "number": 12,
+      "title": "БОСС: Сфинкс",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 3 + Главы 1–2",
+      "is_boss": true,
+      "target_hint": "Сфинкс (24, 7)",
+      "cutscene": [
+        {
+          "speaker": "Сфинкс",
+          "text": "Я — страж Ворот Замка. Мой щит из чистой загадки: никто не пробьёт его, не ответив на мой вопрос!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Сфинкс передаст три значения через input(): твоё имя, число ног утреннего путника и вечернего путника. Сложи числа и ответь f-строкой!"
+        }
+      ],
+      "story": "В клетке <b>(24, 7)</b> восседает <b>Сфинкс</b> (75 HP, Печать Загадок). Чтобы развеять его Печать:<br>1) Напиши комментарий <code>#</code> с планом.<br>2) Считай три значения через <code>input()</code>: <code>hero_name = input()</code>, <code>morning = int(input())</code> и <code>evening = int(input())</code>.<br>3) Вычисли сумму <code>total = morning + evening</code> и ответь f-строкой: <code>print(f\"{hero_name} отвечает: {total}\")</code>.<br>4) Подойди в <code>(23, 7)</code> (3 шага вправо из <code>(20, 7)</code>), нанеси <b>5 ударов</b> по 15 урона, шагни на <code>(24, 7)</code> и забери <b>Третий Осколок Гримуара</b>!",
+      "goal": "1) Комментарий <code>#</code>.<br>2) Считать <code>hero_name</code>, <code>morning</code> (<code>int</code>) и <code>evening</code> (<code>int</code>), вывести <code>f\"{hero_name} отвечает: {morning + evening}\"</code>.<br>3) Подойти в <code>(23, 7)</code>, нанести 5 ударов <code>hero.attack()</code>, шагнуть на <code>(24, 7)</code> и взять Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 3: input(), типы, f-строки и бой",
+        "text": "Объединяем все три главы: <b>комментарий</b> <code>#</code>, <b>ввод</b> <code>input()</code>, <b>преобразование типов</b> <code>int()</code>, <b>переменные и арифметику</b>, <b>f-строку</b> и <b>серию из 5 ударов</b> по 15 урона (75 HP).",
+        "example_caption": "Напоминание синтаксиса (на другой задаче):",
+        "example_code": "# План ответа Сфинксу\nwho = input()\na = int(input())\nb = int(input())\nprint(f\"{who} отвечает: {a + b}\")"
+      },
+      "inputs": [
+        "Арден",
+        "4",
+        "3"
+      ],
+      "input_prompts": [
+        "Сфинкс спрашивает имя",
+        "Сфинкс называет утреннее число",
+        "Сфинкс называет вечернее число"
+      ],
+      "starter_code": "# Напиши план в комментарии, разгадай загадку Сфинкса через input() и f-строку, затем победи его (он в (24, 7), Арден в (20, 7)):\n",
+      "hints": [
+        "Идея: 1) # комментарий, 2) hero_name = input(), morning = int(input()), evening = int(input()), 3) print(f\"{hero_name} отвечает: {morning + evening}\"), 4) move_right(3), 5 ударов attack(), move_right(1), take().",
+        "Конструкция: print(f\"{hero_name} отвечает: {total}\") снимет Печать Загадок, а 5 ударов по 15 снесут 75 HP Сфинкса.",
+        "Скелет:\n# План победы над Сфинксом\nhero_name = input()\nmorning = int(input())\nevening = int(input())\ntotal = morning + evening\nprint(f\"{hero_name} отвечает: {total}\")\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.___()"
+      ],
+      "solution_code": "# План победы над Сфинксом\nhero_name = input()\nmorning = int(input())\nevening = int(input())\ntotal = morning + evening\nprint(f\"{hero_name} отвечает: {total}\")\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Мы прочитали имя и два числа из input(), ответили Сфинксу точной f-строкой, сняли Печать Загадок, 5 ударами победили босса и забрали Третий Осколок Гримуара!",
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Сфинкс",
+          "text": "Мудрость и клинок едины в тебе, рыцарь. Путь в глубь Элдории открыт!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Ворота Замка снова сияют яркими красками! Третий Осколок Гримуара наш, а в меню открылась Мастерская — там можно собрать настоящий Калькулятор на чистом Python!"
+        }
+      ],
+      "hidden_tests": [
+        {
+          "label": "Проверка с другими данными Сфинкса («Мира», «10», «15»)",
+          "inputs": [
+            "Мира",
+            "10",
+            "15"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Мира отвечает: 25"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи все темы Главы 3 самостоятельно!",
+        "goal": "Напиши комментарий <code>#</code>, считай <code>name = input()</code> и <code>x = int(input())</code>, выведи <code>f\"{name}: {x * 10}\"</code>.",
+        "inputs": [
+          "Арден",
+          "6"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_min_comments",
+            "count": 1,
+            "label": "Есть комментарий #"
+          },
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Арден: 60",
+            "label": "Выведено Арден: 60"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Проверка со «Страж» и «9»",
+            "inputs": [
+              "Страж",
+              "9"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Страж: 90"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_min_comments",
+          "count": 1,
+          "label": "Написан комментарий-план с #"
+        },
+        {
+          "type": "ast_uses_input",
+          "count": 3,
+          "label": "Использовано 3 вызова input()"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано преобразование int()"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Арден отвечает: 7",
+          "label": "Ответ Сфинксу: Арден отвечает: 7"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "sphinx_boss",
+          "label": "Сфинкс повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_3",
+          "label": "Получен Третий Осколок Гримуара"
+        }
+      ],
+      "xp_reward": 160,
+      "grimoire_entry": {
+        "id": "chapter3_mastery",
+        "title": "Осколок III: Диалог с Миром",
+        "summary": "Освоены input(), преобразование типов int()/float()/str() и форматирование вывода через f-строки.",
+        "example": "# Итог Главы 3\nwho = input()\na = int(input())\nb = int(input())\nprint(f\"{who} отвечает: {a + b}\")"
+      }
+    }
+  ]
+}

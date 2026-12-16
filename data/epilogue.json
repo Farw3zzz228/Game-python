@@ -1,0 +1,380 @@
+{
+  "id": "epilogue",
+  "is_workshop": true,
+  "title": "Эпилог: Кибербезопасность",
+  "subtitle": "шифр Цезаря, hashlib, аудит логов, валидация ввода",
+  "boss_name": "Защита Элдории",
+  "initial_world": {
+    "chapter_id": "epilogue",
+    "chapter_name": "Эпилог: Кибербезопасность",
+    "workshop_mode": true,
+    "color_restored": true
+  },
+  "quests": [
+    {
+      "id": "epi_q1",
+      "number": 1,
+      "title": "Шифр Цезаря",
+      "stage_type": "Проект Мастерской",
+      "topic": "Шифр Цезаря (ord / chr / % 26)",
+      "target_hint": "Зашифруй учебное сообщение",
+      "story": "Напиши функцию <code>def caesar(text, shift):</code>, которая сдвигает каждую латинскую заглавную букву <code>A..Z</code> на <code>shift</code> позиций по кругу: <code>chr((ord(ch) - 65 + shift) % 26 + 65)</code>. Пробелы оставляй без изменений! Считай <code>msg = input()</code> и <code>k = int(input())</code> и выведи <code>caesar(msg, k)</code>.",
+      "goal": "Реализуй шифр Цезаря для заглавных латинских букв и проверь его на нескольких сдвигах.",
+      "lesson": {
+        "title": "Шифр Цезаря в Python",
+        "text": "<code>ord('A') == 65</code> переводит букву в код, а <code>chr(code)</code> — обратно в букву. Остаток <code>% 26</code> зацикливает алфавит после <code>Z</code> обратно на <code>A</code>!",
+        "example_caption": "Пример:",
+        "example_code": "ch = \"Z\"\nshifted = chr((ord(ch) - 65 + 1) % 26 + 65)  # \"A\""
+      },
+      "starter_code": "# Напиши функцию caesar(text, shift) для латинских букв A-Z:\n",
+      "hints": [
+        "Идея: для каждого символа ch в text: если 'A' <= ch <= 'Z', сдвигай через chr((ord(ch) - 65 + shift) % 26 + 65), иначе оставляй ch.",
+        "Конструкция: res += chr((ord(ch) - 65 + shift) % 26 + 65)",
+        "Скелет:\ndef caesar(text, shift):\n    res = \"\"\n    for ch in text:\n        if \"A\" <= ch <= \"Z\":\n            res += chr((ord(ch) - 65 + shift) % 26 + 65)\n        else:\n            res += ch\n    return res\nmsg = input()\nk = int(input())\nprint(caesar(msg, k))"
+      ],
+      "solution_code": "def caesar(text, shift):\n    res = \"\"\n    for ch in text:\n        if \"A\" <= ch <= \"Z\":\n            res += chr((ord(ch) - 65 + shift) % 26 + 65)\n        else:\n            res += ch\n    return res\nmsg = input()\nk = int(input())\nprint(caesar(msg, k))",
+      "solution_explanation": "Шифр Цезаря сдвинул 'HELLO' на +3 в 'KHOOR' и корректно завернул 'XYZ' в 'ABC'!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена функция caesar"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "KHOOR"
+          ],
+          "label": "HELLO (+3) -> KHOOR"
+        }
+      ],
+      "xp_reward": 100,
+      "grimoire_entry": {
+        "id": "epi_caesar",
+        "title": "Шифр Цезаря",
+        "summary": "Базовый сдвиговый шифр с использованием ord(), chr() и остатка % 26.",
+        "example": "chr((ord(ch) - 65 + shift) % 26 + 65)"
+      },
+      "practice_variant": {
+        "story": "Закрепи ord/chr!",
+        "goal": "Выведи следующую букву после <code>'A'</code> через <code>chr(ord('A') + 1)</code> (<code>B</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "B"
+            ],
+            "label": "B"
+          }
+        ]
+      },
+      "inputs": [
+        "HELLO",
+        "3"
+      ],
+      "input_prompts": [
+        "Текст (A-Z)",
+        "Сдвиг"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Заворот алфавита XYZ (+3) -> ABC",
+          "inputs": [
+            "XYZ",
+            "3"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "ABC"
+              ]
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Эпилог: Академия Защиты",
+          "text": "Королевство спасено! В бонусном Эпилоге ты освоишь основы защитного программирования на Python: шифрование, хеширование, аудит логов и валидацию ввода."
+        }
+      ]
+    },
+    {
+      "id": "epi_q2",
+      "number": 2,
+      "title": "Хеширование паролей (hashlib)",
+      "stage_type": "Проект Мастерской",
+      "topic": "Модуль hashlib и SHA-256",
+      "target_hint": "Вычисли SHA-256 хеш",
+      "story": "Настоящие программы никогда не хранят пароли в открытом виде — вместо них хранят криптографический <b>хеш</b>! Подключи <code>import hashlib</code>, считай <code>text = input()</code> и выведи первые 12 символов его SHA-256 хеша: <code>hashlib.sha256(text.encode()).hexdigest()[:12]</code>.",
+      "goal": "Подключи <code>import hashlib</code>, вычисли SHA-256 от <code>input()</code> и выведи <code>[:12]</code>.",
+      "lesson": {
+        "title": "Модуль hashlib (SHA-256)",
+        "text": "<code>hashlib.sha256(s.encode()).hexdigest()</code> превращает строку в необратимый 64-символьный отпечаток. Изменение даже одной буквы полностью меняет хеш!",
+        "example_caption": "Пример:",
+        "example_code": "import hashlib\nh = hashlib.sha256(\"test\".encode()).hexdigest()\nprint(h[:12])"
+      },
+      "starter_code": "# Вычисли первые 12 символов SHA-256 хеша для строки из input():\n",
+      "hints": [
+        "Идея: import hashlib, s = input(), h = hashlib.sha256(s.encode()).hexdigest(), print(h[:12]).",
+        "Конструкция: hashlib.sha256(s.encode()).hexdigest()[:12]",
+        "Скелет:\nimport hashlib\ns = input()\nh = hashlib.sha256(s.encode()).hexdigest()\nprint(h[:12])"
+      ],
+      "solution_code": "import hashlib\ns = input()\nh = hashlib.sha256(s.encode()).hexdigest()\nprint(h[:12])",
+      "solution_explanation": "Вычислен точный SHA-256 отпечаток строки.",
+      "checks": [
+        {
+          "type": "ast_requires_import",
+          "module": "hashlib",
+          "label": "Подключён hashlib"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "2cf24dba5fb0"
+          ],
+          "label": "SHA-256('hello')[:12] == 2cf24dba5fb0"
+        }
+      ],
+      "xp_reward": 100,
+      "grimoire_entry": {
+        "id": "epi_hashlib",
+        "title": "Хеширование SHA-256 (hashlib)",
+        "summary": "Вычисляет односторонний криптографический отпечаток строки.",
+        "example": "hashlib.sha256(s.encode()).hexdigest()"
+      },
+      "practice_variant": {
+        "story": "Закрепи hashlib!",
+        "goal": "Выведи длину полного <code>hashlib.sha256(b'a').hexdigest()</code> (<code>64</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_import",
+            "module": "hashlib",
+            "label": "Есть hashlib"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "64"
+            ],
+            "label": "64"
+          }
+        ]
+      },
+      "inputs": [
+        "hello"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест 'eldoria'",
+          "inputs": [
+            "eldoria"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "6d48fb779606"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "epi_q3",
+      "number": 3,
+      "title": "Поиск подозрительных входов в логах",
+      "stage_type": "Проект Мастерской",
+      "topic": "Аудит учебного лога безопасности",
+      "target_hint": "Найди IP с 3+ ошибками входа",
+      "story": "В учебном файле <code>auth.log</code> строки формата <code>IP STATUS</code> (например, <code>10.0.0.5 FAIL</code>). Найди и выведи в отсортированном порядке все IP-адреса, у которых <b>3 или больше</b> неудачных попыток <code>FAIL</code>!",
+      "goal": "Прочитай <code>auth.log</code> через <code>with open</code>, посчитай <code>FAIL</code> по каждому IP в словаре и выведи IP с числом <code>>= 3</code>.",
+      "lesson": {
+        "title": "Аудит безопасности по логам",
+        "text": "Подсчёт повторных ошибок входа по IP помогает защитникам вовремя выявлять автоматический перебор паролей и включать ограничение попыток.",
+        "example_caption": "Пример:",
+        "example_code": "ip, st = line.strip().split()\nif st == \"FAIL\":\n    fails[ip] = fails.get(ip, 0) + 1"
+      },
+      "starter_code": "# Найди в auth.log все IP с >= 3 статусами FAIL:\n",
+      "hints": [
+        "Идея: fails = {}, для каждой строки ip, status = line.split(); если status == 'FAIL': fails[ip] = fails.get(ip, 0) + 1; затем sorted(ip for ip, c in fails.items() if c >= 3).",
+        "Конструкция: if c >= 3: print(ip)",
+        "Скелет:\nfails = {}\nwith open(\"auth.log\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            ip, st = line.strip().split()\n            if st == \"FAIL\":\n                fails[ip] = fails.get(ip, 0) + 1\nfor ip in sorted(fails):\n    if fails[ip] >= 3:\n        print(ip)"
+      ],
+      "solution_code": "fails = {}\nwith open(\"auth.log\", \"r\") as f:\n    for line in f:\n        if line.strip():\n            ip, st = line.strip().split()\n            if st == \"FAIL\":\n                fails[ip] = fails.get(ip, 0) + 1\nfor ip in sorted(fails):\n    if fails[ip] >= 3:\n        print(ip)",
+      "solution_explanation": "Аудит лога точно обнаружил учебный адрес 10.0.0.9 с 3 неудачными попытками.",
+      "checks": [
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with open()"
+        },
+        {
+          "type": "ast_requires_dict",
+          "label": "Использован словарь"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "10.0.0.9"
+          ],
+          "label": "Обнаружен подозрительный IP: 10.0.0.9"
+        }
+      ],
+      "xp_reward": 110,
+      "grimoire_entry": {
+        "id": "epi_audit",
+        "title": "Аудит логов входа",
+        "summary": "Выявление подозрительной активности путём подсчёта FAIL-событий по IP.",
+        "example": "if fails[ip] >= 3:\n    print(ip)"
+      },
+      "practice_variant": {
+        "story": "Закрепи аудит!",
+        "goal": "Из <code>a.log</code> выведи количество строк со словом <code>FAIL</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_with",
+            "label": "Есть with"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "2"
+            ],
+            "label": "2"
+          }
+        ],
+        "virtual_files": {
+          "a.log": "10.0.0.1 OK\n10.0.0.2 FAIL\n10.0.0.2 FAIL\n"
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с двумя IP",
+          "virtual_files": {
+            "auth.log": "10.0.0.5 FAIL\n10.0.0.5 FAIL\n10.0.0.5 FAIL\n10.0.0.1 FAIL\n10.0.0.1 FAIL\n10.0.0.1 FAIL\n"
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "10.0.0.1",
+                "10.0.0.5"
+              ]
+            }
+          ]
+        }
+      ],
+      "virtual_files": {
+        "auth.log": "10.0.0.1 OK\n10.0.0.9 FAIL\n10.0.0.2 FAIL\n10.0.0.9 FAIL\n10.0.0.9 FAIL\n10.0.0.2 OK\n"
+      }
+    },
+    {
+      "id": "epi_q4",
+      "number": 4,
+      "title": "Проверка пользовательского ввода (валидация)",
+      "stage_type": "Проект Мастерской",
+      "topic": "Защита формы: валидация логина (allowlist)",
+      "target_hint": "Проверь корректность имени",
+      "story": "Главное правило защитного программирования — <b>никогда не доверяй вводу без проверки</b>! Напиши функцию <code>def is_valid_user(name):</code>, которая возвращает <code>True</code>, только если длина <code>3 <= len(name) <= 12</code> и все символы разрешены (буквы/цифры/<code>_</code>: <code>all(c.isalnum() or c == '_' for c in name)</code>). Выведи <code>OK</code> или <code>REJECT</code>!",
+      "goal": "Реализуй <code>is_valid_user(name)</code> с белым списком символов и выведи <code>OK</code> при <code>True</code>, иначе <code>REJECT</code>.",
+      "lesson": {
+        "title": "Белый список (Allowlist)",
+        "text": "Вместо попытки запретить «все плохие символы» надёжные программы разрешают только безопасный набор (буквы, цифры и подчёркивание) и проверяют длину.",
+        "example_caption": "Пример:",
+        "example_code": "all(c.isalnum() or c == \"_\" for c in name)"
+      },
+      "starter_code": "# Проверь ввод по белому списку (длина 3..12, только буквы/цифры/_):\n",
+      "hints": [
+        "Идея: if 3 <= len(name) <= 12 and all(c.isalnum() or c == '_' for c in name): return True.",
+        "Конструкция: print(\"OK\" if is_valid_user(u) else \"REJECT\")",
+        "Скелет:\ndef is_valid_user(name):\n    if not (3 <= len(name) <= 12):\n        return False\n    return all(c.isalnum() or c == \"_\" for c in name)\nu = input()\nprint(\"OK\" if is_valid_user(u) else \"REJECT\")"
+      ],
+      "solution_code": "def is_valid_user(name):\n    if not (3 <= len(name) <= 12):\n        return False\n    return all(c.isalnum() or c == \"_\" for c in name)\nu = input()\nprint(\"OK\" if is_valid_user(u) else \"REJECT\")",
+      "solution_explanation": "Белый список символов пропустил 'arden_01' и отклонил опасные символы и короткие строки!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена функция is_valid_user"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Есть return"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "OK"
+          ],
+          "label": "Тест 1: 'arden_01' -> OK"
+        }
+      ],
+      "xp_reward": 120,
+      "grimoire_entry": {
+        "id": "epi_validation",
+        "title": "Валидация ввода (Allowlist)",
+        "summary": "Проверка длины и допустимых символов защищает программы от некорректных данных.",
+        "example": "3 <= len(s) <= 12 and all(c.isalnum() or c == \"_\" for c in s)"
+      },
+      "practice_variant": {
+        "story": "Закрепи валидацию!",
+        "goal": "Считай <code>s = input()</code>. Выведи <code>OK</code>, если строка состоит только из цифр (<code>s.isdigit()</code>), иначе <code>NO</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "NO"
+            ],
+            "label": "NO"
+          }
+        ],
+        "inputs": [
+          "12a"
+        ]
+      },
+      "inputs": [
+        "arden_01"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест 2: опасные символы 'admin;drop' -> REJECT",
+          "inputs": [
+            "admin;drop"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "REJECT"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Тест 3: слишком короткий 'ab' -> REJECT",
+          "inputs": [
+            "ab"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "REJECT"
+              ]
+            }
+          ]
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Поздравляем! Ты полностью прошёл «Код и Клинок»: все 12 глав, 4 Мастерские и Эпилог по кибербезопасности!"
+        }
+      ]
+    }
+  ]
+}

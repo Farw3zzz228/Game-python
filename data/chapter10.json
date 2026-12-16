@@ -1,0 +1,1404 @@
+{
+  "id": 10,
+  "title": "Глава 10: Руины",
+  "subtitle": "try, except, finally, отладка, assert",
+  "boss_name": "Демон Ошибок",
+  "initial_world": {
+    "chapter_id": 10,
+    "chapter_name": "Глава 10: Руины",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          25,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ],
+        [
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26,
+          26
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 25,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Огненный Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_9",
+          "name": "Осколок (IX)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_ruins_1",
+        "name": "Арка Исключений",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_ruins_2",
+        "name": "Портал Отладки",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "debug_lens",
+        "name": "Линза Отладки",
+        "icon": "scroll",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_10",
+        "name": "Осколок Гримуара (X)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "glitch_wraith",
+        "name": "Призрак Сбоя",
+        "type": "ghost",
+        "x": 16,
+        "y": 7,
+        "hp": 50,
+        "max_hp": 50,
+        "damage": 6,
+        "shielded": false,
+        "immune_to_steel": true,
+        "weakness": "light",
+        "is_boss": false
+      },
+      {
+        "id": "error_demon",
+        "name": "Демон Ошибок",
+        "type": "demon",
+        "x": 24,
+        "y": 7,
+        "hp": 125,
+        "max_hp": 125,
+        "damage": 8,
+        "shielded": true,
+        "unshield_phrases": [
+          "БАГИ-УСТРАНЕНЫ"
+        ],
+        "unshield_message": "Исключения перехвачены, assert пройден — хаотичный щит Демона Ошибок рассыпается!",
+        "drops_item_id": "grimoire_shard_10",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch10_q1",
+      "number": 1,
+      "title": "Защита от деления на ноль (try / except)",
+      "stage_type": "Повторить по образцу",
+      "topic": "try и except ZeroDivisionError",
+      "target_hint": "Перехвати деление на ноль",
+      "story": "В Руинах древние заклинания часто ломаются от плохих входных данных. Считай <code>a = int(input())</code> и <code>b = int(input())</code>. Вычисли <code>a // b</code> внутри <code>try:</code>, а в <code>except ZeroDivisionError:</code> выведи <code>Деление на ноль!</code>!",
+      "goal": "Оберни деление <code>print(a // b)</code> в блок <code>try / except ZeroDivisionError</code>.",
+      "lesson": {
+        "title": "Блок try / except",
+        "text": "Код внутри <code>try:</code> выполняется как обычно, но если возникает указанная ошибка (например, <code>ZeroDivisionError</code>), программа не падает, а переходит в ветку <code>except</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "try:\n    print(10 // int(input()))\nexcept ZeroDivisionError:\n    print(\"Нельзя делить на 0\")"
+      },
+      "starter_code": "# Перехвати ZeroDivisionError с помощью try / except:\n",
+      "hints": [
+        "Идея: a = int(input()), b = int(input()), try: print(a // b), except ZeroDivisionError: print('Деление на ноль!').",
+        "Конструкция: try: ... except ZeroDivisionError: ...",
+        "Скелет:\na = int(input())\nb = int(input())\ntry:\n    print(a // b)\nexcept ZeroDivisionError:\n    print(\"Деление на ноль!\")"
+      ],
+      "solution_code": "a = int(input())\nb = int(input())\ntry:\n    print(a // b)\nexcept ZeroDivisionError:\n    print(\"Деление на ноль!\")",
+      "solution_explanation": "При b=0 ошибка перехватывается без падения, а при b=5 выводится частное.",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Использован блок try / except"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Деление на ноль!",
+          "label": "Ошибка перехвачена"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch10_try_zero",
+        "title": "try / except ZeroDivisionError",
+        "summary": "Позволяет безопасно обрабатывать деление на ноль без падения программы.",
+        "example": "try:\n    print(a // b)\nexcept ZeroDivisionError:\n    print(\"Деление на ноль!\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи try/except!",
+        "goal": "Считай <code>x = int(input())</code>. В <code>try:</code> выведи <code>100 // x</code>, в <code>except ZeroDivisionError:</code> выведи <code>Ноль</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try/except"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Ноль",
+            "label": "Перехвачено"
+          }
+        ],
+        "inputs": [
+          "0"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест x=4 -> 25",
+            "inputs": [
+              "4"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "25"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "10",
+        "0"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест (20, 4) -> 5",
+          "inputs": [
+            "20",
+            "4"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "5"
+              ]
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Впереди — древние Руины Сломанных Заклинаний. Здесь бродят обрывки чужого кода, породившие Демона Ошибок."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Настоящий маг не боится ошибок! Научимся читать их, перехватывать через try/except и проверять через assert!"
+        }
+      ]
+    },
+    {
+      "id": "ch10_q2",
+      "number": 2,
+      "title": "Ловушка ValueError",
+      "stage_type": "Написать с нуля",
+      "topic": "except ValueError при преобразовании int()",
+      "target_hint": "Безопасный ввод числа",
+      "story": "В <code>input()</code> может прийти и число <code>\"42\"</code>, и слово <code>\"привет\"</code>. Перехвати <code>ValueError</code> при вызове <code>int(raw)</code>: если число — выведи <code>n * 2</code>, иначе <code>Не число!</code>.",
+      "goal": "Считай <code>raw = input()</code>. В <code>try:</code> сделай <code>n = int(raw)</code> и <code>print(n * 2)</code>; в <code>except ValueError:</code> выведи <code>Не число!</code>.",
+      "lesson": {
+        "title": "Обработка ValueError",
+        "text": "<code>ValueError</code> возникает, когда функции (например, <code>int()</code>) передали значение неверного формата.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "try:\n    age = int(input())\n    print(age + 1)\nexcept ValueError:\n    print(\"Ошибка формата\")"
+      },
+      "starter_code": "# Безопасно преобразуй ввод в int через try / except ValueError:\n",
+      "hints": [
+        "Идея: оберни n = int(raw) и print(n * 2) в try, а в except ValueError напечатай 'Не число!'.",
+        "Конструкция: except ValueError:",
+        "Скелет:\nraw = input()\ntry:\n    n = int(raw)\n    print(n * 2)\nexcept ValueError:\n    print(\"Не число!\")"
+      ],
+      "solution_code": "raw = input()\ntry:\n    n = int(raw)\n    print(n * 2)\nexcept ValueError:\n    print(\"Не число!\")",
+      "solution_explanation": "Для 'руна' выводится 'Не число!', а для '12' выводится 24.",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Использован try / except"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Не число!"
+          ],
+          "label": "Перехвачена строка 'руна'"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch10_valueerror",
+        "title": "except ValueError",
+        "summary": "Перехватывает попытку преобразовать нечисловой текст в int или float.",
+        "example": "try:\n    n = int(raw)\nexcept ValueError:\n    print(\"Не число!\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи ValueError!",
+        "goal": "Считай <code>s = input()</code>. В <code>try:</code> выведи <code>float(s)</code>, при <code>ValueError</code> выведи <code>Ошибка</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Ошибка"
+            ],
+            "label": "Перехвачено"
+          }
+        ],
+        "inputs": [
+          "abc"
+        ]
+      },
+      "inputs": [
+        "руна"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест '12' -> 24",
+          "inputs": [
+            "12"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "24"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10_q3",
+      "number": 3,
+      "title": "Два разных исключения",
+      "stage_type": "Написать с нуля",
+      "topic": "Несколько веток except (KeyError, IndexError)",
+      "target_hint": "Безопасный доступ к реестру",
+      "story": "В <code>input()</code> приходит ключ для словаря <code>data</code> (значение — список) и индекс. Если нет ключа — <code>except KeyError:</code> печатает <code>Нет ключа</code>, а если неверный индекс — <code>except IndexError:</code> печатает <code>Нет индекса</code>!",
+      "goal": "Считай <code>k = input()</code> и <code>idx = int(input())</code>. В <code>try:</code> выведи <code>data[k][idx]</code>, обработай отдельно <code>KeyError</code> и <code>IndexError</code>.",
+      "lesson": {
+        "title": "Несколько веток except",
+        "text": "Под одним <code>try:</code> можно написать несколько <code>except</code> для разных типов ошибок — каждая получит своё понятное сообщение.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "try:\n    print(d[k][i])\nexcept KeyError:\n    print(\"Нет ключа\")\nexcept IndexError:\n    print(\"Нет индекса\")"
+      },
+      "starter_code": "# Обработай KeyError и IndexError для data[k][idx]:\n",
+      "hints": [
+        "Идея: под одним try поставь две ветки — except KeyError и except IndexError.",
+        "Конструкция: except KeyError: ... except IndexError: ...",
+        "Скелет:\nk = input()\nidx = int(input())\ntry:\n    print(data[k][idx])\nexcept KeyError:\n    print(\"Нет ключа\")\nexcept IndexError:\n    print(\"Нет индекса\")"
+      ],
+      "solution_code": "k = input()\nidx = int(input())\ntry:\n    print(data[k][idx])\nexcept KeyError:\n    print(\"Нет ключа\")\nexcept IndexError:\n    print(\"Нет индекса\")",
+      "solution_explanation": "Обе ошибки аккуратно разделены, а при корректных ключе и индексе выводится элемент.",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Использован try / except"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Нет индекса"
+          ],
+          "label": "Обработан IndexError"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch10_multi_except",
+        "title": "Несколько except подряд",
+        "summary": "Позволяет по-разному реагировать на разные типы исключений.",
+        "example": "except KeyError:\n    ...\nexcept IndexError:\n    ..."
+      },
+      "practice_variant": {
+        "story": "Закрепи два except!",
+        "goal": "Считай <code>a = input()</code> и <code>b = input()</code>. В <code>try:</code> выведи <code>int(a) // int(b)</code>; перехвати <code>ValueError</code> (<code>Текст</code>) и <code>ZeroDivisionError</code> (<code>Ноль</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Ноль"
+            ],
+            "label": "Ноль перехвачен"
+          }
+        ],
+        "inputs": [
+          "10",
+          "0"
+        ]
+      },
+      "inputs": [
+        "огонь",
+        "5"
+      ],
+      "variables": {
+        "data": {
+          "огонь": [
+            "искра",
+            "пламя"
+          ]
+        }
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест KeyError ('лёд', 0)",
+          "inputs": [
+            "лёд",
+            "0"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Нет ключа"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Тест успех ('огонь', 1)",
+          "inputs": [
+            "огонь",
+            "1"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "пламя"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10_q4",
+      "number": 4,
+      "title": "Страж истины (assert)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Оператор assert для самопроверки",
+      "target_hint": "Арка Исключений (9, 7)",
+      "story": "В Руинах маги проверяют свои функции с помощью <code>assert</code>: если утверждение ложно, Python сразу кричит <code>AssertionError</code>! Напиши функцию <code>def double_sum(a, b): return (a + b) * 2</code>, проверь её двумя <code>assert</code> и выведи <code>Тесты пройдены!</code>, чтобы открыть Арку Исключений!",
+      "goal": "Объяви <code>double_sum(a, b)</code>, напиши <code>assert double_sum(2, 3) == 10</code> и <code>assert double_sum(0, 5) == 10</code>, затем <code>print(\"Тесты пройдены!\")</code>.",
+      "lesson": {
+        "title": "Самопроверка с assert",
+        "text": "Команда <code>assert условие</code> проверяет, что код работает верно. Если условие истинно — программа идёт дальше; если ложно — сразу выбрасывается <code>AssertionError</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def inc(x):\n    return x + 1\nassert inc(4) == 5\nprint(\"OK\")"
+      },
+      "starter_code": "# Объяви double_sum(a, b), проверь двумя assert и выведи 'Тесты пройдены!':\n",
+      "hints": [
+        "Идея: def double_sum(a, b): return (a + b) * 2, два assert, print('Тесты пройдены!').",
+        "Конструкция: assert double_sum(2, 3) == 10",
+        "Скелет:\ndef double_sum(a, b):\n    return (a + b) * 2\nassert double_sum(2, 3) == 10\nassert double_sum(0, 5) == 10\nprint(\"Тесты пройдены!\")"
+      ],
+      "solution_code": "def double_sum(a, b):\n    return (a + b) * 2\nassert double_sum(2, 3) == 10\nassert double_sum(0, 5) == 10\nprint(\"Тесты пройдены!\")",
+      "solution_explanation": "Обе проверки assert успешно прошли, и Арка Исключений распахнулась!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Есть функция"
+        },
+        {
+          "type": "ast_requires_assert",
+          "label": "Использован assert"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Тесты пройдены!",
+          "label": "Тесты пройдены"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch10_assert",
+        "title": "Оператор assert",
+        "summary": "Встроенный инструмент быстрых автотестов для проверки своих функций.",
+        "example": "assert double_sum(2, 3) == 10"
+      },
+      "practice_variant": {
+        "story": "Закрепи assert!",
+        "goal": "Напиши <code>def triple(x): return x * 3</code>, проверь <code>assert triple(4) == 12</code> и выведи <code>Верно</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_assert",
+            "label": "Есть assert"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Верно",
+            "label": "Верно"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_ruins_1",
+          "name": "Арка Исключений"
+        }
+      ]
+    },
+    {
+      "id": "ch10_q5",
+      "number": 5,
+      "title": "Почини чужое заклинание #1 (среднее)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка логической ошибки с assert",
+      "target_hint": "Исправь баг в функции avg()",
+      "story": "Чужая функция <code>avg(nums)</code> возвращает неверное среднее (делит на <code>len(nums) - 1</code>!), из-за чего падает <code>assert</code>. Найди и исправь баг!",
+      "goal": "Исправь знаменатель в <code>avg(nums)</code> на <code>len(nums)</code>, чтобы прошёл <code>assert</code> и вывелось <code>15.0</code>.",
+      "lesson": {
+        "title": "Отладка с помощью assert",
+        "text": "<code>assert</code> сразу показывает, что функция выдаёт неверный результат. Читай ошибку и проверяй формулу внутри функции!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "def avg(xs):\n    return sum(xs) / len(xs)"
+      },
+      "starter_code": "# Найди и исправь логическую ошибку в avg(nums):\ndef avg(nums):\n    return sum(nums) / (len(nums) - 1)\nassert avg([10, 20]) == 15.0\nprint(avg([10, 20]))\n",
+      "hints": [
+        "Идея: среднее — это сумма, делённая на len(nums), без '- 1'.",
+        "Конструкция: return sum(nums) / len(nums)",
+        "Скелет:\ndef avg(nums):\n    return sum(nums) / len(nums)\nassert avg([10, 20]) == 15.0\nprint(avg([10, 20]))"
+      ],
+      "solution_code": "def avg(nums):\n    return sum(nums) / len(nums)\nassert avg([10, 20]) == 15.0\nprint(avg([10, 20]))",
+      "solution_explanation": "Теперь avg([10, 20]) честно возвращает 15.0 и проходит assert.",
+      "checks": [
+        {
+          "type": "ast_requires_assert",
+          "label": "Проверка assert сохранена"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "15.0",
+          "label": "Выведено 15.0"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch10_debug_logic",
+        "title": "Поиск логических ошибок",
+        "summary": "Код без синтаксических ошибок всё равно может считать неверно — лови такие баги через assert.",
+        "example": "assert avg([10, 20]) == 15.0"
+      },
+      "practice_variant": {
+        "story": "Почини вторую функцию!",
+        "goal": "Исправь <code>def is_even(n): return n % 2 == 1</code> так, чтобы прошёл <code>assert is_even(4) is True</code>, и выведи <code>OK</code>.",
+        "starter_code": "def is_even(n):\n    return n % 2 == 1\nassert is_even(4) is True\nprint(\"OK\")",
+        "checks": [
+          {
+            "type": "ast_requires_assert",
+            "label": "Есть assert"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "OK",
+            "label": "OK"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch10_q6",
+      "number": 6,
+      "title": "Почини чужое заклинание #2 (поиск максимума)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка цикла поиска максимума с отрицательными числами",
+      "target_hint": "Почини find_max()",
+      "story": "Чужой скрипт ищет максимум в списке отрицательных температур <code>[-10, -3, -7]</code>, но задал <code>best = 0</code> и ошибочно возвращает <code>0</code>! Исправь начальное значение на <code>nums[0]</code>.",
+      "goal": "Исправь <code>best = nums[0]</code> в функции <code>find_max(nums)</code>, чтобы <code>assert find_max([-10, -3, -7]) == -3</code> прошёл!",
+      "lesson": {
+        "title": "Коварный баг с нулём",
+        "text": "При поиске максимума или минимума в списке нельзя начинать с <code>0</code> — начинай с первого элемента <code>nums[0]</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "best = nums[0]\nfor x in nums:\n    if x > best:\n        best = x"
+      },
+      "starter_code": "# Исправь баг с отрицательными числами:\ndef find_max(nums):\n    best = 0\n    for x in nums:\n        if x > best:\n            best = x\n    return best\nassert find_max([-10, -3, -7]) == -3\nprint(find_max([-10, -3, -7]))\n",
+      "hints": [
+        "Идея: замени best = 0 на best = nums[0].",
+        "Конструкция: best = nums[0]",
+        "Скелет: best = nums[0]"
+      ],
+      "solution_code": "def find_max(nums):\n    best = nums[0]\n    for x in nums:\n        if x > best:\n            best = x\n    return best\nassert find_max([-10, -3, -7]) == -3\nprint(find_max([-10, -3, -7]))",
+      "solution_explanation": "Инициализация best = nums[0] исправляет работу на отрицательных числах и возвращает -3.",
+      "checks": [
+        {
+          "type": "ast_requires_assert",
+          "label": "Проверка assert пройдена"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "-3"
+          ],
+          "label": "Максимум: -3"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch10_debug_max",
+        "title": "Отладка граничных случаев",
+        "summary": "Всегда тестируй функции на крайних случаях: 0, отрицательные числа, пустой список.",
+        "example": "best = nums[0]"
+      },
+      "practice_variant": {
+        "story": "Почини поиск минимума!",
+        "goal": "Исправь <code>m = 0</code> на <code>m = nums[0]</code> для списка <code>[5, 2, 9]</code> и выведи <code>2</code>.",
+        "starter_code": "nums = [5, 2, 9]\nm = 0\nfor x in nums:\n    if x < m:\n        m = x\nprint(m)",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "2"
+            ],
+            "label": "Выведено 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch10_q7",
+      "number": 7,
+      "title": "Блок finally — уборка после магии",
+      "stage_type": "Написать с нуля",
+      "topic": "try / except / finally",
+      "target_hint": "Гарантированное завершение",
+      "story": "В <code>try:</code> преобразуй <code>input()</code> в <code>int</code> и выведи его; в <code>except ValueError:</code> выведи <code>Сбой</code>; а в <code>finally:</code> (выполняется <b>всегда</b>!) выведи <code>Завершено</code>.",
+      "goal": "Напиши конструкцию <code>try / except ValueError / finally</code> с выводом <code>Завершено</code> в <code>finally</code>.",
+      "lesson": {
+        "title": "Блок finally",
+        "text": "Код внутри <code>finally:</code> срабатывает в любом случае — была ошибка или нет. Им закрывают ресурсы и завершают сеансы.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "try:\n    print(int(input()))\nexcept ValueError:\n    print(\"Ошибка\")\nfinally:\n    print(\"Готово\")"
+      },
+      "starter_code": "# Напиши try / except ValueError / finally:\n",
+      "hints": [
+        "Идея: добавь ветку finally: print('Завершено') после except.",
+        "Конструкция: try: ... except ValueError: ... finally: print('Завершено')",
+        "Скелет:\ntry:\n    print(int(input()))\nexcept ValueError:\n    print(\"Сбой\")\nfinally:\n    print(\"Завершено\")"
+      ],
+      "solution_code": "try:\n    print(int(input()))\nexcept ValueError:\n    print(\"Сбой\")\nfinally:\n    print(\"Завершено\")",
+      "solution_explanation": "И при ошибке, и при успехе последней строкой всегда печатается 'Завершено'.",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Использован try/except/finally"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Сбой",
+            "Завершено"
+          ],
+          "label": "Выведено: Сбой и Завершено"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch10_finally",
+        "title": "Блок finally",
+        "summary": "Выполняется всегда, независимо от того, возникла ли ошибка в try.",
+        "example": "finally:\n    print(\"Завершено\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи finally!",
+        "goal": "В <code>try:</code> раздели <code>10 // int(input())</code>, при <code>ZeroDivisionError</code> выведи <code>0</code>, в <code>finally:</code> выведи <code>Конец</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "0",
+              "Конец"
+            ],
+            "label": "Верно"
+          }
+        ],
+        "inputs": [
+          "0"
+        ]
+      },
+      "inputs": [
+        "слово"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест '7' -> 7 и Завершено",
+          "inputs": [
+            "7"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "7",
+                "Завершено"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch10_q8",
+      "number": 8,
+      "title": "Угадай исключение",
+      "stage_type": "Предсказать вывод",
+      "topic": "Чтение и классификация исключений Python",
+      "target_hint": "Предскажи вывод try/except",
+      "story": "На обломке колонны виден код:<pre class='riddle-code'>try:\n    arr = [10, 20]\n    print(arr[5])\nexcept ValueError:\n    print(\"A\")\nexcept IndexError:\n    print(\"B\")</pre>Какую букву выведет программа?",
+      "goal": "Определи, какое исключение вызовет <code>arr[5]</code>, и выведи верную букву через <code>print()</code>.",
+      "lesson": {
+        "title": "Как читать ошибки Python",
+        "text": "Обращение к несуществующему индексу списка <code>arr[5]</code> всегда вызывает <code>IndexError</code>, поэтому сработает ветка <code>B</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# [1, 2][9] -> IndexError"
+      },
+      "starter_code": "# Выведи верную букву (A или B):\n",
+      "hints": [
+        "Идея: выход за границы списка — это IndexError.",
+        "Конструкция: print(\"B\")",
+        "Скелет: print(\"___\")"
+      ],
+      "solution_code": "print(\"B\")",
+      "solution_explanation": "arr[5] вызывает IndexError, что перехватывается второй веткой except и печатает 'B'.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "B"
+          ],
+          "label": "Точный ответ: B"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch10_exc_types",
+        "title": "Типы исключений Python",
+        "summary": "IndexError (индекс), KeyError (ключ), ValueError (значение), ZeroDivisionError (деление на 0).",
+        "example": "except IndexError:\n    print(\"B\")"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка: какое исключение вызовет <code>{\"a\": 1}[\"b\"]</code>? Выведи его точное имя (<code>KeyError</code>).",
+        "goal": "Выведи имя исключения.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "KeyError"
+            ],
+            "label": "KeyError"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch10_q9",
+      "number": 9,
+      "title": "Линза Отладки и Призрак Сбоя",
+      "stage_type": "Применить в бою",
+      "topic": "Безопасный разбор списка чисел + бой",
+      "target_hint": "Линза (14, 7) и Призрак (16, 7)",
+      "story": "В Руинах в <b>(14, 7)</b> лежит <b>Линза Отладки</b>, а в <b>(16, 7)</b> кружит <b>Призрак Сбоя</b> (50 HP, слабость — <code>\"light\"</code>)! В списке <code>raw_nums</code> перемешаны числа и мусорные строки (<code>[\"10\", \"баг\", \"25\", \"???\"]</code>). Сложи только корректные числа через <code>try / except ValueError: continue</code>, забери Линзу и рассеи Призрака светом!",
+      "goal": "1) Посчитай сумму валидных чисел в <code>raw_nums</code> через <code>try/except ValueError</code> и выведи её (<code>35</code>).<br>2) Дойди из <code>(3, 7)</code> до Линзы <code>(14, 7)</code> (<code>hero.move_right(11)</code>), возьми её <code>hero.take()</code> и победи Призрака (<code>while enemy.hp > 0: hero.cast(\"light\")</code>).",
+      "lesson": {
+        "title": "Фильтрация грязных данных через try/except",
+        "text": "Это один из самых полезных реальных приёмов в Python: пропускать повреждённые записи, не останавливая обработку остальных!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "s = 0\nfor x in raw:\n    try:\n        s += int(x)\n    except ValueError:\n        continue"
+      },
+      "starter_code": "# Сложи корректные числа из raw_nums через try/except, забери Линзу (14, 7) и победи Призрака:\n",
+      "hints": [
+        "Идея: цикл по raw_nums с try: total += int(x) except ValueError: continue, print(total), move_right(11), take(), while enemy.hp > 0: cast('light').",
+        "Конструкция: try: total += int(item) except ValueError: continue",
+        "Скелет:\ntotal = 0\nfor item in raw_nums:\n    try:\n        total += int(item)\n    except ValueError:\n        continue\nprint(total)\nhero.move_right(11)\nhero.take()\nwhile enemy.hp > 0:\n    hero.cast(\"light\")"
+      ],
+      "solution_code": "total = 0\nfor item in raw_nums:\n    try:\n        total += int(item)\n    except ValueError:\n        continue\nprint(total)\nhero.move_right(11)\nhero.take()\nwhile enemy.hp > 0:\n    hero.cast(\"light\")",
+      "solution_explanation": "Повреждённые строки пропущены через try/except, сумма 35 найдена, Призрак Сбоя повержен и Портал Отладки открыт!",
+      "checks": [
+        {
+          "type": "ast_requires_try",
+          "label": "Использован try / except"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "35",
+          "label": "Сумма валидных чисел: 35"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "debug_lens",
+          "label": "Подобрана Линза Отладки"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "glitch_wraith",
+          "label": "Призрак Сбоя повержен"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch10_dirty_data",
+        "title": "Очистка данных с try/except",
+        "summary": "Позволяет суммировать и парсить списки, содержащие повреждённые элементы.",
+        "example": "try:\n    total += int(item)\nexcept ValueError:\n    continue"
+      },
+      "practice_variant": {
+        "story": "Закрепи очистку списка!",
+        "goal": "Посчитай сумму валидных чисел в списке <code>arr = ['4', 'x', '6', 'y']</code> через <code>try/except</code> (<code>10</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "10"
+            ],
+            "label": "10"
+          }
+        ],
+        "variables": {
+          "arr": [
+            "4",
+            "x",
+            "6",
+            "y"
+          ]
+        }
+      },
+      "variables": {
+        "raw_nums": [
+          "10",
+          "баг",
+          "25",
+          "???"
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_ruins_2",
+          "name": "Портал Отладки"
+        }
+      ]
+    },
+    {
+      "id": "ch10_q10",
+      "number": 10,
+      "title": "БОСС: Демон Ошибок",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 10 (try/except, assert, def, бой)",
+      "target_hint": "Демон Ошибок (24, 7)",
+      "story": "В центре Руин в <b>(24, 7)</b> бушует <b>Демон Ошибок</b> (125 HP, щит Хаоса)! Чтобы разбить его щит:<br>1) Напиши безопасную функцию <code>def safe_div(a, b):</code> с <code>try / except ZeroDivisionError: return 0</code>.<br>2) Проверь её двумя <code>assert</code>: <code>assert safe_div(10, 2) == 5</code> и <code>assert safe_div(10, 0) == 0</code>.<br>3) Выведи <code>БАГИ-УСТРАНЕНЫ</code>, подойди к Демону, победи его в цикле <code>while enemy.hp > 0:</code>, шагни на <code>(24, 7)</code> и забери <b>Осколок Гримуара (X)</b>!",
+      "goal": "1) <code>safe_div(a, b)</code> с <code>try / except ZeroDivisionError</code>.<br>2) Проверки <code>assert</code> и вывод <code>БАГИ-УСТРАНЕНЫ</code>.<br>3) Подойди вплотную, победи Демона Ошибок, шагни на <code>(24, 7)</code> и забери Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 10",
+        "text": "Безопасная функция + <code>try/except</code> + <code>assert</code> полностью нейтрализуют щит Демона Ошибок!",
+        "example_caption": "Напоминание:",
+        "example_code": "def safe_div(a, b):\n    try:\n        return a // b\n    except ZeroDivisionError:\n        return 0"
+      },
+      "starter_code": "# Напиши safe_div(a, b) с try/except и assert, сними щит Демона и победи его:\n",
+      "hints": [
+        "Идея: def safe_div(a, b) с try/except, два assert, print('БАГИ-УСТРАНЕНЫ'), while can_move('right'), while enemy.hp > 0: attack(), move_right(1), take().",
+        "Конструкция: assert safe_div(10, 2) == 5 и assert safe_div(10, 0) == 0",
+        "Скелет:\ndef safe_div(a, b):\n    try:\n        return a // b\n    except ZeroDivisionError:\n        return 0\nassert safe_div(10, 2) == 5\nassert safe_div(10, 0) == 0\nprint(\"БАГИ-УСТРАНЕНЫ\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "def safe_div(a, b):\n    try:\n        return a // b\n    except ZeroDivisionError:\n        return 0\nassert safe_div(10, 2) == 5\nassert safe_div(10, 0) == 0\nprint(\"БАГИ-УСТРАНЕНЫ\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "safe_div выдержала оба assert, щит Демона Ошибок рухнул, 5 ударов по 25 снесли 125 HP, и Руины очистились!",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена safe_div"
+        },
+        {
+          "type": "ast_requires_try",
+          "label": "Использован try/except"
+        },
+        {
+          "type": "ast_requires_assert",
+          "label": "Использован assert"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "БАГИ-УСТРАНЕНЫ",
+          "label": "Щит Демона снят"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "error_demon",
+          "label": "Демон Ошибок повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_10",
+          "label": "Получен Осколок Гримуара (X)"
+        }
+      ],
+      "xp_reward": 220,
+      "grimoire_entry": {
+        "id": "chapter10_mastery",
+        "title": "Осколок X: Повелитель Отладки",
+        "summary": "Освоены чтение ошибок, try/except/finally и самопроверка assert.",
+        "example": "try:\n    return a // b\nexcept ZeroDivisionError:\n    return 0"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 10!",
+        "goal": "Напиши <code>safe_int(s)</code> с <code>try/except ValueError: return 0</code>, проверь <code>assert safe_int('x') == 0</code> и выведи <code>OK</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_try",
+            "label": "Есть try"
+          },
+          {
+            "type": "ast_requires_assert",
+            "label": "Есть assert"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "OK",
+            "label": "OK"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Демон Ошибок",
+          "text": "Я — ZeroDivisionError и ValueError во плоти! Твой код упадёт!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Защити код через try/except и assert — и Демон станет бессилен!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Демон Ошибок побеждён! Впереди — Великий Архив, где хранятся файлы со стёртыми именами жителей Элдории!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

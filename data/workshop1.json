@@ -1,0 +1,181 @@
+{
+  "id": "workshop1",
+  "is_workshop": true,
+  "title": "Мастерская I: Калькулятор",
+  "subtitle": "Проект вне сюжета: чистый Python и тесты",
+  "boss_name": "Автотесты Мастерской",
+  "initial_world": {
+    "chapter_id": "workshop1",
+    "chapter_name": "Мастерская I: Калькулятор",
+    "workshop_mode": true,
+    "color_restored": true
+  },
+  "quests": [
+    {
+      "id": "ws1_q1",
+      "number": 1,
+      "title": "Проект: Калькулятор торговой лавки",
+      "stage_type": "Проект Мастерской",
+      "topic": "Чистый Python: input(), float(), int(), арифметика, f-строки",
+      "target_hint": "Чистый Python — 4 набора тестов",
+      "cutscene": [
+        {
+          "speaker": "Мастерская Элдории",
+          "text": "Добро пожаловать в Мастерскую! Здесь нет готовых команд рыцаря — только чистый Python и автоматические тесты с разными входными данными."
+        }
+      ],
+      "story": "Купцы Деревни и Замка просят собрать программу-калькулятор для расчёта покупок. Программа получает через <code>input()</code> четыре строки:<br>1) <b>название товара</b> (<code>str</code>)<br>2) <b>цену за штуку</b> (<code>float</code>)<br>3) <b>количество штук</b> (<code>int</code>)<br>4) <b>скидку в монетах</b> (<code>float</code>)<br>Нужно вычислить <code>total = price * qty - discount</code> и напечатать чек в точном формате: <code>Товар: &lt;название&gt; | Итого: &lt;сумма&gt;</code>.",
+      "goal": "Напиши программу на чистом Python без команд <code>hero</code>. Она должна пройти основной запуск и <b>3 скрытых теста</b> с разными товарами, ценами и скидками.",
+      "lesson": {
+        "title": "Как устроены проекты Мастерской",
+        "text": "В Мастерской код проверяется сразу на нескольких наборах данных через <code>input()</code>. Нельзя вписывать ответ числом вручную — формула должна честно вычислять результат для любых входных значений.",
+        "example_caption": "Пример на другую задачу (калькулятор пути):",
+        "example_code": "route = input()\nspeed = float(input())\nhours = int(input())\ndist = speed * hours\nprint(f\"Маршрут: {route} | Дистанция: {dist}\")"
+      },
+      "inputs": [
+        "Зелье лечения",
+        "12.5",
+        "4",
+        "5.0"
+      ],
+      "input_prompts": [
+        "Название товара",
+        "Цена за штуку",
+        "Количество",
+        "Скидка"
+      ],
+      "starter_code": "# Калькулятор торговой лавки (чистый Python):\n# 1. Считай название, цену (float), количество (int) и скидку (float)\n# 2. Вычисли итоговую стоимость и выведи f-строку:\n",
+      "hints": [
+        "Идея: вызови input() 4 раза подряд — для названия (str), цены (float), количества (int) и скидки (float).",
+        "Конструкция: total = price * qty - discount, затем print(f\"Товар: {item} | Итого: {total}\")",
+        "Скелет:\nitem = input()\nprice = float(input())\nqty = int(input())\ndiscount = float(input())\ntotal = price * qty - discount\nprint(f\"Товар: {___} | Итого: {___}\")"
+      ],
+      "solution_code": "item = input()\nprice = float(input())\nqty = int(input())\ndiscount = float(input())\ntotal = price * qty - discount\nprint(f\"Товар: {item} | Итого: {total}\")",
+      "solution_explanation": "Мы преобразовали цену и скидку в float, количество в int, вычислили итоговую сумму по формуле price * qty - discount и отформатировали чек f-строкой.",
+      "hidden_tests": [
+        {
+          "label": "Тест 2: Факел (3.0 × 5 - 1.5 = 13.5)",
+          "inputs": [
+            "Факел",
+            "3.0",
+            "5",
+            "1.5"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Товар: Факел | Итого: 13.5"
+            }
+          ]
+        },
+        {
+          "label": "Тест 3: Свиток рун (25.5 × 2 - 0.0 = 51.0)",
+          "inputs": [
+            "Свиток рун",
+            "25.5",
+            "2",
+            "0.0"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Товар: Свиток рун | Итого: 51.0"
+            }
+          ]
+        },
+        {
+          "label": "Тест 4: Эликсир маны (18.25 × 4 - 3.0 = 70.0)",
+          "inputs": [
+            "Эликсир маны",
+            "18.25",
+            "4",
+            "3.0"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Товар: Эликсир маны | Итого: 70.0"
+            }
+          ]
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи навыки Мастерской: напиши мини-калькулятор обмена монет!",
+        "goal": "Считай <code>gold = int(input())</code> и <code>rate = float(input())</code>, вычисли <code>silver = gold * rate</code> и выведи <code>f\"Серебро: {silver}\"</code>.",
+        "inputs": [
+          "12",
+          "1.5"
+        ],
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_input",
+            "count": 2,
+            "label": "Использовано 2 вызова input()"
+          },
+          {
+            "type": "ast_uses_fstring",
+            "label": "Использована f-строка"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Серебро: 18.0",
+            "label": "Выведено Серебро: 18.0"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест: 8 × 2.5 = 20.0",
+            "inputs": [
+              "8",
+              "2.5"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Серебро: 20.0"
+              }
+            ]
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_input",
+          "count": 4,
+          "label": "Использовано 4 вызова input()"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "float",
+          "label": "Использовано преобразование float()"
+        },
+        {
+          "type": "ast_uses_type_conversion",
+          "func": "int",
+          "label": "Использовано преобразование int()"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использованы арифметические операции"
+        },
+        {
+          "type": "ast_uses_fstring",
+          "label": "Использована f-строка"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Товар: Зелье лечения | Итого: 45.0",
+          "label": "Тест 1: Товар: Зелье лечения | Итого: 45.0"
+        }
+      ],
+      "xp_reward": 100,
+      "grimoire_entry": {
+        "id": "workshop1_calc",
+        "title": "Мастерская I: Калькулятор лавки",
+        "summary": "Самостоятельная программа на чистом Python с вводом разных типов, вычислением по формуле и f-строкой.",
+        "example": "total = price * qty - discount\nprint(f\"Товар: {item} | Итого: {total}\")"
+      }
+    }
+  ]
+}

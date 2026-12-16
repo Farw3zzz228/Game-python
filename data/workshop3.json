@@ -1,0 +1,130 @@
+{
+  "id": "workshop3",
+  "is_workshop": true,
+  "title": "Мастерская III: Менеджер паролей",
+  "subtitle": "Проект вне сюжета: функции, словари, проверка надёжности",
+  "boss_name": "Автотесты Мастерской III",
+  "initial_world": {
+    "chapter_id": "workshop3",
+    "chapter_name": "Мастерская III: Менеджер паролей",
+    "workshop_mode": true,
+    "color_restored": true
+  },
+  "quests": [
+    {
+      "id": "ws3_q1",
+      "number": 1,
+      "title": "Проект: Менеджер и проверка паролей",
+      "stage_type": "Проект Мастерской",
+      "topic": "Чистый Python: def, return, dict, проверки строк",
+      "target_hint": "Чистый Python — 3 набора тестов",
+      "story": "Напиши мини-менеджер паролей! Создай функцию <code>def check_password(pwd):</code>, которая возвращает <code>\"НАДЁЖНЫЙ\"</code>, если длина пароля <code>>= 8</code> <b>И</b> в нём есть хотя бы одна цифра (<code>any(ch.isdigit() for ch in pwd)</code>), иначе <code>\"СЛАБЫЙ\"</code>.<br>Затем считай <code>service = input()</code> и <code>pwd = input()</code>, сохрани их в словарь <code>vault = {service: pwd}</code> и выведи <code>f\"{service}: {check_password(vault[service])}\"</code>!",
+      "goal": "Объяви <code>check_password(pwd)</code> с <code>return</code>, сохрани пару в словарь <code>vault</code> и выведи вердикт для разных сервисов и паролей.",
+      "lesson": {
+        "title": "Проверка строк в функции",
+        "text": "Метод <code>ch.isdigit()</code> проверяет, является ли символ цифрой. Выражение <code>any(ch.isdigit() for ch in pwd)</code> вернёт <code>True</code>, если в пароле есть хотя бы одна цифра!",
+        "example_caption": "Пример:",
+        "example_code": "def has_digit(s):\n    return any(c.isdigit() for c in s)"
+      },
+      "starter_code": "# Напиши функцию check_password(pwd) и сохрани пароль в словарь vault:\n",
+      "hints": [
+        "Идея: def check_password(pwd): if len(pwd) >= 8 and any(c.isdigit() for c in pwd): return 'НАДЁЖНЫЙ' else: return 'СЛАБЫЙ'.",
+        "Конструкция: vault = {service: pwd}; print(f\"{service}: {check_password(vault[service])}\")",
+        "Скелет:\ndef check_password(pwd):\n    if len(pwd) >= 8 and any(c.isdigit() for c in pwd):\n        return \"НАДЁЖНЫЙ\"\n    return \"СЛАБЫЙ\"\nservice = input()\npwd = input()\nvault = {service: pwd}\nprint(f\"{service}: {check_password(vault[service])}\")"
+      ],
+      "solution_code": "def check_password(pwd):\n    if len(pwd) >= 8 and any(c.isdigit() for c in pwd):\n        return \"НАДЁЖНЫЙ\"\n    return \"СЛАБЫЙ\"\nservice = input()\npwd = input()\nvault = {service: pwd}\nprint(f\"{service}: {check_password(vault[service])}\")",
+      "solution_explanation": "Функция проверяет длину >= 8 и наличие цифр, а словарь хранит пароль по имени сервиса.",
+      "checks": [
+        {
+          "type": "ast_requires_def",
+          "label": "Объявлена функция def"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Использован return"
+        },
+        {
+          "type": "ast_requires_dict",
+          "label": "Использован словарь"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Почта: НАДЁЖНЫЙ"
+          ],
+          "label": "Тест 1: Eldoria2026 -> НАДЁЖНЫЙ"
+        }
+      ],
+      "xp_reward": 130,
+      "grimoire_entry": {
+        "id": "workshop3_pwd",
+        "title": "Мастерская III: Менеджер паролей",
+        "summary": "Проверка длины и цифр в пароле через функцию и словарь.",
+        "example": "len(pwd) >= 8 and any(c.isdigit() for c in pwd)"
+      },
+      "practice_variant": {
+        "story": "Закрепи проверку пароля!",
+        "goal": "Считай <code>p = input()</code>. Выведи <code>OK</code>, если <code>len(p) >= 6</code>, иначе <code>SHORT</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "SHORT"
+            ],
+            "label": "Короткий пароль"
+          }
+        ],
+        "inputs": [
+          "abc"
+        ]
+      },
+      "inputs": [
+        "Почта",
+        "Eldoria2026"
+      ],
+      "input_prompts": [
+        "Сервис",
+        "Пароль"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест 2: короткий пароль 'cat1' -> СЛАБЫЙ",
+          "inputs": [
+            "Форум",
+            "cat1"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Форум: СЛАБЫЙ"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Тест 3: длинный без цифр 'abcdefghij' -> СЛАБЫЙ",
+          "inputs": [
+            "Банк",
+            "abcdefghij"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Банк: СЛАБЫЙ"
+              ]
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Мастерская Элдории",
+          "text": "Мастерская III открыта! Собери анализатор и хранилище паролей на чистом Python."
+        }
+      ]
+    }
+  ]
+}

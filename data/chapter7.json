@@ -1,0 +1,1485 @@
+{
+  "id": 7,
+  "title": "Глава 7: Библиотека",
+  "subtitle": "списки, кортежи, множества, срезы, строки",
+  "boss_name": "Мимик-архивариус",
+  "initial_world": {
+    "chapter_id": 7,
+    "chapter_name": "Глава 7: Библиотека",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          20,
+          20,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          19,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 20,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_6",
+          "name": "Осколок (VI)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_lib_1",
+        "name": "Дверь Читального Зала",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_lib_2",
+        "name": "Зал Запретных Свитков",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "cipher_scroll",
+        "name": "Шифровой Свиток",
+        "icon": "scroll",
+        "x": 13,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_7",
+        "name": "Осколок Гримуара (VII)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "paper_golem",
+        "name": "Свитковый Дух",
+        "type": "ghost",
+        "x": 15,
+        "y": 7,
+        "hp": 40,
+        "max_hp": 40,
+        "damage": 5,
+        "shielded": false,
+        "immune_to_steel": true,
+        "weakness": "fire",
+        "is_boss": false
+      },
+      {
+        "id": "mimic_archivist",
+        "name": "Мимик-архивариус",
+        "type": "mimic",
+        "x": 24,
+        "y": 7,
+        "hp": 80,
+        "max_hp": 80,
+        "damage": 7,
+        "shielded": true,
+        "unshield_phrases": [
+          "ИСТИНА",
+          "3"
+        ],
+        "unshield_message": "Мимик-архивариус вскрикивает — фальшивые книги рассыпаются, открывая его сердце!",
+        "drops_item_id": "grimoire_shard_7",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch7_q1",
+      "number": 1,
+      "title": "Сумка рыцаря (списки)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Списки (list), append и индексация",
+      "target_hint": "Собери список снаряжения",
+      "story": "Архивариус <b>Мира</b> встречает тебя среди стеллажей: «Чтобы хранить сразу много предметов, в Python используют <b>списки</b> <code>[...]</code>! Создай список <code>bag = [\"меч\", \"щит\"]</code>, добавь в конец <code>\"факел\"</code> через <code>.append()</code> и выведи первый и последний элементы!»",
+      "goal": "Создай <code>bag = [\"меч\", \"щит\"]</code>, добавь <code>bag.append(\"факел\")</code> и выведи <code>bag[0]</code>, <code>bag[-1]</code> и <code>len(bag)</code>.",
+      "lesson": {
+        "title": "Списки (list)",
+        "text": "Список задаётся в квадратных скобках: <code>items = [\"а\", \"б\"]</code>. Нумерация начинается с <code>0</code>, индекс <code>-1</code> берёт последний элемент, <code>.append(x)</code> добавляет элемент в конец, а <code>len(items)</code> возвращает длину.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "runes = [\"огонь\", \"вода\"]\nrunes.append(\"свет\")\nprint(runes[0], runes[-1], len(runes))"
+      },
+      "starter_code": "# Создай список bag, добавь 'факел' и выведи первый, последний и длину:\n",
+      "hints": [
+        "Идея: bag = ['меч', 'щит'], bag.append('факел'), print(bag[0], bag[-1], len(bag)).",
+        "Конструкция: bag[0] — первый, bag[-1] — последний, len(bag) — длина (3).",
+        "Скелет:\nbag = [\"меч\", \"щит\"]\nbag.append(\"___\")\nprint(bag[0], bag[-1], len(bag))"
+      ],
+      "solution_code": "bag = [\"меч\", \"щит\"]\nbag.append(\"факел\")\nprint(bag[0], bag[-1], len(bag))",
+      "solution_explanation": "После append('факел') список состоит из 3 элементов: первый — 'меч', последний — 'факел'.",
+      "checks": [
+        {
+          "type": "ast_requires_list",
+          "label": "Использован список list"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "меч факел 3",
+          "label": "Выведено: меч факел 3"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch7_list",
+        "title": "Списки (list) и append()",
+        "summary": "Упорядоченная изменяемая коллекция. Индексы с 0, -1 — последний.",
+        "example": "bag = [\"меч\", \"щит\"]\nbag.append(\"факел\")\nprint(bag[-1])"
+      },
+      "practice_variant": {
+        "story": "Закрепи списки!",
+        "goal": "Создай список <code>nums = [10, 20]</code>, добавь <code>30</code> через <code>append()</code> и выведи <code>sum(nums)</code> (<code>60</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_list",
+            "label": "Есть list"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "60",
+            "label": "Сумма 60"
+          }
+        ]
+      },
+      "cutscene": [
+        {
+          "speaker": "Архивариус Мира",
+          "text": "Добро пожаловать в Великую Библиотеку Элдории, Арден! Я научу тебя управлять целыми коллекциями данных: списками, кортежами, множествами и строками."
+        },
+        {
+          "speaker": "Архивариус Мира",
+          "text": "В дальнем зале притаился Мимик-архивариус, который подменил древние свитки. Одолеем его силой структур данных!"
+        }
+      ]
+    },
+    {
+      "id": "ch7_q2",
+      "number": 2,
+      "title": "Перебор рун в списке (for x in list)",
+      "stage_type": "Написать с нуля",
+      "topic": "Цикл for по элементам списка",
+      "target_hint": "Посчитай сумму сил рун",
+      "story": "В переменной <code>runes</code> лежит список чисел (сила каждой руны). Найди сумму только тех рун, чья сила <b>больше 5</b>, и выведи её!",
+      "goal": "Пройди по списку <code>runes</code> циклом <code>for r in runes:</code>. Если <code>r > 5</code>, прибавляй к <code>total</code>, затем выведи <code>total</code>.",
+      "lesson": {
+        "title": "Перебор списка циклом for",
+        "text": "В Python цикл <code>for item in my_list:</code> сам по очереди берёт каждый элемент списка без индексов!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "total = 0\nfor coin in coins:\n    if coin >= 10:\n        total += coin\nprint(total)"
+      },
+      "starter_code": "# Переменная runes уже дана (список чисел). Посчитай сумму элементов > 5:\n",
+      "hints": [
+        "Идея: total = 0, затем for r in runes: if r > 5: total += r, после цикла print(total).",
+        "Конструкция: for r in runes: if r > 5: total += r",
+        "Скелет:\ntotal = 0\nfor r in runes:\n    if r > 5:\n        total += r\nprint(___)"
+      ],
+      "solution_code": "total = 0\nfor r in runes:\n    if r > 5:\n        total += r\nprint(total)",
+      "solution_explanation": "Для [3, 8, 2, 10, 5, 7] подходят 8, 10 и 7 — их сумма 25.",
+      "checks": [
+        {
+          "type": "ast_requires_for",
+          "label": "Есть цикл for"
+        },
+        {
+          "type": "ast_requires_if",
+          "label": "Есть условие if"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "25",
+          "label": "Сумма равна 25"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch7_for_list",
+        "title": "Перебор списка: for x in list",
+        "summary": "Проходит напрямую по каждому элементу списка.",
+        "example": "for r in runes:\n    if r > 5:\n        total += r"
+      },
+      "practice_variant": {
+        "story": "Закрепи перебор списка!",
+        "goal": "В переменной <code>nums</code> дан список. Выведи, сколько в нём чётных чисел.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_for",
+            "label": "Есть for"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "3 чётных числа"
+          }
+        ],
+        "variables": {
+          "nums": [
+            1,
+            2,
+            4,
+            7,
+            8
+          ]
+        },
+        "hidden_tests": [
+          {
+            "label": "Тест [3, 5, 6]",
+            "variables": {
+              "nums": [
+                3,
+                5,
+                6
+              ]
+            },
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "1"
+              }
+            ]
+          }
+        ]
+      },
+      "variables": {
+        "runes": [
+          3,
+          8,
+          2,
+          10,
+          5,
+          7
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Скрытый список [1, 6, 9]",
+          "variables": {
+            "runes": [
+              1,
+              6,
+              9
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q3",
+      "number": 3,
+      "title": "Координаты портала (кортежи tuple)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Кортежи (tuple) и распаковка",
+      "target_hint": "Распакуй координаты",
+      "story": "Мира показывает кристалл координат: «Неизменяемые наборы данных хранят в <b>кортежах</b> <code>(...)</code>». В переменной <code>portal</code> задан кортеж <code>(12, 7)</code>. Распакуй его в переменные <code>px, py = portal</code> и создай кортеж <code>next_pos = (px + 1, py)</code>!",
+      "goal": "Распакуй <code>px, py = portal</code>, создай кортеж <code>next_pos = (px + 1, py)</code> и выведи <code>next_pos</code>.",
+      "lesson": {
+        "title": "Кортежи (tuple)",
+        "text": "Кортеж пишется в круглых скобках: <code>point = (5, 9)</code>. В отличие от списка, кортеж <b>нельзя изменить</b>, зато его удобно распаковывать: <code>x, y = point</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "size = (10, 20)\nw, h = size\nprint((w * 2, h))"
+      },
+      "starter_code": "# Распакуй кортеж portal в px, py и выведи новый кортеж (px + 1, py):\n",
+      "hints": [
+        "Идея: px, py = portal, затем next_pos = (px + 1, py) и print(next_pos).",
+        "Конструкция: px, py = portal\nnext_pos = (px + 1, py)",
+        "Скелет:\npx, py = portal\nnext_pos = (px + 1, ___)\nprint(next_pos)"
+      ],
+      "solution_code": "px, py = portal\nnext_pos = (px + 1, py)\nprint(next_pos)",
+      "solution_explanation": "Кортеж (12, 7) распаковался в px=12, py=7, а новый кортеж равен (13, 7).",
+      "checks": [
+        {
+          "type": "ast_requires_tuple",
+          "label": "Использован кортеж tuple"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "(13, 7)",
+          "label": "Выведен кортеж (13, 7)"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch7_tuple",
+        "title": "Кортежи (tuple) и распаковка",
+        "summary": "Неизменяемая последовательность в круглых скобках, удобная для пар координат.",
+        "example": "px, py = (12, 7)\nnext_pos = (px + 1, py)"
+      },
+      "practice_variant": {
+        "story": "Закрепи кортежи!",
+        "goal": "Дан кортеж <code>pair = (4, 9)</code>. Распакуй в <code>a, b</code> и выведи <code>(b, a)</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_tuple",
+            "label": "Есть tuple"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "(9, 4)",
+            "label": "Выведено (9, 4)"
+          }
+        ],
+        "variables": {
+          "pair": [
+            4,
+            9
+          ]
+        }
+      },
+      "variables": {
+        "portal": [
+          12,
+          7
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с (5, 3) -> (6, 3)",
+          "variables": {
+            "portal": [
+              5,
+              3
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "(6, 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q4",
+      "number": 4,
+      "title": "Уникальные печати (множества set)",
+      "stage_type": "Написать с нуля",
+      "topic": "Множества (set) и удаление дубликатов",
+      "target_hint": "Очисти дубликаты печатей",
+      "story": "В списке <code>seals</code> перемешаны повторяющиеся названия печатей. С помощью <code>set()</code> убери все дубликаты, посчитай число <b>уникальных</b> печатей и выведи его!",
+      "goal": "Преобразуй список <code>seals</code> в множество <code>unique = set(seals)</code> и выведи <code>len(unique)</code>.",
+      "lesson": {
+        "title": "Множества (set)",
+        "text": "Множество <code>set(...)</code> хранит только <b>уникальные</b> элементы (все дубликаты автоматически исчезают). Также в множестве мгновенно работает проверка <code>x in unique</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "tags = [\"a\", \"b\", \"a\", \"c\"]\nprint(len(set(tags)))  # 3"
+      },
+      "starter_code": "# Найди количество уникальных элементов в списке seals с помощью set():\n",
+      "hints": [
+        "Идея: оберни seals в set(seals) и передай в len().",
+        "Конструкция: unique = set(seals)\nprint(len(unique))",
+        "Скелет:\nunique = ___(seals)\nprint(len(unique))"
+      ],
+      "solution_code": "unique = set(seals)\nprint(len(unique))",
+      "solution_explanation": "Из 6 элементов списка seals уникальны только 3 ('огонь', 'свет', 'лёд').",
+      "checks": [
+        {
+          "type": "ast_requires_set",
+          "label": "Использовано множество set()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "3",
+          "label": "Найдено 3 уникальные печати"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch7_set",
+        "title": "Множества (set)",
+        "summary": "Хранят только уникальные элементы; идеально убирают дубликаты из списков.",
+        "example": "unique = set(seals)\nprint(len(unique))"
+      },
+      "practice_variant": {
+        "story": "Закрепи set!",
+        "goal": "Дан список <code>words = ['a', 'b', 'a', 'c', 'b', 'd']</code>. Выведи количество уникальных слов (<code>4</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_set",
+            "label": "Есть set"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "4",
+            "label": "4 уникальных"
+          }
+        ],
+        "variables": {
+          "words": [
+            "a",
+            "b",
+            "a",
+            "c",
+            "b",
+            "d"
+          ]
+        }
+      },
+      "variables": {
+        "seals": [
+          "огонь",
+          "свет",
+          "огонь",
+          "лёд",
+          "свет",
+          "огонь"
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест с 4 уникальными",
+          "variables": {
+            "seals": [
+              "a",
+              "b",
+              "c",
+              "d",
+              "a"
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q5",
+      "number": 5,
+      "title": "Срез тайного шифра (slicing)",
+      "stage_type": "Написать с нуля",
+      "topic": "Срезы строк и списков [a:b] и [::-1]",
+      "target_hint": "Дверь Читального Зала (9, 7)",
+      "story": "На двери Читального Зала вырезана перевёрнутая строка <code>secret</code> (из <code>input()</code>). Возьми её <b>перевёрнутый срез</b> <code>secret[::-1]</code> и выведи первые <b>4 символа</b> результата (<code>[:4]</code>) — дверь распахнётся!",
+      "goal": "Считай <code>secret = input()</code>. Переверни строку срезом <code>rev = secret[::-1]</code> и выведи <code>rev[:4]</code>.",
+      "lesson": {
+        "title": "Срезы [старт:стоп:шаг]",
+        "text": "Срез <code>s[a:b]</code> вырезает кусок от индекса <code>a</code> до <code>b-1</code>. Срез <code>s[:4]</code> берёт первые 4 элемента, а <code>s[::-1]</code> разворачивает строку или список задом наперёд!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "code = \"АНИТ\"\nprint(code[::-1])   # ТИНА\nprint(code[:2])     # АН"
+      },
+      "starter_code": "# Переверни secret срезом [::-1] и возьми первые 4 буквы [:4]:\n",
+      "hints": [
+        "Идея: сначала rev = secret[::-1], потом print(rev[:4]).",
+        "Конструкция: rev = secret[::-1]\nprint(rev[:4])",
+        "Скелет:\nsecret = input()\nrev = secret[___]\nprint(rev[:4])"
+      ],
+      "solution_code": "secret = input()\nrev = secret[::-1]\nprint(rev[:4])",
+      "solution_explanation": "Перевёрнутое 'АКСИРЕВС' -> 'СВЕРИСКА' -> первые 4 символа 'СВЕР', и Дверь Читального Зала открывается!",
+      "checks": [
+        {
+          "type": "ast_requires_slice",
+          "label": "Использован срез [...]"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "СВЕР",
+          "label": "Расшифровано: СВЕР"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch7_slice",
+        "title": "Срезы [a:b:step]",
+        "summary": "Вырезают часть строки или списка; [::-1] разворачивает последовательность.",
+        "example": "rev = text[::-1]\nhead = rev[:4]"
+      },
+      "practice_variant": {
+        "story": "Закрепи срезы!",
+        "goal": "Дана строка <code>s = input()</code>. Выведи её задом наперёд через <code>s[::-1]</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_slice",
+            "label": "Есть срез"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "КОД",
+            "label": "Выведено КОД"
+          }
+        ],
+        "inputs": [
+          "ДОК"
+        ]
+      },
+      "inputs": [
+        "АКСИРЕВС"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 'ЯИРОТСИ'",
+          "inputs": [
+            "ЯИРОТСИ"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "ИСТО"
+            }
+          ]
+        }
+      ],
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_lib_1",
+          "name": "Дверь Читального Зала"
+        }
+      ]
+    },
+    {
+      "id": "ch7_q6",
+      "number": 6,
+      "title": "Очистка пыльных свитков (методы строк)",
+      "stage_type": "Написать с нуля",
+      "topic": "strip(), upper(), replace()",
+      "target_hint": "Очисти текст свитка",
+      "story": "Древний текст из <code>input()</code> покрыт лишними пробелами по краям, написан вперемешку строчными буквами и содержит символ <code>_</code> вместо пробела. Очисти его методами строк!",
+      "goal": "Считай <code>raw = input()</code>. Убери пробелы по краям (<code>.strip()</code>), замени <code>\"_\"</code> на <code>\" \"</code> (<code>.replace(\"_\", \" \")</code>), переведи в верхний регистр (<code>.upper()</code>) и выведи.",
+      "lesson": {
+        "title": "Методы строк",
+        "text": "Строки в Python имеют мощные встроенные методы: <code>.strip()</code> убирает пробелы по краям, <code>.lower()</code> / <code>.upper()</code> меняют регистр, <code>.replace(old, new)</code> заменяет фрагмент. Их можно вызывать цепочкой!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "s = \"  привет_мир  \"\nprint(s.strip().replace(\"_\", \" \").upper())  # ПРИВЕТ МИР"
+      },
+      "starter_code": "# Очисти строку raw методами strip(), replace() и upper():\n",
+      "hints": [
+        "Идея: примени цепочку raw.strip().replace('_', ' ').upper().",
+        "Конструкция: clean = raw.strip().replace(\"_\", \" \").upper()",
+        "Скелет:\nraw = input()\nclean = raw.strip().replace(\"_\", \" \").___()\nprint(clean)"
+      ],
+      "solution_code": "raw = input()\nclean = raw.strip().replace(\"_\", \" \").upper()\nprint(clean)",
+      "solution_explanation": "Методы строк очистили пыльную строку в аккуратное 'КЛЮЧ ЗНАНИЙ'.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "КЛЮЧ ЗНАНИЙ"
+          ],
+          "label": "Выведено: КЛЮЧ ЗНАНИЙ"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch7_str_methods",
+        "title": "Методы строк (strip, upper, replace)",
+        "summary": "Позволяют чистить и преобразовывать текст цепочкой вызовов.",
+        "example": "s.strip().replace(\"_\", \" \").upper()"
+      },
+      "practice_variant": {
+        "story": "Закрепи методы строк!",
+        "goal": "Считай <code>s = input()</code>, убери пробелы по краям и переведи в нижний регистр (<code>.lower()</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "арден"
+            ],
+            "label": "Выведено арден"
+          }
+        ],
+        "inputs": [
+          "  АрДеН  "
+        ]
+      },
+      "inputs": [
+        "   ключ_знаний   "
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с '  свет_истины '",
+          "inputs": [
+            "  свет_истины "
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "СВЕТ ИСТИНЫ"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q7",
+      "number": 7,
+      "title": "Разбор фразы (split и join)",
+      "stage_type": "Написать с нуля",
+      "topic": "Методы split() и join()",
+      "target_hint": "Пересобери слова через дефис",
+      "story": "В <code>input()</code> приходит строка со словами через запятую (например, <code>\"меч,щит,руна\"</code>). Разбей её в список через <code>.split(\",\")</code> и склей обратно через <code>\" - \"</code> методом <code>\" - \".join(...)</code>!",
+      "goal": "Считай <code>line = input()</code>, сделай <code>parts = line.split(\",\")</code> и выведи <code>\" - \".join(parts)</code>.",
+      "lesson": {
+        "title": "Методы split() и join()",
+        "text": "• <code>строка.split(разделитель)</code> превращает строку в <b>список</b> слов.<br>• <code>разделитель.join(список)</code> склеивает список строк обратно в одну строку.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "words = \"а,б,в\".split(\",\")\nprint(\" | \".join(words))  # а | б | в"
+      },
+      "starter_code": "# Разбей line по запятой и склей через ' - ':\n",
+      "hints": [
+        "Идея: parts = line.split(','), затем print(' - '.join(parts)).",
+        "Конструкция: \" - \".join(line.split(\",\"))",
+        "Скелет:\nline = input()\nparts = line.split(\",\")\nprint(\" - \".___(parts))"
+      ],
+      "solution_code": "line = input()\nparts = line.split(\",\")\nprint(\" - \".join(parts))",
+      "solution_explanation": "split(',') разделил строку на список, а ' - '.join(...) красиво склеил его обратно.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "меч - щит - руна"
+          ],
+          "label": "Выведено: меч - щит - руна"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch7_split_join",
+        "title": "split() и join()",
+        "summary": "Преобразуют строку в список слов и обратно с нужным разделителем.",
+        "example": "\" - \".join(line.split(\",\"))"
+      },
+      "practice_variant": {
+        "story": "Закрепи split()!",
+        "goal": "Считай строку слов через пробел <code>line = input()</code> и выведи количество слов (<code>len(line.split())</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "3 слова"
+          }
+        ],
+        "inputs": [
+          "код и клинок"
+        ]
+      },
+      "inputs": [
+        "меч,щит,руна"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест 'огонь,вода'",
+          "inputs": [
+            "огонь,вода"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "огонь - вода"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q8",
+      "number": 8,
+      "title": "Опечатка в индексе (IndexError)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка IndexError и границ списка",
+      "target_hint": "Почини обращение к последнему элементу",
+      "story": "Ученик Миры пытался вывести последний том в списке <code>books</code> через <code>books[len(books)]</code> и получил <code>IndexError</code>!",
+      "goal": "Исправь индекс на <code>-1</code> (или <code>len(books) - 1</code>), чтобы программа вывела последний элемент списка <code>books</code>.",
+      "lesson": {
+        "title": "Почему возникает IndexError",
+        "text": "Если в списке 3 элемента, их индексы — <code>0, 1, 2</code>. Индекса <code>3</code> не существует! Последний элемент всегда имеет индекс <code>-1</code> или <code>len(lst) - 1</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "arr = [\"А\", \"Б\", \"В\"]\nprint(arr[-1])  # В (а arr[3] даст IndexError!)"
+      },
+      "starter_code": "# Исправь ошибку IndexError:\nprint(books[len(books)])\n",
+      "hints": [
+        "Идея: замени len(books) на -1 или len(books) - 1.",
+        "Конструкция: print(books[-1])",
+        "Скелет: print(books[___])"
+      ],
+      "solution_code": "print(books[-1])",
+      "solution_explanation": "Индекс -1 безопасно берёт последний элемент любого непустого списка.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Том 3"
+          ],
+          "label": "Выведен последний элемент: Том 3"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch7_indexerror",
+        "title": "Индекс -1 и IndexError",
+        "summary": "Последний индекс списка всегда на 1 меньше его длины (или просто -1).",
+        "example": "print(books[-1])"
+      },
+      "practice_variant": {
+        "story": "Почини второй индекс!",
+        "goal": "Исправь код, чтобы вывести последний элемент списка <code>items</code>.",
+        "starter_code": "print(items[len(items)])",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "рубин"
+            ],
+            "label": "Выведено рубин"
+          }
+        ],
+        "variables": {
+          "items": [
+            "янтарь",
+            "рубин"
+          ]
+        }
+      },
+      "variables": {
+        "books": [
+          "Том 1",
+          "Том 2",
+          "Том 3"
+        ]
+      },
+      "hidden_tests": [
+        {
+          "label": "Тест со списком из 2 книг",
+          "variables": {
+            "books": [
+              "А",
+              "Б"
+            ]
+          },
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Б"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch7_q9",
+      "number": 9,
+      "title": "Свитковый Дух и Шифровой Свиток",
+      "stage_type": "Применить в бою",
+      "topic": "Поиск по списку + бой с призраком",
+      "target_hint": "Свиток (13, 7) и Дух (15, 7)",
+      "story": "В Читальном Зале в <b>(13, 7)</b> лежит <b>Шифровой Свиток</b>, а за ним в <b>(15, 7)</b> кружит <b>Свитковый Дух</b> (40 HP, неуязвим к стали, слабость — <code>\"fire\"</code>)! Пройди через открытую дверь, забери свиток, выведи из списка <code>spells</code> заклинание под индексом <code>1</code> (<code>\"fire\"</code>) и сожги духа двумя кастами!",
+      "goal": "1) Пройди из <code>(3, 7)</code> в <code>(13, 7)</code> (<code>hero.move_right(10)</code>) и забери свиток <code>hero.take()</code>.<br>2) Возьми заклинание <code>spell = spells[1]</code>, напечатай его и пока <code>enemy.hp > 0: hero.cast(spell)</code>.",
+      "lesson": {
+        "title": "Списки + бой",
+        "text": "Заклинание можно достать прямо из списка <code>spells</code> и передать переменной в <code>hero.cast(spell)</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "s = spells[0]\nwhile enemy.hp > 0:\n    hero.cast(s)"
+      },
+      "starter_code": "# Арден в (3, 7), Свиток в (13, 7), Свитковый Дух в (15, 7), список spells уже задан:\n",
+      "hints": [
+        "Идея: move_right(10), hero.take(), spell = spells[1], print(spell), while enemy.hp > 0: hero.cast(spell).",
+        "Конструкция: spell = spells[1] -> hero.cast(spell)",
+        "Скелет:\nhero.move_right(10)\nhero.take()\nspell = spells[___]\nprint(spell)\nwhile enemy.hp > 0:\n    hero.cast(spell)"
+      ],
+      "solution_code": "hero.move_right(10)\nhero.take()\nspell = spells[1]\nprint(spell)\nwhile enemy.hp > 0:\n    hero.cast(spell)",
+      "solution_explanation": "Арден забрал Шифровой Свиток, достал 'fire' из списка spells и сжёг Свиткового Духа, открыв Зал Запретных Свитков!",
+      "checks": [
+        {
+          "type": "hero_has_item",
+          "item_id": "cipher_scroll",
+          "label": "Подобран Шифровой Свиток"
+        },
+        {
+          "type": "cast_used",
+          "spell": "fire",
+          "label": "Применено заклинание fire из списка"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "paper_golem",
+          "label": "Свитковый Дух повержен"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch7_spell_list",
+        "title": "Выбор заклинаний из списка",
+        "summary": "Элементы списка можно передавать напрямую в методы героя.",
+        "example": "spell = spells[1]\nhero.cast(spell)"
+      },
+      "practice_variant": {
+        "story": "Закрепи работу со списком!",
+        "goal": "Из списка <code>spells = ['ice', 'light', 'fire']</code> выведи последний элемент в верхнем регистре (<code>FIRE</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "FIRE"
+            ],
+            "label": "Выведено FIRE"
+          }
+        ],
+        "variables": {
+          "spells": [
+            "ice",
+            "light",
+            "fire"
+          ]
+        }
+      },
+      "variables": {
+        "spells": [
+          "light",
+          "fire",
+          "silver"
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_lib_2",
+          "name": "Зал Запретных Свитков"
+        }
+      ]
+    },
+    {
+      "id": "ch7_q10",
+      "number": 10,
+      "title": "БОСС: Мимик-архивариус",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 7 (списки, set, срезы, методы строк)",
+      "target_hint": "Мимик-архивариус (24, 7)",
+      "story": "В Зале Запретных Свитков в <b>(24, 7)</b> прячется <b>Мимик-архивариус</b> (80 HP, щит Иллюзий)! Чтобы развеять его щит:<br>1) Переверни и очисти строку <code>code_word</code>: <code>code_word.strip()[::-1].upper()</code> -> <code>ИСТИНА</code>.<br>2) Посчитай число уникальных рун в списке <code>pages</code> через <code>len(set(pages))</code> -> <code>3</code>.<br>3) Выведи оба результата, подойди к Мимику, победи циклом <code>while enemy.hp > 0:</code> и забери <b>Осколок Гримуара (VII)</b>!",
+      "goal": "1) Расшифруй <code>word = code_word.strip()[::-1].upper()</code> и <code>uniq = len(set(pages))</code>, выведи оба.<br>2) Подойди вплотную (<code>while hero.can_move(\"right\"): hero.move_right(1)</code>).<br>3) Победи босса (<code>while enemy.hp > 0: hero.attack()</code>), шагни на <code>(24, 7)</code> и возьми Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 7",
+        "text": "Методы строк + срез <code>[::-1]</code> + множество <code>set()</code> мгновенно разоблачают подделки Мимика!",
+        "example_caption": "Напоминание:",
+        "example_code": "word = code_word.strip()[::-1].upper()\nuniq = len(set(pages))\nprint(word, uniq)"
+      },
+      "starter_code": "# Разоблачи Мимика (срезы + методы строк + set), подойди и сокруши его:\n",
+      "hints": [
+        "Идея: word = code_word.strip()[::-1].upper(), uniq = len(set(pages)), print(word, uniq), затем while can_move('right'), while enemy.hp > 0: attack(), move_right(1), take().",
+        "Конструкция: code_word.strip()[::-1].upper() и len(set(pages))",
+        "Скелет:\nword = code_word.strip()[::-1].upper()\nuniq = len(set(pages))\nprint(word, uniq)\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "word = code_word.strip()[::-1].upper()\nuniq = len(set(pages))\nprint(word, uniq)\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nwhile enemy.hp > 0:\n    hero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Строка '  анитси ' превратилась в 'ИСТИНА', set(pages) нашёл 3 уникальных тома, щит Мимика пал, а Библиотека ожила!",
+      "checks": [
+        {
+          "type": "ast_requires_slice",
+          "label": "Использован срез"
+        },
+        {
+          "type": "ast_requires_set",
+          "label": "Использовано множество set()"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "ИСТИНА",
+          "label": "Расшифровано ИСТИНА"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "3",
+          "label": "Найдено 3 уникальные страницы"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "mimic_archivist",
+          "label": "Мимик-архивариус повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_7",
+          "label": "Получен Осколок Гримуара (VII)"
+        }
+      ],
+      "xp_reward": 190,
+      "grimoire_entry": {
+        "id": "chapter7_mastery",
+        "title": "Осколок VII: Хранитель Коллекций",
+        "summary": "Освоены списки, кортежи, множества, срезы и методы строк.",
+        "example": "word = text.strip()[::-1].upper()\nuniq = len(set(pages))"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 7!",
+        "goal": "Даны <code>s = '  док  '</code> и <code>arr = [1, 2, 1, 3]</code>. Выведи перевёрнутую очищенную <code>s</code> в верхнем регистре (<code>КОД</code>) и число уникальных в <code>arr</code> (<code>3</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_slice",
+            "label": "Есть срез"
+          },
+          {
+            "type": "ast_requires_set",
+            "label": "Есть set"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "КОД",
+            "label": "КОД"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "3"
+          }
+        ],
+        "variables": {
+          "s": "  док  ",
+          "arr": [
+            1,
+            2,
+            1,
+            3
+          ]
+        }
+      },
+      "variables": {
+        "code_word": "  анитси  ",
+        "pages": [
+          "том1",
+          "том2",
+          "том1",
+          "том3",
+          "том2"
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Мимик-архивариус",
+          "text": "Хи-хи! Попробуй найди настоящую книгу среди моих копий!"
+        },
+        {
+          "speaker": "Мира",
+          "text": "Примени срезы, методы строк и множество set(), чтобы разрушить иллюзию Мимика!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Мира",
+          "text": "Библиотека спасена, а Седьмой Осколок твой! Впереди — шумный Торговый Город и словари (dict)!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

@@ -1,0 +1,1283 @@
+{
+  "id": 12,
+  "title": "Глава 12: Цитадель",
+  "subtitle": "классы, объекты, наследование, финал",
+  "boss_name": "Безмолвный Король Орвен",
+  "initial_world": {
+    "chapter_id": 12,
+    "chapter_name": "Глава 12: Цитадель",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          4,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          4,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          4,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          14,
+          6,
+          14,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          4,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          29,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ],
+        [
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30,
+          30
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": []
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 30,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Клинок Изначального Слова",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_11",
+          "name": "Осколки (I–XI)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_cit_1",
+        "name": "Врата Памяти",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_cit_2",
+        "name": "Тронный Зал Орвена",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "orven_chronicle",
+        "name": "Свиток Орвена",
+        "icon": "scroll",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_12",
+        "name": "Великий Гримуар (собран!)",
+        "icon": "shard",
+        "x": 23,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      }
+    ],
+    "enemies": [
+      {
+        "id": "void_knight",
+        "name": "Рыцарь Пустоты",
+        "type": "guard",
+        "x": 16,
+        "y": 7,
+        "hp": 90,
+        "max_hp": 90,
+        "damage": 7,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "silent_king",
+        "name": "Безмолвный Король Орвен",
+        "type": "king",
+        "x": 24,
+        "y": 7,
+        "hp": 999,
+        "max_hp": 999,
+        "damage": 0,
+        "shielded": true,
+        "unshield_phrases": [
+          "ЗАКЛИНАНИЕ ИСПРАВЛЕНО",
+          "Элара"
+        ],
+        "unshield_message": "Бесконечный цикл Орвена остановлен! Безмолвие рассеивается над всей Элдорией!",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch12_q1",
+      "number": 1,
+      "title": "Чертёж рыцаря (class и __init__)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Классы, объекты и конструктор __init__",
+      "target_hint": "Создай класс Knight",
+      "story": "В Цитадели нужно собрать собственную армию объектов! Создай класс <code>Knight</code> с конструктором <code>def __init__(self, name, hp):</code>, сохраняющим <code>self.name</code> и <code>self.hp</code>. Создай объект <code>k = Knight(\"Арден\", 100)</code> и выведи <code>f\"{k.name}: {k.hp}\"</code>!",
+      "goal": "Объяви <code>class Knight:</code> с <code>__init__(self, name, hp)</code>, создай экземпляр <code>Knight(\"Арден\", 100)</code> и выведи <code>Арден: 100</code>.",
+      "lesson": {
+        "title": "Классы и объекты (ООП)",
+        "text": "<b>Класс</b> (<code>class</code>) — это чертёж, а <b>объект</b> — конкретный экземпляр по этому чертежу. Метод <code>__init__(self, ...)</code> запускается при создании объекта и задаёт его поля через <code>self.поле</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Shield:\n    def __init__(self, title, defense):\n        self.title = title\n        self.defense = defense\ns = Shield(\"Эгида\", 20)\nprint(s.title, s.defense)"
+      },
+      "starter_code": "# Создай класс Knight с __init__(self, name, hp) и выведи k.name и k.hp:\n",
+      "hints": [
+        "Идея: class Knight: -> def __init__(self, name, hp): -> self.name = name; self.hp = hp.",
+        "Конструкция: k = Knight(\"Арден\", 100)\nprint(f\"{k.name}: {k.hp}\")",
+        "Скелет:\nclass Knight:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\nk = Knight(\"Арден\", 100)\nprint(f\"{k.name}: {k.hp}\")"
+      ],
+      "solution_code": "class Knight:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\nk = Knight(\"Арден\", 100)\nprint(f\"{k.name}: {k.hp}\")",
+      "solution_explanation": "Класс Knight создал объект рыцаря с полями name и hp!",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Объявлен класс class"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Арден: 100"
+          ],
+          "label": "Выведено: Арден: 100"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch12_class",
+        "title": "Классы и __init__",
+        "summary": "Класс описывает чертёж объектов; __init__(self, ...) задаёт начальные поля.",
+        "example": "class Knight:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp"
+      },
+      "practice_variant": {
+        "story": "Закрепи классы!",
+        "goal": "Создай <code>class Potion:</code> с полями <code>name</code> и <code>heal</code>, создай <code>Potion('Роса', 40)</code> и выведи <code>40</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "40"
+            ],
+            "label": "40"
+          }
+        ]
+      },
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Последняя глава — Цитадель Безмолвного Короля. Орвен заперся в Тронном зале со своим бесконечным заклинанием."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Чтобы спасти наставника и всю Элдорию, освой классы, объекты и наследование — вершину основ Python!"
+        }
+      ]
+    },
+    {
+      "id": "ch12_q2",
+      "number": 2,
+      "title": "Методы объекта",
+      "stage_type": "Написать с нуля",
+      "topic": "Методы класса (self)",
+      "target_hint": "Добавь метод take_damage()",
+      "story": "Добавь в класс <code>Warrior</code> метод <code>def take_damage(self, dmg):</code>, который уменьшает <code>self.hp</code> на <code>dmg</code> (но не ниже <code>0</code>: <code>self.hp = max(0, self.hp - dmg)</code>).",
+      "goal": "Объяви <code>class Warrior:</code> с <code>__init__(self, hp)</code> и <code>take_damage(self, dmg)</code>. Создай <code>w = Warrior(50)</code>, нанеси урон <code>20</code> и выведи <code>w.hp</code> (<code>30</code>).",
+      "lesson": {
+        "title": "Методы класса",
+        "text": "Функция внутри класса называется <b>методом</b>. Её первый параметр всегда <code>self</code> — ссылка на сам объект, через которую метод читает и меняет его поля.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Counter:\n    def __init__(self):\n        self.val = 0\n    def inc(self):\n        self.val += 1"
+      },
+      "starter_code": "# Создай класс Warrior с методом take_damage(self, dmg):\n",
+      "hints": [
+        "Идея: def take_damage(self, dmg): self.hp = max(0, self.hp - dmg).",
+        "Конструкция: w = Warrior(50); w.take_damage(20); print(w.hp)",
+        "Скелет:\nclass Warrior:\n    def __init__(self, hp):\n        self.hp = hp\n    def take_damage(self, dmg):\n        self.hp = max(0, self.hp - dmg)\nw = Warrior(50)\nw.take_damage(20)\nprint(w.hp)"
+      ],
+      "solution_code": "class Warrior:\n    def __init__(self, hp):\n        self.hp = hp\n    def take_damage(self, dmg):\n        self.hp = max(0, self.hp - dmg)\nw = Warrior(50)\nw.take_damage(20)\nprint(w.hp)",
+      "solution_explanation": "Метод take_damage изменил состояние объекта w, оставив 30 HP.",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Есть class"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "30"
+          ],
+          "label": "Осталось 30 HP"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch12_methods",
+        "title": "Методы класса",
+        "summary": "Методы определяют поведение объекта и меняют его состояние через self.",
+        "example": "def take_damage(self, dmg):\n    self.hp = max(0, self.hp - dmg)"
+      },
+      "practice_variant": {
+        "story": "Закрепи методы!",
+        "goal": "Создай <code>class Hero:</code> с <code>hp</code> и методом <code>heal(self, x)</code>. Из <code>hp=40</code> вылечи <code>25</code> и выведи <code>65</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "65"
+            ],
+            "label": "65"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q3",
+      "number": 3,
+      "title": "Метод __str__ (красивый вывод)",
+      "stage_type": "Написать с нуля",
+      "topic": "Магический метод __str__",
+      "target_hint": "Оформи карточку бойца",
+      "story": "Добавь в класс <code>Hero</code> магический метод <code>def __str__(self):</code>, который возвращает <code>f\"Рыцарь {self.name} (HP {self.hp})\"</code> — тогда <code>print(h)</code> красиво напечатает объект!",
+      "goal": "Объяви <code>class Hero:</code> с <code>__init__</code> и <code>__str__</code>, создай <code>Hero(\"Арден\", 100)</code> и выведи его через <code>print(h)</code>.",
+      "lesson": {
+        "title": "Метод __str__(self)",
+        "text": "Когда объект передают в <code>print(obj)</code>, Python автоматически вызывает его метод <code>__str__(self)</code> и печатает возвращённую строку!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Item:\n    def __init__(self, name):\n        self.name = name\n    def __str__(self):\n        return f\"Предмет: {self.name}\""
+      },
+      "starter_code": "# Объяви класс Hero с __init__ и __str__:\n",
+      "hints": [
+        "Идея: def __str__(self): return f'Рыцарь {self.name} (HP {self.hp})'.",
+        "Конструкция: print(Hero('Арден', 100))",
+        "Скелет:\nclass Hero:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\n    def __str__(self):\n        return f\"Рыцарь {self.name} (HP {self.hp})\"\nprint(Hero(\"Арден\", 100))"
+      ],
+      "solution_code": "class Hero:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\n    def __str__(self):\n        return f\"Рыцарь {self.name} (HP {self.hp})\"\nprint(Hero(\"Арден\", 100))",
+      "solution_explanation": "print() автоматически вызвал __str__ и вывел 'Рыцарь Арден (HP 100)'.",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Есть class"
+        },
+        {
+          "type": "ast_requires_return",
+          "label": "Есть return в __str__"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Рыцарь Арден (HP 100)"
+          ],
+          "label": "Красивый вывод объекта"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch12_str",
+        "title": "Магический метод __str__",
+        "summary": "Задаёт строковое представление объекта для print() и f-строк.",
+        "example": "def __str__(self):\n    return f\"Рыцарь {self.name}\""
+      },
+      "practice_variant": {
+        "story": "Закрепи __str__!",
+        "goal": "Создай <code>class Rune(name)</code> с <code>__str__</code>, возвращающим <code>f\"[{self.name}]\"</code>, и выведи <code>Rune('Свет')</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "[Свет]"
+            ],
+            "label": "[Свет]"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q4",
+      "number": 4,
+      "title": "Наследование (class Paladin(Unit))",
+      "stage_type": "Повторить по образцу",
+      "topic": "Наследование классов и super()",
+      "target_hint": "Врата Памяти (9, 7)",
+      "story": "Создай базовый класс <code>Unit(name, hp)</code> и дочерний класс <code>Paladin(Unit)</code>, который наследует <code>Unit</code>, вызывает <code>super().__init__(name, hp)</code> и добавляет метод <code>cast_light(self)</code>, возвращающий <code>f\"{self.name}: Свет!\"</code> — Врата Памяти откроются!",
+      "goal": "Объяви <code>Unit</code> и наследника <code>class Paladin(Unit):</code>, создай <code>p = Paladin(\"Арден\", 120)</code> и выведи <code>p.cast_light()</code> и <code>p.hp</code>.",
+      "lesson": {
+        "title": "Наследование и super()",
+        "text": "Класс-наследник <code>class Paladin(Unit):</code> получает все поля и методы родителя <code>Unit</code> и может добавлять свои! Вызов <code>super().__init__(...)</code> запускает конструктор родителя.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Mage(Unit):\n    def __init__(self, name, hp, mana):\n        super().__init__(name, hp)\n        self.mana = mana"
+      },
+      "starter_code": "# Создай Unit и наследника Paladin(Unit):\n",
+      "hints": [
+        "Идея: class Paladin(Unit): с super().__init__(name, hp) и методом cast_light(self).",
+        "Конструкция: print(p.cast_light(), p.hp)",
+        "Скелет:\nclass Unit:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\nclass Paladin(Unit):\n    def __init__(self, name, hp):\n        super().__init__(name, hp)\n    def cast_light(self):\n        return f\"{self.name}: Свет!\"\np = Paladin(\"Арден\", 120)\nprint(p.cast_light(), p.hp)"
+      ],
+      "solution_code": "class Unit:\n    def __init__(self, name, hp):\n        self.name = name\n        self.hp = hp\nclass Paladin(Unit):\n    def __init__(self, name, hp):\n        super().__init__(name, hp)\n    def cast_light(self):\n        return f\"{self.name}: Свет!\"\np = Paladin(\"Арден\", 120)\nprint(p.cast_light(), p.hp)",
+      "solution_explanation": "Paladin унаследовал name и hp от Unit, добавил cast_light(), и Врата Памяти распахнулись!",
+      "checks": [
+        {
+          "type": "ast_requires_inheritance",
+          "label": "Использовано наследование классов"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Арден: Свет! 120",
+          "label": "Выведено: Арден: Свет! 120"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch12_inherit",
+        "title": "Наследование и super()",
+        "summary": "Позволяет создавать специализированные классы на основе базового.",
+        "example": "class Paladin(Unit):\n    def __init__(self, name, hp):\n        super().__init__(name, hp)"
+      },
+      "practice_variant": {
+        "story": "Закрепи наследование!",
+        "goal": "Создай <code>class Animal(name)</code> и <code>class Wolf(Animal)</code> с методом <code>roar(self)</code> -> <code>f'{self.name}!'</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_inheritance",
+            "label": "Есть наследование"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Фенрир!",
+            "label": "Фенрир!"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_cit_1",
+          "name": "Врата Памяти"
+        }
+      ]
+    },
+    {
+      "id": "ch12_q5",
+      "number": 5,
+      "title": "Полиморфизм — свой отряд",
+      "stage_type": "Написать с нуля",
+      "topic": "Переопределение методов в наследниках",
+      "target_hint": "Призови союзников разного класса",
+      "story": "Создай базовый класс <code>Ally</code> и двух наследников: <code>Knight(Ally)</code> (метод <code>act()</code> возвращает <code>\"Удар мечом\"</code>) и <code>Mage(Ally)</code> (метод <code>act()</code> возвращает <code>\"Вспышка света\"</code>). Сложи их в список <code>army = [Knight(), Mage()]</code> и в цикле <code>for unit in army: print(unit.act())</code>!",
+      "goal": "Реализуй полиморфный метод <code>act()</code> у <code>Knight</code> и <code>Mage</code> и вызови его в цикле по списку <code>army</code>.",
+      "lesson": {
+        "title": "Полиморфизм",
+        "text": "Разные классы-наследники могут по-своему реализовать метод с одним и тем же именем (<code>act()</code>). В цикле мы просто вызываем <code>unit.act()</code>, не проверяя тип через <code>if</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "for u in squad:\n    print(u.act())"
+      },
+      "starter_code": "# Создай Ally, Knight(Ally), Mage(Ally) и вызови act() в цикле:\n",
+      "hints": [
+        "Идея: у обоих наследников определи метод def act(self):, положи объекты в список army и обойди циклом for.",
+        "Конструкция: for u in army: print(u.act())",
+        "Скелет:\nclass Ally:\n    def act(self):\n        return \"...\"\nclass Knight(Ally):\n    def act(self):\n        return \"Удар мечом\"\nclass Mage(Ally):\n    def act(self):\n        return \"Вспышка света\"\narmy = [Knight(), Mage()]\nfor u in army:\n    print(u.act())"
+      ],
+      "solution_code": "class Ally:\n    def act(self):\n        return \"...\"\nclass Knight(Ally):\n    def act(self):\n        return \"Удар мечом\"\nclass Mage(Ally):\n    def act(self):\n        return \"Вспышка света\"\narmy = [Knight(), Mage()]\nfor u in army:\n    print(u.act())",
+      "solution_explanation": "Один цикл вызвал разные реализации act() у Knight и Mage!",
+      "checks": [
+        {
+          "type": "ast_requires_inheritance",
+          "label": "Использовано наследование"
+        },
+        {
+          "type": "ast_requires_for",
+          "label": "Есть цикл for"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Удар мечом",
+            "Вспышка света"
+          ],
+          "label": "Оба союзника действуют по-своему"
+        }
+      ],
+      "xp_reward": 65,
+      "grimoire_entry": {
+        "id": "ch12_poly",
+        "title": "Полиморфизм",
+        "summary": "Разные классы отвечают на один и тот же метод по-своему.",
+        "example": "for u in army:\n    print(u.act())"
+      },
+      "practice_variant": {
+        "story": "Закрепи полиморфизм!",
+        "goal": "Создай <code>class A:</code> и <code>class B(A):</code>, переопределив <code>say()</code> на <code>'Привет'</code>, и выведи <code>B().say()</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_inheritance",
+            "label": "Есть наследование"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Привет"
+            ],
+            "label": "Привет"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q6",
+      "number": 6,
+      "title": "Забытый self (отладка класса)",
+      "stage_type": "Исправить ошибку",
+      "topic": "Отладка методов класса (self)",
+      "target_hint": "Почини класс Tower",
+      "story": "В классе <code>Tower</code> потеряли параметр <code>self</code> в методе <code>power()</code> и забыли <code>self.</code> перед <code>level</code>!",
+      "goal": "Исправь класс <code>Tower</code> так, чтобы <code>Tower(4).power()</code> вернуло <code>40</code>.",
+      "lesson": {
+        "title": "Роль self в методах",
+        "text": "Каждый обычный метод класса обязан принимать <code>self</code> первым параметром и обращаться к полям объекта через <code>self.поле</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Box:\n    def __init__(self, w):\n        self.w = w\n    def double(self):\n        return self.w * 2"
+      },
+      "starter_code": "# Исправь ошибки с self в классе Tower:\nclass Tower:\n    def __init__(self, level):\n        self.level = level\n    def power():\n        return level * 10\nprint(Tower(4).power())\n",
+      "hints": [
+        "Идея: добавь self в def power(self): и напиши return self.level * 10.",
+        "Конструкция: def power(self): return self.level * 10",
+        "Скелет:\nclass Tower:\n    def __init__(self, level):\n        self.level = level\n    def power(self):\n        return self.level * 10\nprint(Tower(4).power())"
+      ],
+      "solution_code": "class Tower:\n    def __init__(self, level):\n        self.level = level\n    def power(self):\n        return self.level * 10\nprint(Tower(4).power())",
+      "solution_explanation": "Теперь power(self) корректно читает self.level и возвращает 40.",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Есть class"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "40"
+          ],
+          "label": "Выведено 40"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch12_self_fix",
+        "title": "Отладка self в классах",
+        "summary": "Методы класса принимают self первым параметром и используют self.атрибут.",
+        "example": "def power(self):\n    return self.level * 10"
+      },
+      "practice_variant": {
+        "story": "Почини второй класс!",
+        "goal": "Добавь <code>self</code> в <code>class Gem</code>, чтобы <code>Gem(7).val()</code> вернуло <code>7</code>.",
+        "starter_code": "class Gem:\n    def __init__(self, x):\n        self.x = x\n    def val():\n        return x\nprint(Gem(7).val())",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "7"
+            ],
+            "label": "7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q7",
+      "number": 7,
+      "title": "Сила собранного войска",
+      "stage_type": "Написать с нуля",
+      "topic": "Список объектов + подсчёт суммарной силы",
+      "target_hint": "Посчитай мощь отряда",
+      "story": "Создай класс <code>Soldier(name, power)</code> и список <code>army = [Soldier(\"Арден\", 30), Soldier(\"Бран\", 25), Soldier(\"Мира\", 20)]</code>. Посчитай суммарную силу всех бойцов через цикл по объектам и выведи <code>75</code>!",
+      "goal": "Создай <code>Soldier(name, power)</code>, собери список из 3 бойцов и выведи сумму их <code>s.power</code>.",
+      "lesson": {
+        "title": "Объекты в коллекциях",
+        "text": "Объекты можно хранить в списках и словарях, сортировать через <code>sorted(..., key=lambda s: s.power)</code> и обрабатывать в циклах.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "total = sum(s.power for s in army)\nprint(total)"
+      },
+      "starter_code": "# Создай класс Soldier(name, power), список из 3 бойцов и выведи сумму их сил:\n",
+      "hints": [
+        "Идея: class Soldier: (self.name, self.power), army = [...], total = sum(s.power for s in army).",
+        "Конструкция: total = 0; for s in army: total += s.power; print(total)",
+        "Скелет:\nclass Soldier:\n    def __init__(self, name, power):\n        self.name = name\n        self.power = power\narmy = [Soldier(\"Арден\", 30), Soldier(\"Бран\", 25), Soldier(\"Мира\", 20)]\nprint(sum(s.power for s in army))"
+      ],
+      "solution_code": "class Soldier:\n    def __init__(self, name, power):\n        self.name = name\n        self.power = power\narmy = [Soldier(\"Арден\", 30), Soldier(\"Бран\", 25), Soldier(\"Мира\", 20)]\nprint(sum(s.power for s in army))",
+      "solution_explanation": "Суммарная сила отряда (30 + 25 + 20) равна 75.",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Есть class"
+        },
+        {
+          "type": "ast_requires_list",
+          "label": "Есть список объектов"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "75"
+          ],
+          "label": "Суммарная сила: 75"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch12_army",
+        "title": "Коллекции объектов",
+        "summary": "Списки объектов позволяют управлять целыми армиями, инвентарями и системами.",
+        "example": "sum(s.power for s in army)"
+      },
+      "practice_variant": {
+        "story": "Закрепи список объектов!",
+        "goal": "Создай <code>class Coin(val)</code>, положи <code>[Coin(5), Coin(15)]</code> и выведи сумму (<code>20</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "20"
+            ],
+            "label": "20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q8",
+      "number": 8,
+      "title": "Загадка наследования",
+      "stage_type": "Предсказать вывод",
+      "topic": "Трассировка классов и наследования",
+      "target_hint": "Предскажи вывод ООП-кода",
+      "story": "Перед Тронным залом высечена головоломка:<pre class='riddle-code'>class Base:\n    def score(self):\n        return 10\nclass Boosted(Base):\n    def score(self):\n        return super().score() + 5\nprint(Boosted().score())</pre>Что напечатает программа?",
+      "goal": "Проследи вызов <code>super().score()</code> и выведи итоговое число через <code>print()</code>.",
+      "lesson": {
+        "title": "Вызов родительского метода через super()",
+        "text": "<code>super().score()</code> вызывает метод родителя <code>Base</code> (получает <code>10</code>), а затем прибавляет <code>5</code> -> <code>15</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# super().score() + 5 -> 15"
+      },
+      "starter_code": "# Выведи точное число:\n",
+      "hints": [
+        "Идея: Base.score() возвращает 10, Boosted прибавляет 5.",
+        "Конструкция: print(15)",
+        "Скелет: print(___)"
+      ],
+      "solution_code": "print(15)",
+      "solution_explanation": "super().score() возвращает 10, + 5 = 15.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "15"
+          ],
+          "label": "Точный ответ: 15"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch12_super_method",
+        "title": "super().метод()",
+        "summary": "Позволяет дополнять поведение метода родительского класса, не переписывая его с нуля.",
+        "example": "return super().score() + 5"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка: если <code>Base.score()</code> вернёт <code>20</code>, а наследник умножит <code>super().score() * 2</code>, что выведется?",
+        "goal": "Выведи результат.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "40"
+            ],
+            "label": "40"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12_q9",
+      "number": 9,
+      "title": "Свиток Орвена и Рыцарь Пустоты",
+      "stage_type": "Применить в бою",
+      "topic": "Класс + бой перед Тронным залом",
+      "target_hint": "Свиток (14, 7) и Рыцарь (16, 7)",
+      "story": "Перед Тронным залом в <b>(14, 7)</b> лежит <b>Свиток Орвена</b>, а в <b>(16, 7)</b> стоит <b>Рыцарь Пустоты</b> (90 HP)! Создай класс <code>BattlePlan</code> с методом <code>execute(self)</code>, который ведёт Ардена к Свитку, забирает его и побеждает Рыцаря Пустоты!",
+      "goal": "Объяви <code>class BattlePlan:</code> с методом <code>execute(self)</code> (11 шагов вправо, <code>hero.take()</code>, шаг вправо, <code>while enemy.hp > 0: hero.attack()</code>) и вызови <code>BattlePlan().execute()</code>!",
+      "lesson": {
+        "title": "Инкапсуляция логики в класс",
+        "text": "Когда боевая стратегия оформлена как класс, программа становится чистой и модульной. После победы откроется Тронный Зал Орвена!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "class Plan:\n    def execute(self):\n        hero.move_right(3)\nPlan().execute()"
+      },
+      "starter_code": "# Оформи боевой план в класс BattlePlan и открой Тронный Зал Орвена:\n",
+      "hints": [
+        "Идея: class BattlePlan: def execute(self): move_right(11), take(), move_right(1), while enemy.hp > 0: attack().",
+        "Конструкция: BattlePlan().execute()",
+        "Скелет:\nclass BattlePlan:\n    def execute(self):\n        hero.move_right(11)\n        hero.take()\n        hero.move_right(1)\n        while enemy.hp > 0:\n            hero.attack()\nBattlePlan().execute()"
+      ],
+      "solution_code": "class BattlePlan:\n    def execute(self):\n        hero.move_right(11)\n        hero.take()\n        hero.move_right(1)\n        while enemy.hp > 0:\n            hero.attack()\nBattlePlan().execute()",
+      "solution_explanation": "Свиток Орвена у нас, Рыцарь Пустоты повержен, и двери Тронного Зала распахнулись!",
+      "checks": [
+        {
+          "type": "ast_requires_class",
+          "label": "Использован класс BattlePlan"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "orven_chronicle",
+          "label": "Подобран Свиток Орвена"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "void_knight",
+          "label": "Рыцарь Пустоты повержен"
+        }
+      ],
+      "xp_reward": 70,
+      "grimoire_entry": {
+        "id": "ch12_plan_class",
+        "title": "Класс-контроллер",
+        "summary": "Упаковывает сложный сценарий действий в чистый объект.",
+        "example": "BattlePlan().execute()"
+      },
+      "practice_variant": {
+        "story": "Закрепи класс-сценарий!",
+        "goal": "Создай <code>class Greeter:</code> с методом <code>run(self)</code>, печатающим <code>Финал!</code>, и вызови <code>Greeter().run()</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_class",
+            "label": "Есть class"
+          },
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Финал!"
+            ],
+            "label": "Финал!"
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_cit_2",
+          "name": "Тронный Зал Орвена"
+        }
+      ]
+    },
+    {
+      "id": "ch12_q10",
+      "number": 10,
+      "title": "ФИНАЛ: Заклинание Безмолвного Короля Орвена",
+      "stage_type": "Битва с боссом",
+      "topic": "Финальный проект: классы, наследование, файлы, починка бесконечного цикла",
+      "target_hint": "Безмолвный Король Орвен (24, 7)",
+      "story": "В Тронном зале стоит <b>Орвен</b> — твой бывший наставник. <b>Его не нужно убивать!</b> Его заклинание <code>OrvenSpell</code> застряло в бесконечном цикле и стирает мир.<br>Исправь программу в редакторе:<br>1) Наследуй <code>FixedSpell(OrvenSpell)</code> и переопредели <code>restore(self)</code> так, чтобы в цикле <code>while</code> было <b>условие выхода</b> (<code>break</code>, когда <code>idx >= len(names)</code>), а не бесконечное стирание.<br>2) Прочитай стёртые имена из <code>erased_world.json</code> через <code>with open</code> и <code>json.load</code>.<br>3) Запиши восстановленные имена в <code>eldoria_restored.txt</code>, выведи каждое имя (включая <code>Элара</code>) и <code>ЗАКЛИНАНИЕ ИСПРАВЛЕНО</code>.<br>4) Подойди к Великому Гримуару в <code>(23, 7)</code> и возьми его командой <code>hero.take()</code>!",
+      "goal": "1) Почини бесконечный цикл в наследнике <code>FixedSpell(OrvenSpell)</code> с помощью условия выхода / <code>break</code>.<br>2) Прочитай <code>erased_world.json</code> и сохрани имена в <code>eldoria_restored.txt</code>.<br>3) Выведи имена (включая <code>Элара</code>) и <code>ЗАКЛИНАНИЕ ИСПРАВЛЕНО</code>.<br>4) Дойди до <code>(23, 7)</code> (<code>hero.move_right(8)</code>) и забери <b>Великий Гримуар</b> (<code>hero.take()</code>).",
+      "lesson": {
+        "title": "Финал «Код и Клинок»",
+        "text": "Ты прошёл путь от первого <code>print(\"Hello, world!\")</code> до объектно-ориентированной программы с файлами, JSON и отладкой. Пора спасти Элдорию и освободить Орвена!",
+        "example_caption": "Подсказка архитектуры:",
+        "example_code": "class FixedSpell(OrvenSpell):\n    def restore(self):\n        with open(\"erased_world.json\") as f:\n            names = json.load(f)\n        ...\n        print(\"ЗАКЛИНАНИЕ ИСПРАВЛЕНО\")"
+      },
+      "starter_code": "# СЛОМАННОЕ ЗАКЛИНАНИЕ ОРВЕНА (не запускай бесконечный цикл — переопредели в FixedSpell!):\nimport json\n\nclass OrvenSpell:\n    def restore(self):\n        # В оригинале здесь был бесконечный цикл while True без выхода!\n        pass\n\nclass FixedSpell(OrvenSpell):\n    def restore(self):\n        with open(\"erased_world.json\", \"r\") as f:\n            names = json.load(f)\n        idx = 0\n        with open(\"eldoria_restored.txt\", \"w\") as out:\n            while True:\n                if idx >= len(names):\n                    break\n                # Допиши запись в out, вывод имени и увеличение idx:\n                pass\n\n# Запусти FixedSpell().restore(), выведи \"ЗАКЛИНАНИЕ ИСПРАВЛЕНО\", подойди в (23, 7) и возьми Гримуар:\n",
+      "hints": [
+        "Идея: внутри while True допиши name = names[idx], out.write(name + '\\n'), print(name), idx += 1; затем вызови FixedSpell().restore(), print('ЗАКЛИНАНИЕ ИСПРАВЛЕНО'), hero.move_right(8) (или while can_move), hero.take().",
+        "Конструкция: while hero.can_move('right'): hero.move_right(1) приведёт Ардена ровно на клетку (23, 7) с Великим Гримуаром!",
+        "Скелет:\nimport json\nclass OrvenSpell:\n    def restore(self):\n        pass\nclass FixedSpell(OrvenSpell):\n    def restore(self):\n        with open(\"erased_world.json\", \"r\") as f:\n            names = json.load(f)\n        idx = 0\n        with open(\"eldoria_restored.txt\", \"w\") as out:\n            while True:\n                if idx >= len(names):\n                    break\n                name = names[idx]\n                out.write(name + \"\\n\")\n                print(name)\n                idx += 1\nFixedSpell().restore()\nprint(\"ЗАКЛИНАНИЕ ИСПРАВЛЕНО\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nhero.take()"
+      ],
+      "solution_code": "import json\nclass OrvenSpell:\n    def restore(self):\n        pass\nclass FixedSpell(OrvenSpell):\n    def restore(self):\n        with open(\"erased_world.json\", \"r\") as f:\n            names = json.load(f)\n        idx = 0\n        with open(\"eldoria_restored.txt\", \"w\") as out:\n            while True:\n                if idx >= len(names):\n                    break\n                name = names[idx]\n                out.write(name + \"\\n\")\n                print(name)\n                idx += 1\nFixedSpell().restore()\nprint(\"ЗАКЛИНАНИЕ ИСПРАВЛЕНО\")\nwhile hero.can_move(\"right\"):\n    hero.move_right(1)\nhero.take()",
+      "solution_explanation": "Бесконечный цикл Орвена исправлен, все стёртые имена (включая его дочь Элару) возвращены в мир, Безмолвие исчезло навсегда!",
+      "checks": [
+        {
+          "type": "ast_requires_inheritance",
+          "label": "Использовано наследование FixedSpell(OrvenSpell)"
+        },
+        {
+          "type": "ast_requires_import",
+          "module": "json",
+          "label": "Подключён json"
+        },
+        {
+          "type": "ast_requires_with",
+          "label": "Использован with open()"
+        },
+        {
+          "type": "ast_requires_break",
+          "label": "Добавлено условие выхода break"
+        },
+        {
+          "type": "file_contains",
+          "filename": "eldoria_restored.txt",
+          "value": "Элара",
+          "label": "Элара записана в eldoria_restored.txt"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Элара",
+          "label": "Имя Элара возвращено миру"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "ЗАКЛИНАНИЕ ИСПРАВЛЕНО",
+          "label": "Заклинание Орвена исправлено"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_12",
+          "label": "Собран Великий Гримуар!"
+        }
+      ],
+      "xp_reward": 300,
+      "grimoire_entry": {
+        "id": "chapter12_mastery",
+        "title": "Великий Гримуар Элдории",
+        "summary": "Все 12 глав покорены: от print() до ООП, файлов и исправления заклинания Орвена!",
+        "example": "FixedSpell().restore()\nprint(\"ЗАКЛИНАНИЕ ИСПРАВЛЕНО\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи финал!",
+        "goal": "Создай <code>class Base: pass</code> и <code>class Child(Base):</code> с методом <code>ok(self)</code> -> <code>'Элдория спасена!'</code> и выведи.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_inheritance",
+            "label": "Есть наследование"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Элдория спасена!",
+            "label": "Элдория спасена!"
+          }
+        ]
+      },
+      "virtual_files": {
+        "erased_world.json": "[\"Элара\", \"Бран\", \"Мира\", \"Орвен\", \"Арден\"]"
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Безмолвный Король Орвен",
+          "text": "Арден... мой ученик. Я лишь хотел вернуть Элару, но мой цикл while True поглотил всё королевство. Я не могу остановить его сам..."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Не поднимай меч на наставника! Унаследуй его заклинание, добавь условие выхода break и восстанови стёртые имена из erased_world.json!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Орвен",
+          "text": "Тишина отступила... Ты починил то, что я сломал. Элдория слышит голоса вновь!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Поздравляю, Арден! Ты прошёл все 12 глав «Кода и Клинка»! В меню открылись финальная Мастерская IV («Анализатор логов») и Эпилог по кибербезопасности!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

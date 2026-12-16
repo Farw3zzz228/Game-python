@@ -1,0 +1,13 @@
+Папка для бесплатных пиксель-арт наборов Kenney (лицензия CC0)
+================================================================
+
+Игра уже содержит собственный детальный процедурный 16×16 пиксель-арт
+(рыцарь Арден с анимациями, светлячок Искра, Немой Страж, факелы, вода, сундуки,
+врата, свитки, ключи, зелья), поэтому полностью работает «из коробки».
+
+Если вы хотите подключить оригинальные тайлы Kenney Tiny Dungeon / Tiny Town:
+1. Скачайте бесплатные наборы с https://kenney.nl/assets/tiny-dungeon
+   и https://kenney.nl/assets/tiny-town (лицензия CC0).
+2. Положите файлы в эту папку (`assets/kenney/`):
+   - `tiny_dungeon_tilemap.png` (из Kenney Tiny Dungeon -> Tilemap/tilemap_packed.png)
+   - `tiny_town_tilemap.png` (из Kenney Tiny Town -> Tilemap/tilemap_packed.png, для Главы 2)

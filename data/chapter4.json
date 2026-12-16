@@ -1,0 +1,1576 @@
+{
+  "id": 4,
+  "title": "Глава 4: Развилки леса",
+  "subtitle": "if, elif, else, and, or, not",
+  "boss_name": "Оборотень",
+  "initial_world": {
+    "chapter_id": 4,
+    "chapter_name": "Глава 4: Развилки леса",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ]
+      ],
+      "torches": [
+        {
+          "x": 4,
+          "y": 2
+        },
+        {
+          "x": 11,
+          "y": 2
+        },
+        {
+          "x": 18,
+          "y": 2
+        },
+        {
+          "x": 24,
+          "y": 2
+        }
+      ],
+      "decor_flowers": [
+        {
+          "x": 4,
+          "y": 4
+        },
+        {
+          "x": 7,
+          "y": 10
+        },
+        {
+          "x": 13,
+          "y": 4
+        },
+        {
+          "x": 21,
+          "y": 10
+        }
+      ]
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 15,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Закалённый Клинок",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_1",
+          "name": "Осколок (I)",
+          "icon": "shard"
+        },
+        {
+          "id": "grimoire_shard_2",
+          "name": "Осколок (II)",
+          "icon": "shard"
+        },
+        {
+          "id": "grimoire_shard_3",
+          "name": "Осколок (III)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_forest_1",
+        "name": "Терновая Арка",
+        "x": 9,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_forest_2",
+        "name": "Лунная Застава",
+        "x": 18,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "silver_amulet",
+        "name": "Серебряный Амулет",
+        "icon": "scroll",
+        "x": 15,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "grimoire_shard_4",
+        "name": "Осколок Гримуара (IV)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "forest_ghost",
+        "name": "Лесной Призрак",
+        "type": "ghost",
+        "x": 7,
+        "y": 7,
+        "hp": 30,
+        "max_hp": 30,
+        "damage": 5,
+        "shielded": false,
+        "immune_to_steel": true,
+        "weakness": "light",
+        "is_boss": false
+      },
+      {
+        "id": "forest_bandit",
+        "name": "Лесной Разбойник",
+        "type": "bandit",
+        "x": 13,
+        "y": 7,
+        "hp": 30,
+        "max_hp": 30,
+        "damage": 6,
+        "shielded": false,
+        "immune_to_steel": false,
+        "weakness": "",
+        "is_boss": false
+      },
+      {
+        "id": "werewolf_boss",
+        "name": "Оборотень",
+        "type": "werewolf",
+        "x": 24,
+        "y": 7,
+        "hp": 60,
+        "max_hp": 60,
+        "damage": 8,
+        "shielded": true,
+        "immune_to_steel": true,
+        "weakness": "silver",
+        "unshield_phrases": [
+          "Серебро против зверя!"
+        ],
+        "unshield_message": "Оборотень отшатывается от сияния серебряного заклинания!",
+        "drops_item_id": "grimoire_shard_4",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch4_q1",
+      "number": 1,
+      "title": "Первая развилка (if)",
+      "stage_type": "Повторить по образцу",
+      "topic": "Условие if",
+      "target_hint": "Проверь знак у тропы",
+      "story": "В туманном лесу на столбе светится руна. В переменную <code>danger</code> приходит строка через <code>input()</code>. Если <code>danger == \"волк\"</code>, Арден должен крикнуть <code>Щит вверх!</code>.",
+      "goal": "Считай <code>danger = input()</code>. Используй <code>if danger == \"волк\":</code>, чтобы вывести <code>Щит вверх!</code>.",
+      "lesson": {
+        "title": "Конструкция if",
+        "text": "Команда <code>if условие:</code> выполняет строки с отступом (4 пробела) только тогда, когда условие истинно (<code>True</code>). В конце строки с <code>if</code> обязательно двоеточие <code>:</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "weather = input()\nif weather == \"дождь\":\n    print(\"Надеваю плащ\")"
+      },
+      "starter_code": "# Если danger == 'волк', выведи 'Щит вверх!':\n",
+      "hints": [
+        "Идея: сравни переменную danger со строкой 'волк' через ==.",
+        "Конструкция: if danger == 'волк': + отступ 4 пробела + print('Щит вверх!').",
+        "Скелет:\ndanger = input()\nif danger == \"волк\":\n    print(\"___\")"
+      ],
+      "solution_code": "danger = input()\nif danger == \"волк\":\n    print(\"Щит вверх!\")",
+      "solution_explanation": "Если input() вернул 'волк', блок внутри if выполняется; при другом значении ничего не печатается.",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Использовано условие if"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Щит вверх!",
+          "label": "Выведено 'Щит вверх!'"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch4_if",
+        "title": "Условие if",
+        "summary": "Выполняет блок с отступом, только если условие истинно.",
+        "example": "if danger == \"волк\":\n    print(\"Щит вверх!\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи if самостоятельно!",
+        "goal": "Считай <code>code = input()</code>. Если <code>code == \"лес\"</code>, выведи <code>Путь открыт</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_if",
+            "label": "Есть if"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Путь открыт",
+            "label": "Выведено 'Путь открыт'"
+          }
+        ],
+        "inputs": [
+          "лес"
+        ],
+        "hidden_tests": [
+          {
+            "label": "При другом вводе не выводит",
+            "inputs": [
+              "туман"
+            ],
+            "checks": [
+              {
+                "type": "stdout_not_contains",
+                "value": "Путь открыт"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "волк"
+      ],
+      "input_prompts": [
+        "Разведчик сообщает угрозу"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Если ввод 'тихо' — ничего не выводит",
+          "inputs": [
+            "тихо"
+          ],
+          "checks": [
+            {
+              "type": "stdout_not_contains",
+              "value": "Щит вверх!"
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "За воротами замка раскинулся Древний Лес. Дороги здесь ветвятся, а враги требуют разного подхода."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Чтобы выбирать действие по обстановке, освой ветвления: if, elif, else и логические операторы!"
+        }
+      ]
+    },
+    {
+      "id": "ch4_q2",
+      "number": 2,
+      "title": "Две тропы (if / else)",
+      "stage_type": "Написать с нуля",
+      "topic": "Ветвление if и else",
+      "target_hint": "Выбор между двумя путями",
+      "story": "На развилке стоит страж-дух: если у путника <code>hp >= 50</code>, он может идти по <code>Короткой тропе</code>, иначе (<code>else</code>) — нужно выбрать <code>Обходной путь</code>.",
+      "goal": "Считай <code>hp = int(input())</code>. С помощью <code>if</code> и <code>else</code> выведи <code>Короткая тропа</code> при <code>hp >= 50</code>, иначе <code>Обходной путь</code>.",
+      "lesson": {
+        "title": "Ветка else",
+        "text": "Блок <code>else:</code> выполняется тогда, когда условие в <code>if</code> оказалось ложным (<code>False</code>). У <code>else:</code> нет своего условия — только двоеточие.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "coins = int(input())\nif coins >= 20:\n    print(\"Покупаю зелье\")\nelse:\n    print(\"Не хватает монет\")"
+      },
+      "starter_code": "# Считай hp = int(input()) и выбери тропу через if/else:\n",
+      "hints": [
+        "Идея: проверь hp >= 50 в if, а второй вариант положи в else.",
+        "Конструкция: if hp >= 50: ... else: ...",
+        "Скелет:\nhp = int(input())\nif hp >= 50:\n    print(\"Короткая тропа\")\nelse:\n    print(\"___\")"
+      ],
+      "solution_code": "hp = int(input())\nif hp >= 50:\n    print(\"Короткая тропа\")\nelse:\n    print(\"Обходной путь\")",
+      "solution_explanation": "Ветка if срабатывает при hp >= 50, а else — для всех меньших значений.",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Использован if"
+        },
+        {
+          "type": "ast_requires_else",
+          "label": "Использован else"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Короткая тропа",
+          "label": "Верный выбор при 80 HP"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch4_else",
+        "title": "if / else — два пути",
+        "summary": "Позволяет выполнить одно действие при истине и другое при лжи.",
+        "example": "if hp >= 50:\n    print(\"Короткая тропа\")\nelse:\n    print(\"Обходной путь\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи if/else!",
+        "goal": "Считай <code>n = int(input())</code>. Если <code>n > 0</code>, выведи <code>Плюс</code>, иначе <code>Ноль или минус</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_else",
+            "label": "Есть else"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Ноль или минус",
+            "label": "Верный вывод"
+          }
+        ],
+        "inputs": [
+          "-3"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест с 5 -> Плюс",
+            "inputs": [
+              "5"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Плюс"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "80"
+      ],
+      "input_prompts": [
+        "Здоровье путника"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 30 HP -> Обходной путь",
+          "inputs": [
+            "30"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Обходной путь"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_q3",
+      "number": 3,
+      "title": "Сломанный развилочный камень",
+      "stage_type": "Исправить ошибку",
+      "topic": "Синтаксис if: == вместо = и двоеточие",
+      "target_hint": "Почини условие на камне",
+      "story": "Кто-то высек на путевом камне проверку пароля, но перепутал <code>=</code> с <code>==</code> и забыл двоеточие <code>:</code>!",
+      "goal": "Исправь ошибки в коде, чтобы при <code>rune == \"дуб\"</code> выводилось <code>Верная руна</code>, иначе <code>Ловушка</code>.",
+      "lesson": {
+        "title": "Частые ошибки в if",
+        "text": "1) Для сравнения пишется <code>==</code> (два знака равно), а не <code>=</code>.<br>2) После условия <code>if</code> и после <code>else</code> обязательно ставится <code>:</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "key = input()\nif key == \"золото\":\n    print(\"Открыто\")\nelse:\n    print(\"Закрыто\")"
+      },
+      "starter_code": "# Исправь = на == и добавь двоеточия:\nrune = input()\nif rune = \"дуб\"\n    print(\"Верная руна\")\nelse\n    print(\"Ловушка\")\n",
+      "hints": [
+        "Идея: в условии if нужно два знака == и двоеточие в конце строки, а после else тоже двоеточие.",
+        "Конструкция: if rune == \"дуб\": и else:",
+        "Скелет:\nrune = input()\nif rune == \"дуб\":\n    print(\"Верная руна\")\nelse:\n    print(\"Ловушка\")"
+      ],
+      "solution_code": "rune = input()\nif rune == \"дуб\":\n    print(\"Верная руна\")\nelse:\n    print(\"Ловушка\")",
+      "solution_explanation": "Исправление = на == и добавление двоеточий делает конструкцию if/else корректной.",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Исправлен if"
+        },
+        {
+          "type": "ast_requires_else",
+          "label": "Исправлен else"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Верная руна",
+          "label": "Верный вывод"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch4_if_debug",
+        "title": "Отладка if (== и :)",
+        "summary": "В условии сравнения используется ==, а заголовок заканчивается двоеточием.",
+        "example": "if rune == \"дуб\":\n    print(\"Верная руна\")"
+      },
+      "practice_variant": {
+        "story": "Почини похожее условие!",
+        "goal": "Исправь код, чтобы при <code>x == 10</code> печаталось <code>Десять</code>.",
+        "starter_code": "x = int(input())\nif x = 10\n    print(\"Десять\")",
+        "checks": [
+          {
+            "type": "ast_requires_if",
+            "label": "Есть if"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Десять",
+            "label": "Выведено Десять"
+          }
+        ],
+        "inputs": [
+          "10"
+        ]
+      },
+      "inputs": [
+        "дуб"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 'мох' -> Ловушка",
+          "inputs": [
+            "мох"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Ловушка"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_q4",
+      "number": 4,
+      "title": "Сталь призрака не берёт!",
+      "stage_type": "Применить в бою",
+      "topic": "Выбор магии против призрака (if enemy.type == 'ghost')",
+      "target_hint": "Лесной Призрак (7, 7)",
+      "story": "Впереди в клетке <b>(7, 7)</b> парит <b>Лесной Призрак</b> (30 HP). Искра кричит: «Обычный клинок проходит сквозь него! Проверь <code>if enemy.type == \"ghost\":</code> и ударь магией света <code>hero.cast(\"light\")</code>!»",
+      "goal": "Подойди к призраку (<code>hero.move_right(3)</code>). Напиши проверку <code>if enemy.type == \"ghost\":</code> и внутри вызови <code>hero.cast(\"light\")</code>, иначе <code>hero.attack()</code>.",
+      "lesson": {
+        "title": "Магия hero.cast() и enemy.type",
+        "text": "У объекта <code>enemy</code> есть свойство <code>enemy.type</code> (например, <code>\"ghost\"</code>). Заклинание <code>hero.cast(\"light\")</code> наносит призраку двойной урон (30 HP)!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "if enemy.type == \"ice\":\n    hero.cast(\"fire\")\nelse:\n    hero.attack()"
+      },
+      "starter_code": "# Подойди на 3 шага вправо и примени hero.cast('light') против призрака:\n",
+      "hints": [
+        "Идея: подойди к призраку, проверь enemy.type == 'ghost' и вызови hero.cast('light').",
+        "Конструкция: if enemy.type == 'ghost': hero.cast('light') else: hero.attack()",
+        "Скелет:\nhero.move_right(3)\nif enemy.type == \"ghost\":\n    hero.cast(\"___\")\nelse:\n    hero.attack()"
+      ],
+      "solution_code": "hero.move_right(3)\nif enemy.type == \"ghost\":\n    hero.cast(\"light\")\nelse:\n    hero.attack()",
+      "solution_explanation": "Магия света наносит призраку удвоенный урон (30 HP) и побеждает его с одного заклинания, открывая Терновую Арку!",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Использована проверка if"
+        },
+        {
+          "type": "cast_used",
+          "spell": "light",
+          "label": "Применено заклинание hero.cast('light')"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "forest_ghost",
+          "label": "Лесной Призрак повержен"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch4_hero_cast",
+        "title": "hero.cast() и enemy.type",
+        "summary": "Против магических врагов проверяй enemy.type и применяй нужное заклинание.",
+        "example": "if enemy.type == \"ghost\":\n    hero.cast(\"light\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи проверку типа врага!",
+        "goal": "Переменная <code>etype = input()</code>. Если <code>etype == \"ghost\"</code>, напечатай <code>light</code>, иначе <code>sword</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_if",
+            "label": "Есть if"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "light",
+            "label": "Выбрана магия"
+          }
+        ],
+        "inputs": [
+          "ghost"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест с 'orc' -> sword",
+            "inputs": [
+              "orc"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "sword"
+              }
+            ]
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_forest_1",
+          "name": "Терновая Арка"
+        }
+      ]
+    },
+    {
+      "id": "ch4_q5",
+      "number": 5,
+      "title": "Три стихии (if / elif / else)",
+      "stage_type": "Написать с нуля",
+      "topic": "Множественный выбор elif",
+      "target_hint": "Подбери стихию под врага",
+      "story": "Терновая Арка открылась! За ней лесной наставник проверяет твоё знание трёх стихий: для <code>\"ghost\"</code> нужен <code>Свет</code>, для <code>\"troll\"</code> — <code>Огонь</code>, для всех остальных — <code>Сталь</code>.",
+      "goal": "Считай <code>foe = input()</code>. Через <code>if / elif / else</code> выведи <code>Свет</code>, <code>Огонь</code> или <code>Сталь</code>.",
+      "lesson": {
+        "title": "Ветка elif (иначе если)",
+        "text": "Когда вариантов больше двух, между <code>if</code> и <code>else</code> ставят сколько угодно веток <code>elif условие:</code>. Python проверяет их сверху вниз и выполняет первую истинную.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "rank = int(input())\nif rank == 1:\n    print(\"Золото\")\nelif rank == 2:\n    print(\"Серебро\")\nelse:\n    print(\"Бронза\")"
+      },
+      "starter_code": "# Выбери оружие с помощью if / elif / else:\n",
+      "hints": [
+        "Идея: в if проверь foe == 'ghost', в elif проверь foe == 'troll', а в else выведи 'Сталь'.",
+        "Конструкция: if ...: elif ...: else: ...",
+        "Скелет:\nfoe = input()\nif foe == \"ghost\":\n    print(\"Свет\")\nelif foe == \"troll\":\n    print(\"___\")\nelse:\n    print(\"___\")"
+      ],
+      "solution_code": "foe = input()\nif foe == \"ghost\":\n    print(\"Свет\")\nelif foe == \"troll\":\n    print(\"Огонь\")\nelse:\n    print(\"Сталь\")",
+      "solution_explanation": "Конструкция if / elif / else чисто разделяет три варианта без лишних проверок.",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Есть if"
+        },
+        {
+          "type": "ast_requires_elif",
+          "label": "Использован elif"
+        },
+        {
+          "type": "ast_requires_else",
+          "label": "Есть else"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Огонь",
+          "label": "Для troll выбран Огонь"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch4_elif",
+        "title": "Множественный выбор elif",
+        "summary": "Проверяет дополнительные условия по очереди, если предыдущие не подошли.",
+        "example": "if foe == \"ghost\":\n    print(\"Свет\")\nelif foe == \"troll\":\n    print(\"Огонь\")\nelse:\n    print(\"Сталь\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи elif!",
+        "goal": "Считай <code>hp = int(input())</code>. Если <code>hp >= 80</code> — <code>Отлично</code>, <code>elif hp >= 40</code> — <code>Норма</code>, иначе <code>Опасно</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_elif",
+            "label": "Есть elif"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Норма",
+            "label": "Верный ответ"
+          }
+        ],
+        "inputs": [
+          "55"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест с 20 -> Опасно",
+            "inputs": [
+              "20"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Опасно"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "troll"
+      ],
+      "input_prompts": [
+        "Тип встреченного врага"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест с 'ghost' -> Свет",
+          "inputs": [
+            "ghost"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Свет"
+            }
+          ]
+        },
+        {
+          "label": "Тест с 'goblin' -> Сталь",
+          "inputs": [
+            "goblin"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Сталь"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_q6",
+      "number": 6,
+      "title": "Двойная печать (and)",
+      "stage_type": "Написать с нуля",
+      "topic": "Логический оператор and",
+      "target_hint": "Пропуск через лесной пост",
+      "story": "Лесной страж пропускает в чащу только если <b>одновременно</b> есть пропуск (<code>has_pass == \"да\"</code>) <b>И</b> уровень не ниже 3 (<code>level >= 3</code>).",
+      "goal": "Считай <code>has_pass = input()</code> и <code>level = int(input())</code>. Используя <code>and</code>, выведи <code>Проход открыт</code> или <code>Вход запрещён</code>.",
+      "lesson": {
+        "title": "Оператор and (И)",
+        "text": "<code>A and B</code> истинно, только когда <b>оба</b> условия <code>A</code> и <code>B</code> истинны одновременно.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "key = input()\ntorch = input()\nif key == \"да\" and torch == \"да\":\n    print(\"Спускаемся в подземелье\")"
+      },
+      "starter_code": "# Проверь оба условия через and:\n",
+      "hints": [
+        "Идея: соедини has_pass == 'да' и level >= 3 словом and.",
+        "Конструкция: if has_pass == 'да' and level >= 3:",
+        "Скелет:\nhas_pass = input()\nlevel = int(input())\nif has_pass == \"да\" ___ level >= 3:\n    print(\"Проход открыт\")\nelse:\n    print(\"Вход запрещён\")"
+      ],
+      "solution_code": "has_pass = input()\nlevel = int(input())\nif has_pass == \"да\" and level >= 3:\n    print(\"Проход открыт\")\nelse:\n    print(\"Вход запрещён\")",
+      "solution_explanation": "Оператор and гарантирует, что оба требования выполнены одновременно.",
+      "checks": [
+        {
+          "type": "ast_requires_bool_op",
+          "label": "Использован логический оператор and"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Проход открыт",
+          "label": "Проход открыт при ('да', 4)"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch4_and",
+        "title": "Логическое И (and)",
+        "summary": "Истинно, только если выполнены оба условия слева и справа.",
+        "example": "if has_pass == \"да\" and level >= 3:\n    print(\"Проход открыт\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи and!",
+        "goal": "Считай <code>a = int(input())</code> и <code>b = int(input())</code>. Если оба <code>> 10</code>, выведи <code>Оба велики</code>, иначе <code>Нет</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_bool_op",
+            "label": "Есть and"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Нет",
+            "label": "Верный ответ"
+          }
+        ],
+        "inputs": [
+          "15",
+          "5"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест (12, 20)",
+            "inputs": [
+              "12",
+              "20"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Оба велики"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "да",
+        "4"
+      ],
+      "input_prompts": [
+        "Есть ли пропуск?",
+        "Уровень рыцаря"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест ('да', 2) -> Вход запрещён",
+          "inputs": [
+            "да",
+            "2"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Вход запрещён"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_q7",
+      "number": 7,
+      "title": "Сигнал тревоги (or и not)",
+      "stage_type": "Написать с нуля",
+      "topic": "Логические операторы or и not",
+      "target_hint": "Проверка безопасности лагеря",
+      "story": "Разведчик передаёт погоду (<code>rain</code>) и состояние костра (<code>fire</code>). Если идёт дождь (<code>rain == \"да\"</code>) <b>ИЛИ</b> нет костра (<code>not (fire == \"да\")</code>), нужно вывести <code>Ищем укрытие</code>, иначе <code>Ночуем здесь</code>.",
+      "goal": "Считай <code>rain = input()</code> и <code>fire = input()</code>. Используй <code>or</code> и <code>not</code> в условии <code>if</code>.",
+      "lesson": {
+        "title": "Операторы or (ИЛИ) и not (НЕ)",
+        "text": "• <code>A or B</code> истинно, если верно <b>хотя бы одно</b> из условий.<br>• <code>not A</code> переворачивает истину в ложь, а ложь в истину.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "tired = input()\nlight = input()\nif tired == \"да\" or not (light == \"да\"):\n    print(\"Делаем привал\")"
+      },
+      "starter_code": "# Используй or и not:\n",
+      "hints": [
+        "Идея: напиши rain == 'да' or not (fire == 'да') в заголовке if.",
+        "Конструкция: if rain == 'да' or not (fire == 'да'):",
+        "Скелет:\nrain = input()\nfire = input()\nif rain == \"да\" or not (fire == \"да\"):\n    print(\"Ищем укрытие\")\nelse:\n    print(\"___\")"
+      ],
+      "solution_code": "rain = input()\nfire = input()\nif rain == \"да\" or not (fire == \"да\"):\n    print(\"Ищем укрытие\")\nelse:\n    print(\"Ночуем здесь\")",
+      "solution_explanation": "Если идёт дождь или костёр не горит, срабатывает первая ветка; при сухой погоде и горящем костре — else.",
+      "checks": [
+        {
+          "type": "ast_requires_bool_op",
+          "label": "Использованы or / not"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "Ищем укрытие",
+          "label": "Верный ответ при ('нет', 'нет')"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch4_or_not",
+        "title": "Логические or и not",
+        "summary": "or требует хотя бы одно True; not меняет True на False и наоборот.",
+        "example": "if rain == \"да\" or not (fire == \"да\"):\n    print(\"Ищем укрытие\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи or!",
+        "goal": "Считай <code>day = input()</code>. Если <code>day == \"сб\" or day == \"вс\"</code>, выведи <code>Выходной</code>, иначе <code>Будний</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_bool_op",
+            "label": "Есть or"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Выходной",
+            "label": "Выведено Выходной"
+          }
+        ],
+        "inputs": [
+          "вс"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест 'пн'",
+            "inputs": [
+              "пн"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Будний"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "нет",
+        "нет"
+      ],
+      "input_prompts": [
+        "Идёт ли дождь?",
+        "Горит ли костёр?"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест ('нет', 'да') -> Ночуем здесь",
+          "inputs": [
+            "нет",
+            "да"
+          ],
+          "checks": [
+            {
+              "type": "stdout_contains",
+              "value": "Ночуем здесь"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch4_q8",
+      "number": 8,
+      "title": "Загадка лесного эха",
+      "stage_type": "Предсказать вывод",
+      "topic": "Приоритет not, and, or",
+      "target_hint": "Предскажи результат логики",
+      "story": "На древнем дубе вырезана головоломка:<pre class='riddle-code'>x = 7\nif x > 10 or (x > 5 and x != 8):\n    print(\"Тропа чиста\")\nelse:\n    print(\"Туман\")</pre>Какую именно строку выведет этот код?",
+      "goal": "Предскажи результат в уме и выведи точную фразу через <code>print()</code>.",
+      "lesson": {
+        "title": "Разбор сложного условия",
+        "text": "Подставляй значение по частям: <code>7 > 10</code> это <code>False</code>; <code>7 > 5</code> (<code>True</code>) <code>and</code> <code>7 != 8</code> (<code>True</code>) даёт <code>True</code>. Наконец, <code>False or True</code> равно <code>True</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "# 3 > 5 -> False, 3 < 10 -> True; False or True -> True"
+      },
+      "starter_code": "# Напечатай ровно ту строку, которую выведет загадка на дубе:\n",
+      "hints": [
+        "Идея: вычисли скобки (7 > 5 and 7 != 8) — это True, а False or True всегда True.",
+        "Конструкция: print(\"Тропа чиста\")",
+        "Скелет: print(\"___\")"
+      ],
+      "solution_code": "print(\"Тропа чиста\")",
+      "solution_explanation": "Поскольку (7 > 5 and 7 != 8) истинно, всё выражение с or истинно и выводится 'Тропа чиста'.",
+      "checks": [
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Тропа чиста"
+          ],
+          "label": "Точный ответ: Тропа чиста"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch4_logic_eval",
+        "title": "Вычисление логических выражений",
+        "summary": "Условия внутри скобок и операторы not/and/or сводятся к True или False.",
+        "example": "False or (True and True)  # True"
+      },
+      "practice_variant": {
+        "story": "Вторая загадка дуба:<pre class='riddle-code'>a = 4\nif a > 2 and not (a == 4):\n    print(\"Да\")\nelse:\n    print(\"Нет\")</pre>",
+        "goal": "Выведи точный результат второй загадки.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_exact_lines",
+            "lines": [
+              "Нет"
+            ],
+            "label": "Выведено Нет"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch4_q9",
+      "number": 9,
+      "title": "Засада разбойника и Серебряный Амулет",
+      "stage_type": "Применить в бою",
+      "topic": "Бой с условием по enemy.type + подбор предмета",
+      "target_hint": "Разбойник (13, 7) и Амулет (15, 7)",
+      "story": "За Терновой Аркой в <b>(13, 7)</b> поджидает <b>Лесной Разбойник</b> (30 HP), а за ним в <b>(15, 7)</b> лежит <b>Серебряный Амулет</b>! Из <code>(6, 7)</code> подойди к разбойнику, проверь его тип через <code>if / else</code> (против призрака свет, против остальных — два удара мечом) и забери амулет!",
+      "goal": "Пройди 6 шагов вправо до <code>(12, 7)</code>. Напиши <code>if enemy.type == \"ghost\": hero.cast(\"light\")</code>, а в <code>else:</code> два удара <code>hero.attack()</code>. Затем пройди 3 шага вправо до <code>(15, 7)</code> и возьми <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Боевая тактика с if/else",
+        "text": "Универсальный боевой код сам решает, бить сталью или магией, проверяя <code>enemy.type</code>!",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hero.move_right(3)\nif enemy.type == \"ghost\":\n    hero.cast(\"light\")\nelse:\n    hero.attack()\n    hero.attack()"
+      },
+      "starter_code": "# Арден в (6, 7), Разбойник в (13, 7), Серебряный Амулет в (15, 7):\n",
+      "hints": [
+        "Идея: 6 шагов вправо к (12, 7), затем if enemy.type == 'ghost': cast('light') else: два attack(), затем 3 шага вправо и take().",
+        "Конструкция: move_right(6) -> if/else -> move_right(3) -> take()",
+        "Скелет:\nhero.move_right(6)\nif enemy.type == \"ghost\":\n    hero.cast(\"light\")\nelse:\n    hero.attack()\n    hero.attack()\nhero.move_right(3)\nhero.___()"
+      ],
+      "solution_code": "hero.move_right(6)\nif enemy.type == \"ghost\":\n    hero.cast(\"light\")\nelse:\n    hero.attack()\n    hero.attack()\nhero.move_right(3)\nhero.take()",
+      "solution_explanation": "Поскольку враг — bandit, сработала ветка else (2 удара по 15 = 30 HP), после чего Арден забрал Серебряный Амулет, открыв Лунную Заставу!",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Использован if"
+        },
+        {
+          "type": "ast_requires_else",
+          "label": "Использован else"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "forest_bandit",
+          "label": "Лесной Разбойник повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "silver_amulet",
+          "label": "Подобран Серебряный Амулет"
+        }
+      ],
+      "xp_reward": 60,
+      "grimoire_entry": {
+        "id": "ch4_combat_branch",
+        "title": "Тактическое ветвление в бою",
+        "summary": "Один и тот же скрипт умеет справляться с разными типами врагов.",
+        "example": "if enemy.type == \"ghost\":\n    hero.cast(\"light\")\nelse:\n    hero.attack()"
+      },
+      "practice_variant": {
+        "story": "Закрепи боевой выбор!",
+        "goal": "Считай <code>t = input()</code>. Если <code>t == \"ghost\"</code> выведи <code>light</code>, <code>elif t == \"werewolf\"</code> — <code>silver</code>, иначе <code>attack</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_elif",
+            "label": "Есть elif"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "silver",
+            "label": "Выбрано серебро"
+          }
+        ],
+        "inputs": [
+          "werewolf"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест 'bandit'",
+            "inputs": [
+              "bandit"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "attack"
+              }
+            ]
+          }
+        ]
+      },
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_forest_2",
+          "name": "Лунная Застава"
+        }
+      ]
+    },
+    {
+      "id": "ch4_q10",
+      "number": 10,
+      "title": "БОСС: Оборотень",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 4 (if/elif/else, and, hero.cast)",
+      "target_hint": "Оборотень (24, 7)",
+      "story": "В лунной поляне в <b>(24, 7)</b> рычит <b>Оборотень</b> (60 HP, неуязвим к обычной стали, слабость — <code>\"silver\"</code>)! Считай фазу луны <code>moon = input()</code>. Если <code>enemy.type == \"werewolf\" and moon == \"полная\"</code>, произнеси <code>Серебро против зверя!</code> и дважды примени <code>hero.cast(\"silver\")</code>!",
+      "goal": "1) Подойди через Лунную Заставу в <code>(22, 7)</code> (<code>hero.move_right(7)</code>).<br>2) Считай <code>moon = input()</code>.<br>3) В ветке <code>if enemy.type == \"werewolf\" and moon == \"полная\":</code> выведи <code>Серебро против зверя!</code> и вызови <code>hero.cast(\"silver\")</code> дважды (2×30 = 60 HP).<br>4) Подойди в <code>(24, 7)</code> (<code>hero.move_right(2)</code>) и забери <b>Осколок Гримуара (IV)</b>.",
+      "lesson": {
+        "title": "Финал Главы 4: условия + магия",
+        "text": "Серебряное заклинание <code>hero.cast(\"silver\")</code> бьёт Оборотня на 30 урона даже с дистанции 2 клеток. Сначала слова силы снимают его щит, затем два заклинания побеждают зверя!",
+        "example_caption": "Напоминание:",
+        "example_code": "moon = input()\nif enemy.type == \"werewolf\" and moon == \"полная\":\n    print(\"Серебро против зверя!\")\n    hero.cast(\"silver\")"
+      },
+      "starter_code": "# Арден в (15, 7), Оборотень в (24, 7). Подойди на 7 шагов, проверь условие с and и победи босса:\n",
+      "hints": [
+        "Идея: move_right(7), moon = input(), if enemy.type == 'werewolf' and moon == 'полная': print(...) + 2 раза hero.cast('silver'), затем move_right(2) и hero.take().",
+        "Конструкция: if enemy.type == \"werewolf\" and moon == \"полная\": ... else: hero.attack()",
+        "Скелет:\nhero.move_right(7)\nmoon = input()\nif enemy.type == \"werewolf\" and moon == \"полная\":\n    print(\"Серебро против зверя!\")\n    hero.cast(\"silver\")\n    hero.cast(\"silver\")\nelse:\n    hero.attack()\nhero.move_right(2)\nhero.take()"
+      ],
+      "solution_code": "hero.move_right(7)\nmoon = input()\nif enemy.type == \"werewolf\" and moon == \"полная\":\n    print(\"Серебро против зверя!\")\n    hero.cast(\"silver\")\n    hero.cast(\"silver\")\nelse:\n    hero.attack()\nhero.move_right(2)\nhero.take()",
+      "solution_explanation": "Условие с and определило Оборотня в полнолуние, клич снял Печать, два удара серебром нанесли 60 урона, а Лес снова ожил!",
+      "checks": [
+        {
+          "type": "ast_requires_if",
+          "label": "Использован if"
+        },
+        {
+          "type": "ast_requires_bool_op",
+          "label": "Использован оператор and"
+        },
+        {
+          "type": "cast_used",
+          "spell": "silver",
+          "label": "Применена магия silver"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "werewolf_boss",
+          "label": "Оборотень повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_4",
+          "label": "Получен Осколок Гримуара (IV)"
+        }
+      ],
+      "xp_reward": 160,
+      "grimoire_entry": {
+        "id": "chapter4_mastery",
+        "title": "Осколок IV: Ветвления и Логика",
+        "summary": "Освоены if, elif, else, сравнения, and, or, not и магические слабости врагов.",
+        "example": "if enemy.type == \"werewolf\" and moon == \"полная\":\n    hero.cast(\"silver\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи Главу 4 без подсказок!",
+        "goal": "Считай <code>foe = input()</code> и <code>night = input()</code>. Если <code>foe == \"werewolf\" and night == \"да\"</code>, выведи <code>Серебро</code>, иначе <code>Меч</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_bool_op",
+            "label": "Есть and"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Серебро",
+            "label": "Выведено Серебро"
+          }
+        ],
+        "inputs": [
+          "werewolf",
+          "да"
+        ],
+        "hidden_tests": [
+          {
+            "label": "Тест ('goblin', 'да')",
+            "inputs": [
+              "goblin",
+              "да"
+            ],
+            "checks": [
+              {
+                "type": "stdout_contains",
+                "value": "Меч"
+              }
+            ]
+          }
+        ]
+      },
+      "inputs": [
+        "полная"
+      ],
+      "input_prompts": [
+        "Фаза луны над поляной"
+      ],
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Оборотень",
+          "text": "Ау-у-у! Сталь мне нипочём под полной луной!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "У нас есть Серебряный Амулет! Используй if с оператором and и магию silver!"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Оборотень повержен! Древний Лес снова стал изумрудным, а Четвёртый Осколок твой! Впереди — топкое Болото и циклы for!"
+        }
+      ],
+      "is_boss": true
+    }
+  ]
+}

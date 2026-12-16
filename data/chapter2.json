@@ -1,0 +1,1525 @@
+{
+  "id": 2,
+  "title": "Глава 2: Деревня",
+  "subtitle": "переменные, int, float, str, bool, арифметика",
+  "boss_name": "Жадный Тролль",
+  "initial_world": {
+    "chapter_id": 2,
+    "chapter_name": "Глава 2: Деревня",
+    "color_restored": false,
+    "map": {
+      "width": 28,
+      "height": 15,
+      "tile_size": 16,
+      "tiles": [
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          11,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          3,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          10,
+          10,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          10,
+          10,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          6,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          8,
+          8,
+          8,
+          5,
+          8,
+          8,
+          8,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          5,
+          8,
+          8,
+          8,
+          8,
+          9,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          8,
+          8,
+          8,
+          5,
+          8,
+          8,
+          8,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          11,
+          2,
+          2,
+          2,
+          2,
+          11,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11,
+          2,
+          11
+        ],
+        [
+          11,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          10,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          11
+        ],
+        [
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11,
+          11
+        ]
+      ],
+      "torches": [
+        {
+          "x": 3,
+          "y": 5
+        },
+        {
+          "x": 7,
+          "y": 5
+        },
+        {
+          "x": 9,
+          "y": 4
+        },
+        {
+          "x": 15,
+          "y": 4
+        },
+        {
+          "x": 19,
+          "y": 5
+        },
+        {
+          "x": 24,
+          "y": 5
+        }
+      ],
+      "decor_flowers": [
+        {
+          "x": 3,
+          "y": 9
+        },
+        {
+          "x": 5,
+          "y": 9
+        },
+        {
+          "x": 10,
+          "y": 11
+        },
+        {
+          "x": 12,
+          "y": 11
+        },
+        {
+          "x": 20,
+          "y": 10
+        },
+        {
+          "x": 23,
+          "y": 4
+        }
+      ]
+    },
+    "hero": {
+      "name": "Арден",
+      "x": 3,
+      "y": 7,
+      "facing": "right",
+      "hp": 100,
+      "max_hp": 100,
+      "attack": 10,
+      "outfit": "awakened",
+      "inventory": [
+        {
+          "id": "arden_blade",
+          "name": "Клинок Ардена",
+          "icon": "sword"
+        },
+        {
+          "id": "grimoire_shard_1",
+          "name": "Осколок Гримуара (I)",
+          "icon": "shard"
+        }
+      ]
+    },
+    "doors": [
+      {
+        "id": "door_village_gate",
+        "name": "Калитка Площади",
+        "x": 8,
+        "y": 7,
+        "opened": false,
+        "requires_item": null
+      },
+      {
+        "id": "door_bridge",
+        "name": "Мостовые Ворота",
+        "x": 17,
+        "y": 7,
+        "opened": false,
+        "requires_item": "bridge_key"
+      }
+    ],
+    "chests": [],
+    "items": [
+      {
+        "id": "coin_pouch",
+        "name": "Мешочек Монет",
+        "icon": "coins",
+        "x": 6,
+        "y": 7,
+        "taken": false,
+        "hidden": false
+      },
+      {
+        "id": "dew_flask",
+        "name": "Флакон Росы",
+        "icon": "potion",
+        "x": 10,
+        "y": 4,
+        "taken": false,
+        "hidden": false,
+        "heal": 25
+      },
+      {
+        "id": "bridge_key",
+        "name": "Ключ от Моста",
+        "icon": "key",
+        "x": 14,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      },
+      {
+        "id": "grimoire_shard_2",
+        "name": "Осколок Гримуара (II)",
+        "icon": "shard",
+        "x": 24,
+        "y": 7,
+        "taken": false,
+        "hidden": true
+      }
+    ],
+    "enemies": [
+      {
+        "id": "goblin_thief",
+        "name": "Гоблин-воришка",
+        "type": "goblin",
+        "x": 14,
+        "y": 7,
+        "hp": 30,
+        "max_hp": 30,
+        "damage": 5,
+        "shielded": false,
+        "drops_item_id": "bridge_key",
+        "is_boss": false
+      },
+      {
+        "id": "dire_wolf",
+        "name": "Лютый Волк",
+        "type": "wolf",
+        "x": 20,
+        "y": 7,
+        "hp": 45,
+        "max_hp": 45,
+        "damage": 6,
+        "shielded": false,
+        "is_boss": false
+      },
+      {
+        "id": "greedy_troll",
+        "name": "Жадный Тролль",
+        "type": "troll",
+        "x": 24,
+        "y": 7,
+        "hp": 60,
+        "max_hp": 60,
+        "damage": 7,
+        "shielded": true,
+        "unshield_phrases": [
+          "22",
+          "15.0"
+        ],
+        "unshield_message": "Жадный Тролль зарычал — точный расчёт разрушил его Броню Жадности!",
+        "drops_item_id": "grimoire_shard_2",
+        "is_boss": true
+      }
+    ]
+  },
+  "quests": [
+    {
+      "id": "ch2_q1",
+      "number": 1,
+      "title": "Кошель путника",
+      "stage_type": "Повторить по образцу",
+      "topic": "Переменные и целые числа (int)",
+      "target_hint": "Посчитай монеты через переменные",
+      "cutscene": [
+        {
+          "speaker": "Летопись Элдории",
+          "text": "Покинув Часовню, Арден вышел к тихой Деревне. Безмолвие выцветило крыши домов и остановило торговлю."
+        },
+        {
+          "speaker": "Искра",
+          "text": "Жители забыли, как считать припасы и монеты! Пора освоить переменные и числа, чтобы вернуть порядок."
+        }
+      ],
+      "story": "У околицы Деревни ты нашёл старую счётную дощечку. Искра подсказывает: «В кошельке лежит <b>25</b> золотых и <b>14</b> серебряных монет. Сохрани их в переменные <code>gold</code> и <code>silver</code>, сложи в переменную <code>total</code> и выведи сумму!»",
+      "goal": "Создай переменные <code>gold = 25</code> и <code>silver = 14</code>, вычисли <code>total = gold + silver</code> и выведи <code>total</code> через <code>print()</code>.",
+      "lesson": {
+        "title": "Переменные и целые числа (int)",
+        "text": "<b>Переменная</b> — это именованная коробка в памяти, где хранится значение. Знак <code>=</code> кладёт значение в переменную. Целые числа в Python относятся к типу <code>int</code> (от <i>integer</i>) и пишутся без кавычек.",
+        "example_caption": "Пример на другую задачу (подсчёт стрел в колчане):",
+        "example_code": "red_arrows = 10\nblue_arrows = 7\nall_arrows = red_arrows + blue_arrows\nprint(all_arrows)"
+      },
+      "starter_code": "# Создай переменные gold, silver и total:\n",
+      "hints": [
+        "Идея: запиши 25 в переменную gold, 14 в silver, затем сложи их в переменную total и передай total в print() без кавычек.",
+        "Конструкция: gold = 25, silver = 14, total = gold + silver, print(total)",
+        "Скелет:\ngold = ___\nsilver = ___\ntotal = gold + silver\nprint(___)"
+      ],
+      "solution_code": "gold = 25\nsilver = 14\ntotal = gold + silver\nprint(total)",
+      "solution_explanation": "Мы сохранили два целых числа (int) в переменные, сложили их оператором + и вывели значение переменной total (39).",
+      "practice_variant": {
+        "story": "Закрепи работу с переменными самостоятельно!",
+        "goal": "Создай переменные <code>apples = 18</code> и <code>pears = 12</code>, сложи их в переменную и выведи сумму (<code>30</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 2,
+            "label": "Использованы переменные"
+          },
+          {
+            "type": "ast_uses_arithmetic",
+            "label": "Использовано сложение +"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "30",
+            "label": "Выведена сумма 30"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "gold",
+          "label": "Создана переменная gold"
+        },
+        {
+          "type": "ast_uses_variable",
+          "name": "silver",
+          "label": "Создана переменная silver"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использована арифметика +"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "39",
+          "label": "Выведена сумма 39"
+        }
+      ],
+      "xp_reward": 30,
+      "grimoire_entry": {
+        "id": "ch2_vars_int",
+        "title": "Переменные и int",
+        "summary": "Переменная хранит значение по имени. Целые числа (int) пишутся без кавычек.",
+        "example": "gold = 25\nsilver = 14\ntotal = gold + silver\nprint(total)"
+      }
+    },
+    {
+      "id": "ch2_q2",
+      "number": 2,
+      "title": "Путаница в лавке",
+      "stage_type": "Исправить ошибку",
+      "topic": "Типы данных: int против str",
+      "target_hint": "Исправь тип переменной coins",
+      "story": "Деревенский лавочник пытался прибавить награду <code>15</code> к числу монет, но записал монеты в кавычках как строку <code>\"30\"</code>! Python отказывается складывать текст и число.",
+      "goal": "Исправь код так, чтобы <code>coins</code> было целым числом <code>int</code> (без кавычек), и выведи сумму <code>45</code>.",
+      "lesson": {
+        "title": "Число (int) и строка (str) — разные типы",
+        "text": "Запись <code>\"30\"</code> в кавычках — это строка (<code>str</code>), а <code>30</code> без кавычек — число (<code>int</code>). Складывать строку с числом напрямую нельзя: возникнет ошибка <code>TypeError</code>.",
+        "example_caption": "Пример на другую задачу (правильные числа без кавычек):",
+        "example_code": "hp = 80      # int — число\npotion = 20  # int — число\nprint(hp + potion)"
+      },
+      "starter_code": "# Исправь тип переменной coins, чтобы сложение заработало:\ncoins = \"30\"\nbonus = 15\nresult = coins + bonus\nprint(result)\n",
+      "hints": [
+        "Идея: убери кавычки вокруг числа 30 в первой рабочей строке, чтобы оно стало типом int.",
+        "Конструкция: coins = 30",
+        "Скелет:\ncoins = ___\nbonus = 15\nresult = coins + bonus\nprint(result)"
+      ],
+      "solution_code": "coins = 30\nbonus = 15\nresult = coins + bonus\nprint(result)",
+      "solution_explanation": "Убрав кавычки вокруг \"30\", мы превратили строку str в число int, и операция coins + bonus успешно вычислила 45.",
+      "practice_variant": {
+        "story": "Ещё одна запись в книге лавочника сломана. Почини её сам!",
+        "goal": "Исправь ошибку типов и выведи сумму <code>60</code>.",
+        "starter_code": "price = 42\ntax = \"18\"\nprint(price + tax)",
+        "checks": [
+          {
+            "type": "ast_uses_arithmetic",
+            "label": "Использовано сложение"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "60",
+            "label": "Выведена сумма 60"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "coins",
+          "label": "Использована переменная coins"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использовано сложение +"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "45",
+          "label": "Выведена сумма 45"
+        }
+      ],
+      "xp_reward": 35,
+      "grimoire_entry": {
+        "id": "ch2_int_vs_str",
+        "title": "Типы int и str",
+        "summary": "Числа для расчётов пишутся без кавычек. Сложение str + int вызывает TypeError.",
+        "example": "coins = 30\nbonus = 15\nprint(coins + bonus)"
+      }
+    },
+    {
+      "id": "ch2_q3",
+      "number": 3,
+      "title": "Свиток счетовода",
+      "stage_type": "Предсказать вывод",
+      "topic": "Изменение переменных и вычитание/умножение",
+      "target_hint": "Предскажи итог расчёта",
+      "story": "На столбе у околицы висит задачка деревенского старосты:<pre class='riddle-code'>arrows = 12\narrows = arrows - 4\narrows = arrows * 2\nprint(arrows)</pre>Искра спрашивает: «Проследи за переменной шаг за шагом! Какое итоговое число окажется в <code>arrows</code>?»",
+      "goal": "Сохрани предсказанный итог в переменную <code>answer</code> и выведи его через <code>print(answer)</code>.",
+      "lesson": {
+        "title": "Обновление переменной и арифметика (- и *)",
+        "text": "В Python запись <code>x = x - 4</code> означает: «взять текущее значение <code>x</code>, вычесть <code>4</code> и записать новый результат обратно в <code>x</code>». Знак <code>*</code> используется для умножения.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "mana = 10\nmana = mana - 3   # стало 7\nmana = mana * 2   # стало 14\nprint(mana)"
+      },
+      "starter_code": "# Запиши итоговое число в переменную answer и выведи её:\n",
+      "hints": [
+        "Идея: сначала из 12 вычитается 4 (получается 8), затем 8 умножается на 2.",
+        "Конструкция: answer = 16 и print(answer)",
+        "Скелет:\nanswer = ___\nprint(answer)"
+      ],
+      "solution_code": "answer = 16\nprint(answer)",
+      "solution_explanation": "12 - 4 = 8, затем 8 * 2 = 16.",
+      "practice_variant": {
+        "story": "Вторая задача старосты:<pre class='riddle-code'>gold = 20\ngold = gold + 5\ngold = gold - 7\nprint(gold)</pre>Что выведет этот код?",
+        "goal": "Выведи итоговое число (<code>18</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "stdout_contains",
+            "value": "18",
+            "label": "Выведено верное число 18"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "answer",
+          "label": "Создана переменная answer"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "16",
+          "label": "Выведен верный ответ 16"
+        }
+      ],
+      "xp_reward": 35,
+      "grimoire_entry": {
+        "id": "ch2_var_update",
+        "title": "Обновление переменной",
+        "summary": "Переменную можно перезаписывать новым значением на основе старого.",
+        "example": "arrows = 12\narrows = arrows - 4\narrows = arrows * 2"
+      }
+    },
+    {
+      "id": "ch2_q4",
+      "number": 4,
+      "title": "Поход за мешочком монет",
+      "stage_type": "Написать с нуля",
+      "topic": "Движение, сбор и подсчёт остатка",
+      "target_hint": "Мешочек Монет (6, 7)",
+      "story": "В трёх шагах вправо на дороге в клетке <b>(6, 7)</b> лежит оброненный <b>Мешочек Монет</b> (в нём <b>27</b> монет). У Ардена уже было <b>18</b> монет, но за проход через Калитку Площади нужно заплатить пошлину <b>9</b> монет.",
+      "goal": "Подойди к Мешочку Монет в <code>(6, 7)</code>, возьми его командой <code>hero.take()</code>, вычисли остаток монет в переменной (<code>18 + 27 - 9</code>) и выведи результат (<code>36</code>).",
+      "lesson": {
+        "title": "Соединяем действия героя и вычисления",
+        "text": "В одной программе можно свободно чередовать команды рыцаря (<code>hero.move_right(3)</code>, <code>hero.take()</code>) и работу с переменными и арифметикой.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hero.move_right(2)\nhero.take()\nstart = 10\nfound = 15\nprint(start + found)"
+      },
+      "starter_code": "# Дойди до (6, 7), возьми мешочек и посчитай остаток (18 + 27 - 9):\n",
+      "hints": [
+        "Идея: сделай 3 шага вправо, вызови hero.take(), затем посчитай 18 + 27 - 9 в переменной и напечатай её.",
+        "Конструкция: hero.move_right(3), hero.take(), rest = 18 + 27 - 9, print(rest)",
+        "Скелет:\nhero.move_right(___)\nhero.take()\nrest = 18 + 27 - ___\nprint(rest)"
+      ],
+      "solution_code": "hero.move_right(3)\nhero.take()\nrest = 18 + 27 - 9\nprint(rest)",
+      "solution_explanation": "Арден проходит 3 шага вправо, подбирает Мешочек Монет и вычисляет остаток 36, после чего Калитка Площади открывается!",
+      "practice_variant": {
+        "story": "Посчитай сдачу на рынке самостоятельно!",
+        "goal": "У тебя <code>50</code> монет, хлеб стоит <code>12</code>, а сыр — <code>19</code>. Вычисли остаток в переменной и выведи его (<code>19</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "ast_uses_arithmetic",
+            "label": "Использована арифметика"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "19",
+            "label": "Выведен остаток 19"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "hero_has_item",
+          "item_id": "coin_pouch",
+          "label": "Подобран Мешочек Монет"
+        },
+        {
+          "type": "ast_uses_variable",
+          "count": 1,
+          "label": "Использована переменная"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использованы арифметические операции"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "36",
+          "label": "Выведен остаток 36"
+        }
+      ],
+      "on_complete_world_effects": [
+        {
+          "type": "open_door",
+          "door_id": "door_village_gate",
+          "name": "Калитка Площади"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch2_arith_chain",
+        "title": "Арифметические выражения",
+        "summary": "В одном выражении можно комбинировать +, - и * с числами и переменными.",
+        "example": "rest = 18 + 27 - 9\nprint(rest)"
+      }
+    },
+    {
+      "id": "ch2_q5",
+      "number": 5,
+      "title": "Зелье знахарки (float)",
+      "stage_type": "Написать с нуля",
+      "topic": "Дробные числа (float) и деление (/)",
+      "target_hint": "Флакон Росы (10, 4)",
+      "story": "Калитка Площади открыта! На севере площади в клетке <b>(10, 4)</b> стоит <b>Флакон Росы</b>. Знахарке нужно смешать <b>1.5</b> литра утренней росы и <b>0.75</b> литра отвара, а затем разлить поровну в <b>3</b> склянки.",
+      "goal": "Подойди к Флакону Росы в <code>(10, 4)</code> (из <code>(6, 7)</code> это 4 вправо и 3 вверх), забери его, вычисли объём одной склянки <code>(1.5 + 0.75) / 3</code> в переменной и выведи результат (<code>0.75</code>).",
+      "lesson": {
+        "title": "Дробные числа (float) и обычное деление /",
+        "text": "Дробные числа в Python пишутся через <b>точку</b> (<code>1.5</code>, <code>0.75</code>) и имеют тип <code>float</code>. Обычное деление <code>/</code> всегда возвращает дробное число <code>float</code>.",
+        "example_caption": "Пример на другую задачу (вес одной порции):",
+        "example_code": "honey = 2.4\nwater = 1.6\nportion = (honey + water) / 4\nprint(portion)  # 1.0"
+      },
+      "starter_code": "# Подойди в (10, 4), возьми Флакон Росы и посчитай объём одной склянки:\n",
+      "hints": [
+        "Идея: из (6, 7) пройди 4 вправо до (10, 7), затем 3 вверх до (10, 4), вызови hero.take() и посчитай (1.5 + 0.75) / 3.",
+        "Конструкция: dose = (1.5 + 0.75) / 3, print(dose)",
+        "Скелет:\nhero.move_right(4)\nhero.move_up(3)\nhero.take()\ndose = (1.5 + 0.75) / ___\nprint(dose)"
+      ],
+      "solution_code": "hero.move_right(4)\nhero.move_up(3)\nhero.take()\ndose = (1.5 + 0.75) / 3\nprint(dose)",
+      "solution_explanation": "Арден забирает Флакон Росы в (10, 4), а выражение (1.5 + 0.75) / 3 вычисляет 0.75 литра.",
+      "practice_variant": {
+        "story": "Раздели <code>4.5</code> литра целебного настоя на <code>2</code> фляги!",
+        "goal": "Вычисли <code>4.5 / 2</code> в переменной и выведи результат (<code>2.25</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "2.25",
+            "label": "Выведено 2.25"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "hero_has_item",
+          "item_id": "dew_flask",
+          "label": "Подобран Флакон Росы"
+        },
+        {
+          "type": "ast_uses_variable",
+          "count": 1,
+          "label": "Использована переменная"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использовано деление /"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "0.75",
+          "label": "Выведен объём 0.75"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch2_float_div",
+        "title": "Дробные числа (float) и деление /",
+        "summary": "Дробная часть отделяется точкой (1.5). Оператор / делит числа и возвращает float.",
+        "example": "dose = (1.5 + 0.75) / 3\nprint(dose)  # 0.75"
+      }
+    },
+    {
+      "id": "ch2_q6",
+      "number": 6,
+      "title": "Справедливый делёж (// и %)",
+      "stage_type": "Написать с нуля",
+      "topic": "Целочисленное деление // и остаток %",
+      "target_hint": "Кузница Брана (10, 4)",
+      "story": "У кузницы тебя встречает могучий кузнец <b>Бран</b>: «У меня <b>47</b> слитков железа. В один ящик помещается ровно <b>6</b> слитков. Посчитай, сколько выйдет полных ящиков и сколько слитков останется лишними!»",
+      "goal": "Создай переменные <code>crates = 47 // 6</code> и <code>leftover = 47 % 6</code> и выведи оба значения через <code>print()</code> (<code>7</code> и <code>5</code>).",
+      "lesson": {
+        "title": "Деление нацело (//) и остаток от деления (%)",
+        "text": "В Python есть два полезных оператора для целых чисел:<br>• <code>//</code> — деление нацело (отбрасывает дробную часть: <code>17 // 5 == 3</code>)<br>• <code>%</code> — остаток от деления (<code>17 % 5 == 2</code>).",
+        "example_caption": "Пример на другую задачу (разложить 23 яблока по 5 в корзину):",
+        "example_code": "baskets = 23 // 5   # 4 полные корзины\nrest = 23 % 5       # 3 яблока осталось\nprint(baskets, rest)"
+      },
+      "starter_code": "# Вычисли полные ящики (//) и остаток слитков (%):\n",
+      "hints": [
+        "Идея: оператор // даст количество полных ящиков (47 // 6), а оператор % — остаток слитков (47 % 6).",
+        "Конструкция: crates = 47 // 6, leftover = 47 % 6, print(crates, leftover)",
+        "Скелет:\ncrates = 47 ___ 6\nleftover = 47 ___ 6\nprint(crates, leftover)"
+      ],
+      "solution_code": "crates = 47 // 6\nleftover = 47 % 6\nprint(crates, leftover)",
+      "solution_explanation": "47 // 6 даёт 7 полных ящиков, а 47 % 6 даёт остаток 5 слитков.",
+      "practice_variant": {
+        "story": "Бран просит разложить <code>38</code> подков по <code>5</code> штук в связку!",
+        "goal": "Вычисли через <code>//</code> и <code>%</code> количество полных связок и остаток, затем выведи оба числа (<code>7</code> и <code>3</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_arithmetic",
+            "label": "Использованы // и %"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "7",
+            "label": "Выведено 7"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "3",
+            "label": "Выведено 3"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "crates",
+          "label": "Создана переменная crates"
+        },
+        {
+          "type": "ast_uses_variable",
+          "name": "leftover",
+          "label": "Создана переменная leftover"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "7",
+          "label": "Выведено 7 полных ящиков"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "5",
+          "label": "Выведен остаток 5"
+        }
+      ],
+      "xp_reward": 45,
+      "grimoire_entry": {
+        "id": "ch2_floordiv_mod",
+        "title": "Операторы // и %",
+        "summary": "// возвращает целую часть от деления, а % — остаток от деления.",
+        "example": "crates = 47 // 6    # 7\nleftover = 47 % 6   # 5"
+      }
+    },
+    {
+      "id": "ch2_q7",
+      "number": 7,
+      "title": "Секрет ковки Брана",
+      "stage_type": "Исправить ошибку",
+      "topic": "Приоритет операций и скобки ()",
+      "target_hint": "Почини формулу закалки",
+      "story": "Кузнец Бран протягивает чертёж закалки: «Нужно сложить базовую силу <b>8</b> и рунный порошок <b>4</b>, а затем умножить <b>сумму</b> на <b>3</b>, чтобы получить <b>36</b>. Но мой ученик забыл скобки, и формула выдаёт 20!»",
+      "goal": "Добавь круглые скобки в выражение <code>8 + 4 * 3</code>, чтобы сначала выполнялось сложение, и выведи <code>36</code>.",
+      "lesson": {
+        "title": "Порядок действий в Python",
+        "text": "Как и в математике, умножение <code>*</code> и деление <code>/</code> выполняются <b>раньше</b> сложения <code>+</code> и вычитания <code>-</code>. Чтобы изменить порядок действий, используй круглые скобки <code>(...)</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "wrong = 5 + 3 * 2     # 11 (сначала 3 * 2)\nright = (5 + 3) * 2   # 16 (сначала 5 + 3)\nprint(right)"
+      },
+      "starter_code": "# Поставь скобки так, чтобы сначала сложились 8 и 4:\nbase = 8\npowder = 4\nforge_power = base + powder * 3\nprint(forge_power)\n",
+      "hints": [
+        "Идея: оберни base + powder в круглые скобки, чтобы сложение выполнилось до умножения на 3.",
+        "Конструкция: forge_power = (base + powder) * 3",
+        "Скелет:\nbase = 8\npowder = 4\nforge_power = (___ + ___) * 3\nprint(forge_power)"
+      ],
+      "solution_code": "base = 8\npowder = 4\nforge_power = (base + powder) * 3\nprint(forge_power)",
+      "solution_explanation": "Скобки (base + powder) заставляют Python сначала сложить 8 + 4 = 12, а затем умножить на 3 = 36.",
+      "practice_variant": {
+        "story": "Проверь приоритет операций сам!",
+        "goal": "Вычисли <code>(10 - 4) * 5</code> в переменной и выведи результат (<code>30</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "30",
+            "label": "Выведено 30"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "forge_power",
+          "label": "Использована переменная forge_power"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "36",
+          "label": "Выведена сила закалки 36"
+        }
+      ],
+      "xp_reward": 40,
+      "grimoire_entry": {
+        "id": "ch2_precedence",
+        "title": "Приоритет операций ()",
+        "summary": "Умножение и деление старше сложения. Круглые скобки () задают нужный порядок расчёта.",
+        "example": "forge_power = (8 + 4) * 3  # 36"
+      }
+    },
+    {
+      "id": "ch2_q8",
+      "number": 8,
+      "title": "Истина и ложь (bool)",
+      "stage_type": "Написать с нуля",
+      "topic": "Логический тип bool и сравнения",
+      "target_hint": "Закалка клинка у Брана",
+      "story": "Бран готов выковать усиление для твоего клинка: «Закалка стоит <b>30</b> монет, а у тебя их <b>36</b>. Запиши в логическую переменную <code>has_sword</code> значение <code>True</code>, а в <code>can_upgrade</code> проверь сравнением <code>coins >= 30</code>!»",
+      "goal": "Создай <code>has_sword = True</code>, <code>coins = 36</code> и <code>can_upgrade = coins >= 30</code>, затем выведи <code>has_sword</code> и <code>can_upgrade</code>.",
+      "lesson": {
+        "title": "Логический тип bool (True и False)",
+        "text": "Тип <code>bool</code> хранит одно из двух значений: <code>True</code> (истина) или <code>False</code> (ложь) — всегда с <b>большой буквы</b>! Операторы сравнения <code>&gt;</code>, <code>&lt;</code>, <code>&gt;=</code>, <code>&lt;=</code>, <code>==</code> (равно) и <code>!=</code> (не равно) возвращают <code>True</code> или <code>False</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "shield_ready = True\nhp = 85\nis_healthy = hp > 50\nprint(shield_ready, is_healthy)  # True True"
+      },
+      "starter_code": "# Проверь готовность к закалке клинка:\n",
+      "hints": [
+        "Идея: запиши True в has_sword, 36 в coins, а в can_upgrade запиши выражение coins >= 30.",
+        "Конструкция: has_sword = True, coins = 36, can_upgrade = coins >= 30, print(has_sword, can_upgrade)",
+        "Скелет:\nhas_sword = True\ncoins = 36\ncan_upgrade = coins ___ 30\nprint(has_sword, can_upgrade)"
+      ],
+      "solution_code": "has_sword = True\ncoins = 36\ncan_upgrade = coins >= 30\nprint(has_sword, can_upgrade)",
+      "solution_explanation": "Оба выражения истинны (True), и Бран закаляет Клинок Ардена — теперь каждый удар наносит 15 урона!",
+      "on_complete_world_effects": [
+        {
+          "type": "upgrade_attack",
+          "bonus": 5
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи логические сравнения!",
+        "goal": "Создай <code>price = 50</code> и <code>enough = 40 >= price</code>, затем выведи <code>enough</code> (<code>False</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_comparison",
+            "label": "Использован оператор сравнения"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "False",
+            "label": "Выведено False"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "has_sword",
+          "label": "Создана переменная has_sword"
+        },
+        {
+          "type": "ast_uses_variable",
+          "name": "can_upgrade",
+          "label": "Создана переменная can_upgrade"
+        },
+        {
+          "type": "ast_uses_comparison",
+          "label": "Использовано сравнение >="
+        },
+        {
+          "type": "stdout_contains",
+          "value": "True",
+          "label": "Выведено значение True"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch2_bool_cmp",
+        "title": "Тип bool и сравнения",
+        "summary": "True и False пишутся с заглавной буквы. Сравнения (>, <, >=, <=, ==, !=) возвращают bool.",
+        "example": "coins = 36\ncan_upgrade = coins >= 30  # True"
+      }
+    },
+    {
+      "id": "ch2_q9",
+      "number": 9,
+      "title": "Воришка на площади",
+      "stage_type": "Применить в бою",
+      "topic": "Расчёт ударов и бой с закалённым клинком",
+      "target_hint": "Гоблин-воришка (14, 7)",
+      "story": "На восточном краю площади в клетке <b>(14, 7)</b> орудует <b>Гоблин-воришка</b> (30 HP) — он стащил Ключ от Моста! Теперь твой закалённый клинок бьёт на <b>15</b> урона.",
+      "goal": "Вычисли в переменной <code>hits = 30 // 15</code>, выведи <code>hits</code>, подойди к гоблину в <code>(13, 7)</code> (из <code>(10, 4)</code> это 3 вниз и 3 вправо), победи его 2 ударами, шагни на <code>(14, 7)</code> и забери <b>Ключ от Моста</b>.",
+      "lesson": {
+        "title": "Расчёт количества ударов в бою",
+        "text": "Зная здоровье врага (<code>30</code>) и силу своего удара (<code>15</code>), легко вычислить нужное число атак: <code>30 // 15 = 2</code>. После победы над врагом выпавший ключ можно подобрать на его клетке командой <code>hero.take()</code>.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "hits = 45 // 15\nprint(hits)\nhero.move_right(2)\nhero.attack()"
+      },
+      "starter_code": "# Арден в (10, 4), Гоблин (30 HP) в (14, 7), урон клинка = 15:\n",
+      "hints": [
+        "Идея: 1) hits = 30 // 15 и print(hits), 2) пройди 3 вниз и 3 вправо к (13, 7), 3) ударь дважды hero.attack(), 4) сделай шаг вправо и возьми ключ hero.take().",
+        "Конструкция: move_down(3), move_right(3), attack(), attack(), move_right(1), take()",
+        "Скелет:\nhits = 30 // 15\nprint(hits)\nhero.move_down(3)\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.___()"
+      ],
+      "solution_code": "hits = 30 // 15\nprint(hits)\nhero.move_down(3)\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Мы рассчитали 2 удара по 15 урона, сокрушили Гоблина-воришку и подобрали выпавший Ключ от Моста!",
+      "practice_variant": {
+        "story": "Посчитай удары для врага с <code>75</code> HP при силе клинка <code>15</code>!",
+        "goal": "Вычисли <code>75 // 15</code> в переменной и выведи результат (<code>5</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "5",
+            "label": "Выведено 5"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "hits",
+          "label": "Создана переменная hits"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "2",
+          "label": "Выведено количество ударов 2"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "goblin_thief",
+          "label": "Гоблин-воришка повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "bridge_key",
+          "label": "Подобран Ключ от Моста"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch2_combat_math",
+        "title": "Боевые расчёты с //",
+        "summary": "Количество ударов = здоровье врага // урон клинка (если делится нацело).",
+        "example": "hits = 30 // 15\nprint(hits)"
+      }
+    },
+    {
+      "id": "ch2_q10",
+      "number": 10,
+      "title": "Руна Степени на Мосту",
+      "stage_type": "Написать с нуля",
+      "topic": "Возведение в степень (**)",
+      "target_hint": "Мостовые Ворота (17, 7)",
+      "story": "Путь через ручей преграждают <b>Мостовые Ворота (17, 7)</b>. Ключ у тебя есть, но на замке светится руна степени: чтобы механизм повернулся, нужно вычислить <b>2 в 5-й степени</b> (<code>2 ** 5</code>) и произнести ответ.",
+      "goal": "Вычисли <code>power = 2 ** 5</code>, выведи <code>power</code> (<code>32</code>), подойди к воротам в <code>(16, 7)</code> (из <code>(14, 7)</code> это 2 шага вправо) и открой их командой <code>hero.open()</code>.",
+      "lesson": {
+        "title": "Возведение в степень (**)",
+        "text": "В Python две звёздочки подряд <code>**</code> возводят число в степень: например, <code>3 ** 2</code> это $3^2 = 9$, а <code>2 ** 4</code> это $2^4 = 16$.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "cube = 4 ** 3   # 4 * 4 * 4 = 64\nprint(cube)"
+      },
+      "starter_code": "# Вычисли 2 ** 5, подойди к воротам (17, 7) и открой их:\n",
+      "hints": [
+        "Идея: запиши 2 ** 5 в переменную power, напечатай её, сделай 2 шага вправо к (16, 7) и вызови hero.open().",
+        "Конструкция: power = 2 ** 5, print(power), hero.move_right(2), hero.open()",
+        "Скелет:\npower = 2 ___ 5\nprint(power)\nhero.move_right(2)\nhero.___()"
+      ],
+      "solution_code": "power = 2 ** 5\nprint(power)\nhero.move_right(2)\nhero.open()",
+      "solution_explanation": "2 ** 5 равно 32, Арден подходит к Мостовым Воротам и отпирает их Ключом от Моста.",
+      "practice_variant": {
+        "story": "Закрепи возведение в степень!",
+        "goal": "Вычисли <code>3 ** 4</code> в переменной и выведи результат (<code>81</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "81",
+            "label": "Выведено 81"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "power",
+          "label": "Создана переменная power"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "32",
+          "label": "Выведено число 32"
+        },
+        {
+          "type": "door_opened",
+          "door_id": "door_bridge",
+          "label": "Открыты Мостовые Ворота"
+        }
+      ],
+      "xp_reward": 50,
+      "grimoire_entry": {
+        "id": "ch2_power",
+        "title": "Возведение в степень (**)",
+        "summary": "Оператор ** возводит левое число в степень правого.",
+        "example": "power = 2 ** 5  # 32"
+      }
+    },
+    {
+      "id": "ch2_q11",
+      "number": 11,
+      "title": "Лютый Волк у переправы",
+      "stage_type": "Применить в бою",
+      "topic": "Комбинированный бой и проверка урона",
+      "target_hint": "Лютый Волк (20, 7)",
+      "story": "Сразу за мостом в клетке <b>(20, 7)</b> дорогу перекрыл <b>Лютый Волк</b> (45 HP) — верный сторож Жадного Тролля. Покажи ему силу расчёта и клинка!",
+      "goal": "Вычисли в переменной <code>total_dmg = 15 * 3</code>, выведи её, пройди по мосту в <code>(19, 7)</code> (3 шага вправо из <code>(16, 7)</code>) и победи волка 3 ударами <code>hero.attack()</code>.",
+      "lesson": {
+        "title": "Комбинируем расчёт и серию ударов",
+        "text": "Перед боем удобно вычислить суммарный урон серии атак (<code>15 * 3 = 45</code>), чтобы точно убедиться, что энергии хватит на победу за один ход.",
+        "example_caption": "Пример на другую задачу:",
+        "example_code": "dmg = 15 * 2\nprint(dmg)\nhero.move_right(2)\nhero.attack()\nhero.attack()"
+      },
+      "starter_code": "# Арден в (16, 7), Волк (45 HP) в (20, 7), урон = 15:\n",
+      "hints": [
+        "Идея: вычисли total_dmg = 15 * 3, выведи его, сделай 3 шага вправо через мост в (19, 7) и нанеси 3 удара.",
+        "Конструкция: total_dmg = 15 * 3, print(total_dmg), hero.move_right(3), 3 раза hero.attack()",
+        "Скелет:\ntotal_dmg = 15 * 3\nprint(total_dmg)\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.___()"
+      ],
+      "solution_code": "total_dmg = 15 * 3\nprint(total_dmg)\nhero.move_right(3)\nhero.attack()\nhero.attack()\nhero.attack()",
+      "solution_explanation": "Арден переходит мост в (19, 7), вычисляет 45 урона и тремя ударами побеждает Лютого Волка.",
+      "practice_variant": {
+        "story": "Проверь расчёт урона перед главным боем!",
+        "goal": "Вычисли <code>15 * 4</code> в переменной и выведи результат (<code>60</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_uses_variable",
+            "count": 1,
+            "label": "Использована переменная"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "60",
+            "label": "Выведено 60"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_uses_variable",
+          "name": "total_dmg",
+          "label": "Создана переменная total_dmg"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "45",
+          "label": "Выведен расчёт урона 45"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "dire_wolf",
+          "label": "Лютый Волк повержен"
+        }
+      ],
+      "xp_reward": 55,
+      "grimoire_entry": {
+        "id": "ch2_wolf_tactics",
+        "title": "Тактика и расчёт серии ударов",
+        "summary": "Сочетание арифметических переменных и последовательных команд героя.",
+        "example": "total_dmg = 15 * 3\nprint(total_dmg)"
+      }
+    },
+    {
+      "id": "ch2_q12",
+      "number": 12,
+      "title": "БОСС: Жадный Тролль",
+      "stage_type": "Битва с боссом",
+      "topic": "Все темы Главы 2 + Глава 1",
+      "is_boss": true,
+      "target_hint": "Жадный Тролль (24, 7)",
+      "cutscene": [
+        {
+          "speaker": "Жадный Тролль",
+          "text": "Хр-р-р! Моё золото! Моя деревня! Никто не пройдёт без точного расчёта!"
+        },
+        {
+          "speaker": "Искра",
+          "text": "Тролль укрылся Бронёй Жадности! Разбей её точным подсчётом его сундуков (целые числа) и пошлины (дробное число), а затем сокруши его!"
+        }
+      ],
+      "story": "В клетке <b>(24, 7)</b> громоздится <b>Жадный Тролль</b> (60 HP, Броня Жадности). Чтобы снять его броню, вычисли в переменных два числа и выведи их:<br>1) У тролля было <b>125</b> монет, он потерял <b>37</b>, а остаток разложил поровну в <b>4</b> сундука: <code>(125 - 37) // 4</code>.<br>2) Двойная пошлина за проход: <code>7.5 * 2</code>.<br>Затем оставь комментарий <code>#</code>, подойди в <code>(23, 7)</code>, нанеси <b>4 удара</b> по 15 урона и забери <b>Второй Осколок Гримуара</b>!",
+      "goal": "1) Напиши комментарий <code>#</code>.<br>2) Вычисли в переменных <code>(125 - 37) // 4</code> и <code>7.5 * 2</code> и выведи оба ответа.<br>3) Подойди в <code>(23, 7)</code> (4 шага вправо из <code>(19, 7)</code>), нанеси 4 удара <code>hero.attack()</code>, шагни на <code>(24, 7)</code> и забери Осколок <code>hero.take()</code>.",
+      "lesson": {
+        "title": "Финал Главы 2: Соединяем переменные, типы и бой",
+        "text": "В бою с Жадным Троллем нужны все знания Главы 2 и Главы 1: <b>комментарий</b> <code>#</code>, <b>переменные</b>, <b>приоритет скобок</b> <code>()</code>, <b>целочисленное деление</b> <code>//</code>, <b>дробное умножение</b> <code>float</code>, точный маршрут и подбор награды.",
+        "example_caption": "Напоминание синтаксиса (на другой задаче):",
+        "example_code": "# План боя с Троллем\npart = (100 - 20) // 4\nfee = 4.5 * 2\nprint(part, fee)"
+      },
+      "starter_code": "# Напиши план боя в комментарии, сними Броню Жадности расчётом и победи Тролля (он в (24, 7), Арден в (19, 7)):\n",
+      "hints": [
+        "Идея: 1) # комментарий, 2) chest_gold = (125 - 37) // 4 и fee = 7.5 * 2, print(chest_gold, fee), 3) move_right(4), 4 удара attack(), move_right(1), take().",
+        "Конструкция: (125 - 37) // 4 даёт 22, а 7.5 * 2 даёт 15.0 — оба числа снимут щит Тролля.",
+        "Скелет:\n# План победы\nchest_gold = (125 - 37) // 4\nfee = 7.5 * 2\nprint(chest_gold, fee)\nhero.move_right(4)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.___()"
+      ],
+      "solution_code": "# План победы над Жадным Троллем\nchest_gold = (125 - 37) // 4\nfee = 7.5 * 2\nprint(chest_gold, fee)\nhero.move_right(4)\nhero.attack()\nhero.attack()\nhero.attack()\nhero.attack()\nhero.move_right(1)\nhero.take()",
+      "solution_explanation": "Мы вычислили 22 и 15.0 через переменные, сняли Броню Жадности, 4 ударами по 15 урона одолели Тролля (60 HP) и забрали Второй Осколок Гримуара!",
+      "on_complete_world_effects": [
+        {
+          "type": "restore_color"
+        }
+      ],
+      "victory_cutscene": [
+        {
+          "speaker": "Искра",
+          "text": "Жадный Тролль повержен! Посмотри — Деревня снова наполнилась тёплым солнцем и красками!"
+        },
+        {
+          "speaker": "Бран",
+          "text": "Славная работа, Арден! Второй Осколок Великого Гримуара твой. Впереди — Ворота Замка, где стражники задают вопросы через input()!"
+        }
+      ],
+      "practice_variant": {
+        "story": "Закрепи все темы Главы 2 короткой задачей без подсказок!",
+        "goal": "Напиши комментарий <code>#</code>, вычисли в переменных <code>(50 + 10) // 4</code> и <code>2.5 * 2</code> и выведи оба результата (<code>15</code> и <code>5.0</code>).",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_min_comments",
+            "count": 1,
+            "label": "Есть комментарий #"
+          },
+          {
+            "type": "ast_uses_variable",
+            "count": 2,
+            "label": "Использованы переменные"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "15",
+            "label": "Выведено 15"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "5.0",
+            "label": "Выведено 5.0"
+          }
+        ]
+      },
+      "checks": [
+        {
+          "type": "ast_min_comments",
+          "count": 1,
+          "label": "Написан комментарий-план с #"
+        },
+        {
+          "type": "ast_uses_variable",
+          "count": 2,
+          "label": "Использованы переменные для расчётов"
+        },
+        {
+          "type": "ast_uses_arithmetic",
+          "label": "Использована арифметика"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "22",
+          "label": "Вычислено 22 монеты в сундуке"
+        },
+        {
+          "type": "stdout_contains",
+          "value": "15.0",
+          "label": "Вычислена пошлина 15.0"
+        },
+        {
+          "type": "enemy_defeated",
+          "enemy_id": "greedy_troll",
+          "label": "Жадный Тролль повержен"
+        },
+        {
+          "type": "hero_has_item",
+          "item_id": "grimoire_shard_2",
+          "label": "Получен Второй Осколок Гримуара"
+        }
+      ],
+      "xp_reward": 140,
+      "grimoire_entry": {
+        "id": "chapter2_mastery",
+        "title": "Осколок II: Числа и Переменные",
+        "summary": "Освоены переменные, int, float, str, bool, арифметика (+, -, *, /, //, %, **) и приоритет скобок.",
+        "example": "# Итог Главы 2\ngold = (125 - 37) // 4\nfee = 7.5 * 2\nprint(gold, fee)"
+      }
+    }
+  ]
+}

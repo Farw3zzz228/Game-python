@@ -1,0 +1,145 @@
+{
+  "id": "workshop2",
+  "is_workshop": true,
+  "title": "Мастерская II: Угадай число",
+  "subtitle": "Проект вне сюжета: while, if/elif/else, break",
+  "boss_name": "Автотесты Мастерской II",
+  "initial_world": {
+    "chapter_id": "workshop2",
+    "chapter_name": "Мастерская II: Угадай число",
+    "workshop_mode": true,
+    "color_restored": true
+  },
+  "quests": [
+    {
+      "id": "ws2_q1",
+      "number": 1,
+      "title": "Проект: Игра «Угадай число»",
+      "stage_type": "Проект Мастерской",
+      "topic": "Чистый Python: while, if/elif/else, break",
+      "target_hint": "Чистый Python — 3 набора тестов",
+      "story": "Напиши движок игры <b>«Угадай число»</b>! Первая строка <code>input()</code> — загаданное число <code>secret</code>. Далее игрок вводит догадки по одной строке:<br>• если догадка меньше — выведи <code>Больше</code><br>• если больше — выведи <code>Меньше</code><br>• если угадал — выведи <code>f\"Угадал за {tries} попыток!\"</code> и прерви цикл через <code>break</code>.",
+      "goal": "Считай <code>secret = int(input())</code>, затем в цикле <code>while True:</code> читай <code>guess = int(input())</code>, считай попытки <code>tries</code> и давай подсказки <code>Больше</code> / <code>Меньше</code> до победы.",
+      "lesson": {
+        "title": "Игровой цикл без команд рыцаря",
+        "text": "Это настоящий интерактивный цикл игры на чистом Python — он проверяется сразу на 3 разных партиях!",
+        "example_caption": "Пример структуры:",
+        "example_code": "secret = int(input())\ntries = 0\nwhile True:\n    tries += 1\n    g = int(input())\n    if g == secret:\n        break"
+      },
+      "starter_code": "# Напиши игру «Угадай число» на чистом Python:\n",
+      "hints": [
+        "Идея: secret = int(input()), tries = 0, затем while True: tries += 1, guess = int(input()), if/elif/else.",
+        "Конструкция: if guess < secret: print(\"Больше\") elif guess > secret: print(\"Меньше\") else: print(f\"Угадал за {tries} попыток!\"); break",
+        "Скелет:\nsecret = int(input())\ntries = 0\nwhile True:\n    guess = int(input())\n    tries += 1\n    if guess < secret:\n        print(\"Больше\")\n    elif guess > secret:\n        print(\"Меньше\")\n    else:\n        print(f\"Угадал за {tries} попыток!\")\n        break"
+      ],
+      "solution_code": "secret = int(input())\ntries = 0\nwhile True:\n    guess = int(input())\n    tries += 1\n    if guess < secret:\n        print(\"Больше\")\n    elif guess > secret:\n        print(\"Меньше\")\n    else:\n        print(f\"Угадал за {tries} попыток!\")\n        break",
+      "solution_explanation": "Игра сравнивает каждую догадку с secret, подсказывает направление и останавливается при совпадении.",
+      "checks": [
+        {
+          "type": "ast_requires_while",
+          "label": "Использован while"
+        },
+        {
+          "type": "ast_requires_elif",
+          "label": "Использован elif"
+        },
+        {
+          "type": "ast_requires_break",
+          "label": "Использован break"
+        },
+        {
+          "type": "stdout_exact_lines",
+          "lines": [
+            "Больше",
+            "Меньше",
+            "Угадал за 3 попыток!"
+          ],
+          "label": "Тест 1: секрет 7 (4 -> 9 -> 7)"
+        }
+      ],
+      "xp_reward": 120,
+      "grimoire_entry": {
+        "id": "workshop2_guess",
+        "title": "Мастерская II: Угадай число",
+        "summary": "Классическая мини-игра на while + if/elif/else + break.",
+        "example": "if guess < secret:\n    print(\"Больше\")"
+      },
+      "practice_variant": {
+        "story": "Закрепи логику!",
+        "goal": "Считай <code>a = int(input())</code> и <code>b = int(input())</code>. Выведи <code>Больше</code>, <code>Меньше</code> или <code>Равно</code>.",
+        "starter_code": "",
+        "checks": [
+          {
+            "type": "ast_requires_elif",
+            "label": "Есть elif"
+          },
+          {
+            "type": "stdout_contains",
+            "value": "Равно",
+            "label": "Верно"
+          }
+        ],
+        "inputs": [
+          "5",
+          "5"
+        ]
+      },
+      "inputs": [
+        "7",
+        "4",
+        "9",
+        "7"
+      ],
+      "input_prompts": [
+        "Загаданное число",
+        "Попытка 1",
+        "Попытка 2",
+        "Попытка 3"
+      ],
+      "hidden_tests": [
+        {
+          "label": "Тест 2: угадал сразу (15 -> 15)",
+          "inputs": [
+            "15",
+            "15"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Угадал за 1 попыток!"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Тест 3: секрет 20 (30 -> 25 -> 10 -> 20)",
+          "inputs": [
+            "20",
+            "30",
+            "25",
+            "10",
+            "20"
+          ],
+          "checks": [
+            {
+              "type": "stdout_exact_lines",
+              "lines": [
+                "Меньше",
+                "Меньше",
+                "Больше",
+                "Угадал за 4 попыток!"
+              ]
+            }
+          ]
+        }
+      ],
+      "cutscene": [
+        {
+          "speaker": "Мастерская Элдории",
+          "text": "Мастерская II открыта! Собери классическую игру «Угадай число» на чистом Python."
+        }
+      ]
+    }
+  ]
+}
